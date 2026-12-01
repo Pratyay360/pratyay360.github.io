@@ -1,15 +1,16 @@
 ---
-title: Drawx Offline Whiteboard for Linux
+title: DrawX Offline Whiteboard for Linux
 description: >-
-  DrawX is an offline first whiteboard for Linux, macOS, and Windows. Draw,
+  DrawX is an offline-first whiteboard for Linux, macOS, and Windows. Draw,
   plan, and brainstorm locally with no cloud, account, or telemetry.
 date: '2026-11-17T10:24:05.403Z'
-tags:
-  - offline
-  - whiteboard
-  - planning
-  - Tauri
-  - Excalidraw
+taxonomies:
+  tags:
+    - offline
+    - whiteboard
+    - planning
+    - Tauri
+    - Excalidraw
 draft: false
 slug: drawx
 ---
@@ -29,11 +30,11 @@ Unlike cloud-based diagramming tools that upload your canvases to remote servers
 
 
 
-![draw](https://i.ibb.co/TqMqk6Zt/image-png.png)
+![DrawX offline whiteboard screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png)
 
-![portable-linux-apps](https://i.ibb.co/fYTptBgN/image-png.png)
+![DrawX on Portable Linux Apps](https://i.ibb.co/fYTptBgN/image-png.png)
 
-## Download [Drawx](/guides/drawx-100-private-offline-whiteboard-app/) for Your Operating System
+## Download [DrawX](https://github.com/Pratyay360/drawx/releases) for Your Operating System
 
 Ready to install binaries are available for all major platforms:
 
@@ -50,11 +51,9 @@ Ready to install binaries are available for all major platforms:
 | **Windows Portable**         | Standalone (.exe) |
 
 
-[![download on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)![68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg](https://i.ibb.co/gZVLMMZp/68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg)
+[![Download on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
 
-
-
-[![](https://i.ibb.co/gZVLMMZp/68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg)](https://flatpark.org/apps/io.github.pratyay360.drawx/)
+[![Get it on Flathub](https://i.ibb.co/gZVLMMZp/68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg)](https://flatpark.org/apps/io.github.pratyay360.drawx/)
 
 
 
@@ -64,4 +63,4 @@ Ready to install binaries are available for all major platforms:
 
 Need real time collaboration with teammates? Check out the web edition:
 
-- [Drawy](drawy) — Collaborative web drawing workspace with live cursors, shared canvases, and version history.
+- [Drawy](@/guides/drawy/_index.md) — Collaborative web drawing workspace with live cursors, shared canvases, and version history.

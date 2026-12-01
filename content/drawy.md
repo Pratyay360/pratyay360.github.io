@@ -5,16 +5,17 @@ date: 2026-11-19T14:41:56.828Z
 weight: 1
 draft: false
 slug: drawy
-tags:
-  - Excalidraw
-  - self-hosting
-  - Drawy
-  - postgres
-  - collaborative
-  - whiteboard
-  - collaboration
-  - opensource
-  - wrangler
+taxonomies:
+  tags:
+    - Excalidraw
+    - self-hosting
+    - Drawy
+    - postgres
+    - collaborative
+    - whiteboard
+    - collaboration
+    - opensource
+    - wrangler
 headless: false
 isCJKLanguage: false
 ---

@@ -8,13 +8,14 @@ date: '2026-11-17T10:25:51.812Z'
 weight: 2
 draft: false
 slug: ensor
-tags:
-  - CLI
-  - security
-  - DevOps
-  - Go
-  - secret
-  - opensource
+taxonomies:
+  tags:
+    - CLI
+    - security
+    - DevOps
+    - Go
+    - secret
+    - opensource
 headless: false
 isCJKLanguage: false
 ---
@@ -156,4 +157,4 @@ ensor convert env.yaml env.toml
 
 
 
-[![ensor|662](https://img.youtube.com/vi/3d1xLYkeVsA/hqdefault.jpg)](http://www.youtube.com/watch?v=3d1xLYkeVsA "ensor cli")
+[![ensor CLI video walkthrough](https://img.youtube.com/vi/3d1xLYkeVsA/hqdefault.jpg)](https://www.youtube.com/watch?v=3d1xLYkeVsA "ensor cli")

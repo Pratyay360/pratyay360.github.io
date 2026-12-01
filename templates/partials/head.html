@@ -2,10 +2,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  {% if page %}{% set ptitle = page.title %}{% set pdesc = page.description | default(value=config.description) %}{% set
-  purl = page.permalink %}{% elif section %}{% set ptitle = section.title | default(value=config.title) %}{% set pdesc =
-  section.description | default(value=config.description) %}{% set purl = section.permalink %}{% else %}{% set ptitle =
-  config.title %}{% set pdesc = config.description %}{% set purl = config.base_url %}{% endif %}
+  {% set is_404 = false %}
+  {% if page %}
+    {% set ptitle = page.title %}
+    {% set pdesc = page.description | default(value=config.description) %}
+    {% set purl = page.permalink %}
+  {% elif section %}
+    {% set ptitle = section.title | default(value=config.title) %}
+    {% set pdesc = section.description | default(value=config.description) %}
+    {% set purl = section.permalink %}
+  {% elif term %}
+    {% set ptitle = "Tag: #" ~ term.name %}
+    {% set pdesc = "Documentation and guides tagged with " ~ term.name ~ " on " ~ config.title ~ "." %}
+    {% set purl = term.permalink %}
+  {% elif taxonomy %}
+    {% set ptitle = taxonomy.name | capitalize %}
+    {% set pdesc = "Browse all documentation topics and tags on " ~ config.title ~ "." %}
+    {% set purl = get_url(path=taxonomy.slug, trailing_slash=true) %}
+  {% else %}
+    {% set is_404 = true %}
+    {% set ptitle = "404: Page not found" %}
+    {% set pdesc = config.description %}
+    {% set purl = config.base_url %}
+  {% endif %}
+  {% if pdesc == "" %}{% set pdesc = config.description %}{% endif %}
   {% set og_image_url = get_url(path=config.extra.og_image | default(value='og-image.png')) %}
   {% set page_noindex = false %}
   {% if page and page.extra and page.extra.noindex %}{% set page_noindex = true %}{% endif %}
@@ -13,12 +33,14 @@
   <title>{% if ptitle == config.title %}{{ config.title }}{% else %}{{ ptitle }} | {{ config.title }}{% endif %}</title>
   <meta name="description" content="{{ pdesc }}" />
   <meta name="author" content="{{ config.extra.author | default(value='pratyay') }}" />
-  {% if page_noindex %}
+  {% if is_404 or page_noindex %}
   <meta name="robots" content="noindex, follow" />
   {% else %}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   {% endif %}
+  {% if not is_404 %}
   <link rel="canonical" href="{{ purl | safe }}" />
+  {% endif %}
   <link rel="sitemap" type="application/xml" title="Sitemap"
     href="{{ get_url(path='sitemap.xml', trailing_slash=false) | safe }}" />
   <meta name="ahrefs-site-verification" content="d3773a4e761cae81cfc313a1f250e863c527544e86f99edc96fd82d01cceb2cb">
@@ -31,6 +53,8 @@
   <meta property="og:description" content="{{ pdesc }}" />
   <meta property="og:url" content="{{ purl | safe }}" />
   <meta property="og:image" content="{{ og_image_url | safe }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="{{ ptitle }}" />
   {% if page %}
   {% if page.date %}
@@ -80,11 +104,17 @@
   <script async data-goatcounter="{{ config.extra.goatcounter }}" src="https://gc.zgo.at/count.js"></script>
   {% endif %}
 
-  {% if page %}
-  {% set schema_type = "TechArticle" %}
+  {% if is_404 %}
+  {% elif page %}
+  {% set schema_type = page.extra.schema_type | default(value="TechArticle") %}
+  {% if schema_type == "WebPage" %}
   <script
-    type="application/ld+json">{"@context":"https://schema.org","@type":{{ schema_type | json_encode() | safe }},"headline":{{ ptitle | json_encode() | safe }},"description":{{ pdesc | json_encode() | safe }},"url":{{ purl | json_encode() | safe }},"image":{{ og_image_url | json_encode() | safe }},"author":{"@type":"Person","name":{{ config.extra.author | default(value='pratyay') | json_encode() | safe }}},"publisher":{"@type":"Person","name":{{ config.extra.author | default(value='pratyay') | json_encode() | safe }}}{% if page.date %},"datePublished":{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% endif %}{% if page.updated %},"dateModified":{{ page.updated | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% elif page.date %},"dateModified":{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% endif %},"isPartOf":{"@type":"WebSite","name":{{ config.title | json_encode() | safe }},"url":{{ config.base_url | json_encode() | safe }}}}</script>
-  {% if page.ancestors and page.ancestors | length > 0 %}
+    type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ ptitle | json_encode() | safe }},"description":{{ pdesc | json_encode() | safe }},"url":{{ purl | json_encode() | safe }},"isPartOf":{"@type":"WebSite","name":{{ config.title | json_encode() | safe }},"url":{{ config.base_url | json_encode() | safe }}}}</script>
+  {% else %}
+  <script
+    type="application/ld+json">{"@context":"https://schema.org","@type":{{ schema_type | json_encode() | safe }},"headline":{{ ptitle | json_encode() | safe }},"description":{{ pdesc | json_encode() | safe }},"url":{{ purl | json_encode() | safe }},"mainEntityOfPage":{"@type":"WebPage","@id":{{ purl | json_encode() | safe }}},"image":{{ og_image_url | json_encode() | safe }},"author":{"@type":"Person","name":{{ config.extra.author | default(value='pratyay') | json_encode() | safe }}},"publisher":{"@type":"Person","name":{{ config.extra.author | default(value='pratyay') | json_encode() | safe }}}{% if page.date %},"datePublished":{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% endif %}{% if page.updated %},"dateModified":{{ page.updated | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% elif page.date %},"dateModified":{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%z') | json_encode() | safe }}{% endif %},"isPartOf":{"@type":"WebSite","name":{{ config.title | json_encode() | safe }},"url":{{ config.base_url | json_encode() | safe }}}}</script>
+  {% endif %}
+  {% if page.ancestors and page.ancestors | length > 0 and not page_noindex %}
   {% set_global bc_pos = 1 %}
   <script
     type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{% for ancestor in page.ancestors %}{% set anc = get_section(path=ancestor, metadata_only=true) %}{"@type":"ListItem","position":{{ bc_pos }},"name":{{ anc.title | default(value=config.title) | json_encode() | safe }},"item":{{ anc.permalink | json_encode() | safe }}}{% set_global bc_pos = bc_pos + 1 %},{% endfor %}{"@type":"ListItem","position":{{ bc_pos }},"name":{{ ptitle | json_encode() | safe }},"item":{{ purl | json_encode() | safe }}}]}</script>
@@ -94,12 +124,5 @@
     type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ config.title | json_encode() | safe }},"url":{{ config.base_url | json_encode() | safe }},"description":{{ config.description | json_encode() | safe }},"inLanguage":"en"}</script>
   <script
     type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ ptitle | json_encode() | safe }},"description":{{ pdesc | json_encode() | safe }},"url":{{ purl | json_encode() | safe }},"isPartOf":{"@type":"WebSite","name":{{ config.title | json_encode() | safe }},"url":{{ config.base_url | json_encode() | safe }}}}</script>
-
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M3NNRZ4L"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
   {% endif %}
 </head>

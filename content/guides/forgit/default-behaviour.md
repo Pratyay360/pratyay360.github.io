@@ -3,17 +3,18 @@ title: Default behaviour of forgit
 date: 2026-11-25T18:15:17.912Z
 description: How forgit fans a command out across every forge, and how to perform instance specific operations.
 draft: false
-tags:
-  - cli
-  - forgit
-  - golang
-  - opensource
-  - git
-  - github
-  - gitlab
-  - gitea
-  - forgejo
-  - open-source
+taxonomies:
+  tags:
+    - cli
+    - forgit
+    - golang
+    - opensource
+    - git
+    - github
+    - gitlab
+    - gitea
+    - forgejo
+    - open-source
 isCJKLanguage: false
 headless: false
 ---
@@ -32,6 +33,6 @@ forgit repo create testrepo --instance github --public
 
 ## Related
 
-- [Configure forgit](config) — define forges and custom instances
-- [Forgit, one CLI for all the Git forges](forgit-a-cli-for-all-the-gitforges) — install and overview
+- [Configure forgit](@/guides/forgit/config.md) — define forges and custom instances
+- [Forgit, one CLI for all the Git forges](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md) — install and overview
 

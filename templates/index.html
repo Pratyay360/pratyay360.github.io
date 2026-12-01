@@ -27,8 +27,14 @@
   {% if guides %}
   <h2><i class="fa-solid fa-book-open icon-before" aria-hidden="true"></i>Guides</h2>
   <ul>
+    {%- for sub_path in guides.subsections %}
+    {%- set sub = get_section(path=sub_path, metadata_only=true) %}
+    <li><a href="{{ sub.permalink | safe }}" title="{{ sub.title }}"><i class="fa-solid fa-folder-open icon-before" aria-hidden="true"></i>{{ sub.title }}</a>{% if sub.description %}
+      — {{ sub.description }}{% endif %}
+    </li>
+    {%- endfor %}
     {%- for p in guides.pages %}
-    <li><a href="{{ p.permalink | safe }}" title="{{ p.title }}" accesskey="g"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %}
+    <li><a href="{{ p.permalink | safe }}" title="{{ p.title }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %}
       — {{ p.description }}{% endif %}
     </li>
     {%- endfor %}

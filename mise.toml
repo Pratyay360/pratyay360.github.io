@@ -1,5 +1,6 @@
 [tools]
 aube = "latest"
+biome = "latest"
 "github:sass/dart-sass" = "latest"
 imagemagick = "latest"
 node = "latest"

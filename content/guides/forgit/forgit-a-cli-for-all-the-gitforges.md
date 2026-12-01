@@ -3,18 +3,19 @@ title: Forgit, one cli for all the git forges
 description: One CLI supports GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut.
 date: 2026-11-19T15:35:35.000Z
 draft: false
-tags:
-  - cli
-  - forgit
-  - golang
-  - opensource
-  - git
-  - github
-  - gitlab
-  - gitea
-  - forgejo
-  - open
-  - sourcehut
+taxonomies:
+  tags:
+    - cli
+    - forgit
+    - golang
+    - opensource
+    - git
+    - github
+    - gitlab
+    - gitea
+    - forgejo
+    - open
+    - sourcehut
 isCJKLanguage: false
 slug: forgit-a-cli-for-all-the-gitforges
 headless: false

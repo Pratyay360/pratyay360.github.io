@@ -3,13 +3,14 @@ title: Self hosting Drawy
 description: Run your own instance of drawy the TanStack Start app, the real time worker and Postgres
 date: 2026-11-04T18:43:35.221Z
 draft: false
-tags:
-  - self
-  - hosting
-  - drawy
-  - partyserver
-  - durable
-  - worker
+taxonomies:
+  tags:
+    - self
+    - hosting
+    - drawy
+    - partyserver
+    - durable
+    - worker
 isCJKLanguage: false
 headless: false
 order: 5
@@ -125,5 +126,5 @@ serve the app over HTTPS.
 
 ## Related
 
-- [Privacy and security](privacy-and-security) — what your instance stores
-- [Getting started](getting-started) — using Drawy as an end user
+- [Privacy and security](@/guides/drawy/privacy-and-security.md) — what your instance stores
+- [Getting started](@/guides/drawy/getting-started.md) — using Drawy as an end user

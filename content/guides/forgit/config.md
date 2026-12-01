@@ -3,17 +3,18 @@ title: Configure forgit
 description: Point one config file at every forge and wire in tokens from password managers.
 date: 2026-11-26T06:36:30.601Z
 draft: false
-tags:
-  - cli
-  - forgit
-  - golang
-  - opensource
-  - git
-  - github
-  - gitlab
-  - gitea
-  - forgejo
-  - open-source
+taxonomies:
+  tags:
+    - cli
+    - forgit
+    - golang
+    - opensource
+    - git
+    - github
+    - gitlab
+    - gitea
+    - forgejo
+    - open-source
 slug: configure-forgit
 isCJKLanguage: false
 headless: false
@@ -104,4 +105,4 @@ url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
 
-`name` is the value you pass to `--instance` on the command line. See [Default behaviour](default-behaviour) for how commands fan out across instances.
+`name` is the value you pass to `--instance` on the command line. See [Default behaviour](@/guides/forgit/default-behaviour.md) for how commands fan out across instances.

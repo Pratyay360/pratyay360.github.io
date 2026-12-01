@@ -1,7 +1,7 @@
 {
 	"name": "Pratyay Docs",
 	"short_name": "Pratyay Docs",
-	"description": "Developer documentation, setup guides, and technical reference for Ensor, Dynamic UPI QR, Drawy, Newsy, and open-source tools.",
+	"description": "Developer documentation, setup guides, and technical reference for Drawy, DrawX, ensor, forgit, LightCMS, and open-source tools by Pratyay Mustafi.",
 	"start_url": "https://pratyay360.github.io/",
 	"scope": "https://pratyay360.github.io/",
 	"display": "standalone",

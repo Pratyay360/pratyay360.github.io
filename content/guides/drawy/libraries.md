@@ -1,15 +1,14 @@
 ---
 title: Libraries
-description: "Reuse shapes across canvases by saving libraries from the public Excalidraw "
+description: "Reuse shapes across canvases by saving libraries from the public Excalidraw catalog."
 date: 2026-11-04T18:43:35.221Z
 draft: false
-tags:
-  - library
-  - excalidraw
-  - cloudflare
-  - collaboration
-isCJKLanguage:
-headless:
+taxonomies:
+  tags:
+    - library
+    - excalidraw
+    - cloudflare
+    - collaboration
 ---
 
 A library is a reusable set of shapes icons, diagram pieces, UI mockups that you can drop onto any canvas. 
@@ -50,5 +49,5 @@ library.
 
 ## Related
 
-- [Getting started](getting-started) — where the library panel lives
-- [Privacy and security](privacy-and-security) — libraries never reach the server
+- [Getting started](@/guides/drawy/getting-started.md) — where the library panel lives
+- [Privacy and security](@/guides/drawy/privacy-and-security.md) — libraries never reach the server

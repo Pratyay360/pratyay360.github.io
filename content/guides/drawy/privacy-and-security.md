@@ -5,7 +5,8 @@ order: 4
 slug: privacy-and-security
 date: 2026-11-04T18:43:35.221Z
 draft: false
-tags:
+taxonomies:
+  tags:
     - drawy
     - privacy
     - security
@@ -43,7 +44,7 @@ Report security issues through [GitHub issues](https://github.com/Pratyay360/dra
 
 ## Related
 
-- [Sharing and collaboration](sharing) — who can see a canvas
-- [Self hosting](selfhost) — keep data on your own database
+- [Sharing and collaboration](@/guides/drawy/sharing.md) — who can see a canvas
+- [Self hosting](@/guides/drawy/selfhost.md) — keep data on your own database
 
-![s](https://i.ibb.co/TBKGbjM1/Screenshot-2026-11-04-at-17-05-26-Drawy-png.png)
+![Drawy privacy and canvas view screenshot](https://i.ibb.co/TBKGbjM1/Screenshot-2026-11-04-at-17-05-26-Drawy-png.png)

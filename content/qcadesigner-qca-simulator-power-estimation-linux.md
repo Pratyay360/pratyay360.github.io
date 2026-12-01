@@ -1,18 +1,17 @@
 ---
 title: QCADesigner-E is now available on Linux
 description: >-
-  QCADesigner-E with estimation for Quantum dot Cellular Automata (QCA)
-  circuits. Is now available as a portable Linux AppImage, so researchers can
-  run it on a wide range of modern Linux distributions without installing
-  dependencies or building from source
+  QCADesigner-E for Quantum-dot Cellular Automata (QCA) power estimation is now
+  available as a portable Linux AppImage with no build step or dependencies.
 date: '2026-11-20T07:21:35.873Z'
 draft: false
 slug: qcadesigner-qca-simulator-power-estimation-linux
-tags:
-  - qcadesigner-e
-  - qca
-  - appimage
-  - linux
+taxonomies:
+  tags:
+    - qcadesigner-e
+    - qca
+    - appimage
+    - linux
 ---
 > Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run. In other words, each AppImage has no dependencies other than what is included in the targeted base operating system(s).
 >
@@ -20,17 +19,17 @@ tags:
 
 AppImages can be downloaded and run directly, without any installation or higher privileges required apps just works on your user space.
 
-![a](https://i.ibb.co/27pyyC7X/image-png.png)
+![QCADesigner-E circuit simulation interface](https://i.ibb.co/27pyyC7X/image-png.png)
 
 
 
 [![QCADesigner-E AppImage](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)
 
-![qcadesigner-e](https://i.ibb.co/Gvrw30yb/Screenshot-2026-09-28-at-02-05-51-QCADesigner-E-App-Images-png.png)
+![QCADesigner-E AppImage download listing](https://i.ibb.co/Gvrw30yb/Screenshot-2026-09-28-at-02-05-51-QCADesigner-E-App-Images-png.png)
 
 I repackaged [QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E) To make life easier for users. I just repackaged the entire app into an isolated containerized app image file which can be downloaded and run, without installing on the system.
 
-![qcadesigner-e](https://i.ibb.co/ZzXzj142/image-png.png)
+![QCADesigner-E running on Linux](https://i.ibb.co/ZzXzj142/image-png.png)
 
 QCADesigner‑E is available as an AppImage, which means “one app = one file”. It can be downloaded and run on the latest systems without needing a package manager, and nothing gets changed in your system. appimages are single file applications that run on most Modern Systems. Download a file make it executable, and run. No extra step needed. Most appimages runs on any Linux distributions natively also it works with BSD, mac os and windows like systems.  
 

@@ -6,15 +6,16 @@ description: >-
 date: '2026-11-17T10:27:07.328Z'
 slug: lightcms
 draft: false
-tags:
-  - lightcms
-  - opensource
-  - git-based-cms
-  - ai
-  - static-site-generator
-  - zola
-  - hugo
-  - astro
+taxonomies:
+  tags:
+    - lightcms
+    - opensource
+    - git-based-cms
+    - ai
+    - static-site-generator
+    - zola
+    - hugo
+    - astro
 ---
 [LightCMS](https://www.lightcms.me/) Is an easy to use, interactive, Git based CMS built to help you discover the hidden writer in you and fall in love with writing again.
 

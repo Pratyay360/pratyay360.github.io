@@ -3,12 +3,13 @@ title: Sharing and collaboration
 description: Share a canvas with a public link or another Drawy user, and follow the live edits.
 date: 2026-11-04T18:43:35.221Z
 order: 2
-tags:
-  - drawy
-  - collaboration
-  - self-hosting
-  - collaborative
-  - cloudflare
+taxonomies:
+  tags:
+    - drawy
+    - collaboration
+    - self-hosting
+    - collaborative
+    - cloudflare
 ---
 
 A canvas can be shared two ways: with a public read-only link, or with an invite
@@ -61,5 +62,5 @@ a removed collaborator loses edit access on their next load.
 
 ## Related
 
-- [Getting started](getting-started) — create a canvas to share
-- [Privacy and security](privacy-and-security) — what a public link exposes
+- [Getting started](@/guides/drawy/getting-started.md) — create a canvas to share
+- [Privacy and security](@/guides/drawy/privacy-and-security.md) — what a public link exposes

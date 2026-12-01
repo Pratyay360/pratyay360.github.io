@@ -4,13 +4,14 @@ description: Run VN Video Editor on Linux with this unofficial AppImage. Support
 date: 2026-11-19T15:52:35.000Z
 draft: false
 slug: vn-video-editor-appimage
-tags:
-  - AppImage
-  - VlogNow
-  - VN Video Editor
-  - linux
-  - app
-  - video editor
+taxonomies:
+  tags:
+    - AppImage
+    - VlogNow
+    - VN Video Editor
+    - linux
+    - app
+    - video editor
 ---
 
 VN Video Editor (VlogNow) is a popular, free, easy to use video editor for casual users.

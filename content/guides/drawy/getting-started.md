@@ -3,12 +3,13 @@ title: Getting started
 description: Create an account, draw your first canvas and invite someone to join it.
 date: 2026-11-04T18:43:35.221Z
 order: 1
-tags:
-  - pratyay
-  - docs
-  - drawy
-  - cloudflare
-  - excalidraw
+taxonomies:
+  tags:
+    - pratyay
+    - docs
+    - drawy
+    - cloudflare
+    - excalidraw
 ---
 
 Drawy is a collaborative drawing workspace built on Excalidraw. Make an account,
@@ -50,7 +51,7 @@ canvas, and deleting it also removes its saved history.
 
 Open **Share canvas** to publish a read-only link or give another Drawy user
 edit access. Both are covered in
-[Sharing and collaboration](sharing).
+[Sharing and collaboration](@/guides/drawy/sharing.md).
 
 #### Export your work
 
@@ -67,7 +68,7 @@ move between Drawy and the Excalidraw app in either direction.
 
 ## Where to go next
 
-- [Sharing and collaboration](sharing) — public links, invites, version history
-- [Libraries](libraries) — reuse shapes across canvases
-- [Privacy and security](privacy-and-security) — what is stored and for how long
-- [Self hosting](selfhost) — run your own instance
+- [Sharing and collaboration](@/guides/drawy/sharing.md) — public links, invites, version history
+- [Libraries](@/guides/drawy/libraries.md) — reuse shapes across canvases
+- [Privacy and security](@/guides/drawy/privacy-and-security.md) — what is stored and for how long
+- [Self hosting](@/guides/drawy/selfhost.md) — run your own instance
