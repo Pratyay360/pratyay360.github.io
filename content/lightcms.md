@@ -1,42 +1,49 @@
 ---
-title: LightCMS Git Based CMS for Static Sites
+title: "LightCMS: Git-Based CMS for Static Sites"
 description: >-
-  LightCMS the Git based CMS for static sites. Write and publish Markdown with
-  front matter using Zola, Hugo, Astro, or Jekyll; every edit is a commit
+  LightCMS is an open-source Git-based CMS with a live WYSIWYG preview for
+  Zola, Hugo, Astro, Jekyll, and Eleventy. Every edit is a Git commit.
 date: '2026-11-17T10:27:07.328Z'
+updated: '2026-12-02T00:00:00Z'
 slug: lightcms
 draft: false
 taxonomies:
   tags:
     - lightcms
-    - opensource
+    - open-source
     - git-based-cms
     - ai
     - static-site-generator
     - zola
     - hugo
     - astro
+extra:
+  software:
+    name: LightCMS
+    category: DeveloperApplication
+    os: Web, Self-Hosted
+    url: https://www.lightcms.me/
+    repo: https://github.com/light-cms/lightcms
+    license: https://www.apache.org/licenses/LICENSE-2.0
 ---
-[LightCMS](https://www.lightcms.me/) Is an easy to use, interactive, Git based CMS built to help you discover the hidden writer in you and fall in love with writing again.
+[LightCMS](https://www.lightcms.me/) is an easy-to-use, interactive, Git-based CMS built to help you write and publish without fighting your tooling.
 
-Compatible with any static site generator (SSG) that supports front matter schema Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more. [LightCMS](https://www.lightcms.me/) Makes creating, managing, and publishing content effortless.
+Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more—[LightCMS](https://www.lightcms.me/) makes creating, managing, and publishing content effortless.
 
-Whether you're sharing experiences, documenting your journey, or putting thoughts into words, LightCMS turns ideas into published pages without the friction.
+Whether you are sharing experiences, documenting your journey, or publishing technical docs, LightCMS turns Markdown ideas into published pages with zero friction.
 
 ## Why LightCMS?
 
-
-| Problem             | LightCMS Approach                                                                            |
-| ------------------- | -------------------------------------------------------------------------------------------- |
-| CMS for you         | Your content lives in your Git repo as markdown files which can be edited by any text editor |
-| No local preview    | The built‑in WYSIWYG editor displays your content exactly as it will appear.                 |
-| Independent hosting | Deploy anywhere: Netlify, Vercel, Cloudflare Pages, GitHub Pages, your own server, s3 bucket |
-| Not stuck in DB     | Every edit is a Git commit — full history, diffs, rollback                                   |
-
+| Problem             | LightCMS Approach                                                                             |
+| ------------------- | --------------------------------------------------------------------------------------------- |
+| CMS for you         | Your content lives in your Git repo as Markdown files that can be edited by any text editor   |
+| No local preview    | The built-in WYSIWYG editor displays your content as it will appear on your live site         |
+| Independent hosting | Deploy anywhere: Netlify, Vercel, Cloudflare Pages, GitHub Pages, your own server, S3 bucket  |
+| Not stuck in a DB   | Every edit is a Git commit — full history, diffs, and rollback                                |
 
 ## Core Features
 
-### Git Native Content Storage
+### Git-Native Content Storage
 
 - Content = Markdown files + front matter schema
 - Every save = Git commit (signed, if you configure it)
@@ -51,21 +58,21 @@ Whether you're sharing experiences, documenting your journey, or putting thought
 
 ### AI Writing Assistant (optional)
 
-- Inline completions, rephrasing, summarization
-- Runs via OpenAI compatible API (OpenAI, openrouter)
+- Inline completions, rephrasing, and summarization
+- Runs via OpenAI-compatible APIs (OpenAI, OpenRouter)
 - Your content never leaves your infrastructure unless you choose
 
 ### Speech to Text
 
 - Dictate drafts directly in the editor
-- Powered by Whisper compatible API or cloud APIs
+- Powered by Whisper-compatible APIs or cloud APIs
 - Useful for capturing thoughts faster than typing
 
 ### Multiple SSG Support (Static Site Generator Neutral)
 
-LightCMS is designed with the vision of remaining independent of any specific static site generator, providing a configuration free experience.
+LightCMS is designed to remain independent of any specific static site generator, providing a configuration-free editing experience.
 
-### Getting Started
+## Getting Started
 
 ### 1. Try the hosted demo
 
@@ -78,22 +85,21 @@ LightCMS is designed with the vision of remaining independent of any specific st
 git clone https://github.com/light-cms/lightcms
 cd lightcms
 
-## configure it properly 
-
+# Configure environment variables, then build & deploy
 bun run build
 bun run deploy
 ```
 
-### 3. zero configuration by default
+### 3. Zero configuration by default
 
-No configuration file required you can use it as is out of the box with all the features.
+No configuration file is required; you can use LightCMS out of the box with all features enabled.
 
 ## Architecture
 
 ```
 ┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
 │   LightCMS UI   │────▶│   GitHub/GitLab │────▶│  Your SSG Repo  │
-│  (React + Vite) │     │   OAuth + API   │     │ (Markdown + FM) │
+│ (SvelteKit+Vite)│     │   OAuth + API   │     │ (Markdown + FM) │
 └─────────────────┘     └─────────────────┘     └─────────────────┘
         │                                               │
         ▼                                               ▼
@@ -103,48 +109,46 @@ No configuration file required you can use it as is out of the box with all the 
 └─────────────────┘                          └─────────────────┘
 ```
 
-- Frontend: Sveltekit, TypeScript, Vite, Tailwind
-- Auth: GitHub/GitLab OAuth using better auth
+- Frontend: SvelteKit, TypeScript, Vite, Tailwind CSS
+- Auth: GitHub/GitLab OAuth using Better Auth
 
 ## Use Cases
 
 ### Technical Blog / Documentation
 
 - Write posts in a clean editor
-- Preview renders your actual Zola/Hugo/Astro theme
+- Preview renders your actual Zola, Hugo, or Astro theme
 - Publish → Git commit → auto-deploy
 
 ### Product Changelog
 
 - Team writes entries in LightCMS
-- Changelog page pulls from `content/changelog/*.md`
+- Changelog page pulls from `content/changelog/*`
 - Version tags autogenerated from front matter
 
 ### Knowledge Base / Wiki
 
 - Hierarchical collections (`docs/getting-started/`, `docs/api/`)
 - Cross-references via front matter `links` field
-- Search via Pagefind/Algolia on generated site
+- Search via Pagefind or Algolia on your generated site
 
-### Newsletter (à la utterances)
+### Newsletter
 
 - Write issues in LightCMS
 - GitHub Action compiles to email via your template
-- Sent via Resend/SendGrid/Postmark
+- Sent via Resend, SendGrid, or Postmark
 
 ## Pricing
 
-Free only 
-
-Every edition is fully featured no artificial limits.
+Free and open source. Every edition is fully featured with no artificial limits.
 
 ## Links
 
-- 🌐 **Live demo**: [https://www.lightcms.me/](https://www.lightcms.me/)
-- 📦 **GitHub**: [https://github.com/light-cms/lightcms](https://github.com/light-cms/lightcms)
-- 📖 **Docs**: [https://lightcms.me/docs](https://lightcms.me/docs)
-- 💬 **Discord**: [https://discord.gg/sm4S8src7V](https://discord.gg/sm4S8src7V)
-- 🐛 **Issues**: [https://github.com/light-cms/lightcms/issues](https://github.com/light-cms/lightcms/issues)
-- 📜 **License**: Apache 2.0
+- Live demo: [https://www.lightcms.me/](https://www.lightcms.me/)
+- GitHub: [https://github.com/light-cms/lightcms](https://github.com/light-cms/lightcms)
+- Docs: [https://lightcms.me/docs](https://lightcms.me/docs)
+- Discord: [https://discord.gg/sm4S8src7V](https://discord.gg/sm4S8src7V)
+- Issues: [https://github.com/light-cms/lightcms/issues](https://github.com/light-cms/lightcms/issues)
+- License: Apache 2.0
 
-**LightCMS is built by developers who got tired of fighting CMSs. If it helps you write, [star the repo](https://github.com/light-cms/lightcms).**
+LightCMS is built by developers who got tired of fighting traditional CMSs. If it helps you write, [star the repo](https://github.com/light-cms/lightcms).

@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: How this documentation site handles analytics and how to contact Pratyay Mustafi.
+description: How Pratyay Docs handles analytics (GoatCounter, Microsoft Clarity), server logs, Giscus comments, and external contact links.
 weight: 99
 date: 2026-11-17T10:25:42.235Z
 draft: false
@@ -35,7 +35,7 @@ Like most websites, hosting providers and CDNs may record basic technical logs (
 
 These pages include or link to a small number of third parties. They only see your data if your browser loads them or you click through:
 
-- **Contact form (Youform):** The `Contact us` button in the footer links to [https://app.youform.com/forms/8kgi7jvm](https://app.youform.com/forms/8kgi7jvm). Anything you type there is handled by Youform, not by us. Only contact us there if you are comfortable with that.
+- Contact form (Youform): The `Contact us` button in the footer links to [https://app.youform.com/forms/8kgi7jvm](https://app.youform.com/forms/8kgi7jvm). Anything you type there is handled by Youform, not by us. Only contact us there if you are comfortable with that.
 - Comments (giscus): Article pages load a comment widget from [giscus.app](https://giscus.app/) backed by GitHub Discussions. Loading the widget sends standard request information to giscus; signing in, reacting, or commenting is handled through GitHub.
 
 We do not sell or share personal data with anyone — as there is nothing to sell or share.

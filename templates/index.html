@@ -9,10 +9,12 @@
     {{ section.content | safe }}
   </div>
   {% if section.pages | length > 0 %}
-  <h2><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>Pages</h2>
+  <h2><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>Documentation &amp; Projects</h2>
   <ul>
     {% for p in section.pages %}
-    <li><a href="{{ p.permalink | safe }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a></li>
+    {% if not (p.extra and p.extra.noindex) and p.slug != "privacy" %}
+    <li><a href="{{ p.permalink | safe }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %} — {{ p.description }}{% endif %}</li>
+    {% endif %}
     {% endfor %}
   </ul>
   {% endif %}
@@ -23,7 +25,6 @@
     {{ page.content | safe }}
   </div>
   {% endif %}
-  {% set guides = get_section(path="guides/_index.md") %}
   {% if guides %}
   <h2><i class="fa-solid fa-book-open icon-before" aria-hidden="true"></i>Guides</h2>
   <ul>

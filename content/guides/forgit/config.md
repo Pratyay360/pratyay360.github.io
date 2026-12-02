@@ -1,26 +1,26 @@
 ---
-title: Configure forgit
-description: Point one config file at every forge and wire in tokens from password managers.
+title: Configure Forgit & Password Manager Tokens
+description: Configure Forgit in ~/.config/forgit/config.toml for GitHub, GitLab, Forgejo, Gitea, Bitbucket, SourceHut, and rbw/Doppler/sops token commands.
 date: 2026-11-26T06:36:30.601Z
+updated: '2026-12-02T00:00:00Z'
 draft: false
 taxonomies:
   tags:
     - cli
     - forgit
-    - golang
-    - opensource
+    - go
+    - open-source
     - git
     - github
     - gitlab
     - gitea
     - forgejo
-    - open-source
 slug: configure-forgit
 isCJKLanguage: false
 headless: false
 ---
 
-ForGit reads every forge from a single file at `$HOME/.config/forgit/config.toml`. Configure each forge once and every command can target it.
+Forgit reads every forge from a single file at `$HOME/.config/forgit/config.toml`. Configure each forge once and every command can target it.
 
 ## A full example
 
@@ -63,7 +63,7 @@ With [rbw](https://github.com/doy/rbw):
 token = "rbw get GITHUB_PAT"
 ```
 
-With [doppler](https://www.doppler.com/):
+With [Doppler](https://www.doppler.com/):
 
 ```toml
 [[instance]]
@@ -75,7 +75,7 @@ token = "doppler secrets --json --project test | jq '.DISROOT_PAT.computed'"
 
 ## Raw tokens
 
-You can also write the token directly. Keep the file safe for  example, encrypt it with [sops](https://getsops.io/) or use something like [pass](https://www.passwordstore.org/)
+You can also write the token directly. Keep the file safe—for example, encrypt it with [sops](https://getsops.io/) or store it in [pass](https://www.passwordstore.org/):
 
 ```toml
 [github]
@@ -95,7 +95,7 @@ token = "srht-token"
 
 ## Custom instances
 
-Add any self-hosted forge with an `[[instance]]` table — `type` selects which API it speaks:
+Add any self-hosted forge with an `[[instance]]` table—`type` selects which API it speaks:
 
 ```toml
 [[instance]]

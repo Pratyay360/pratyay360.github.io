@@ -1,9 +1,10 @@
 ---
-title: QCADesigner-E is now available on Linux
+title: "QCADesigner-E Linux AppImage (QCA Simulator)"
 description: >-
-  QCADesigner-E for Quantum-dot Cellular Automata (QCA) power estimation is now
-  available as a portable Linux AppImage with no build step or dependencies.
+  Run QCADesigner-E on Linux without compiling or installing dependencies.
+  Download the portable x86_64 AppImage for QCA circuit simulation and power estimation.
 date: '2026-11-20T07:21:35.873Z'
+updated: '2026-12-02T00:00:00Z'
 draft: false
 slug: qcadesigner-qca-simulator-power-estimation-linux
 taxonomies:
@@ -12,28 +13,42 @@ taxonomies:
     - qca
     - appimage
     - linux
+extra:
+  image: assets/qcadesigner-e-gui.png
+  image_width: 1275
+  image_height: 775
+  software:
+    name: QCADesigner-E AppImage
+    category: EducationalApplication
+    os: Linux
+    url: https://github.com/Pratyay360/QCADesigner-E
+    download_url: https://github.com/Pratyay360/QCADesigner-E/releases/download/main/QCADesignerE-x86_64.AppImage
+    repo: https://github.com/Pratyay360/QCADesigner-E
+  faq:
+    - q: Do I need root privileges or extra libraries to run the QCADesigner-E AppImage?
+      a: No. The AppImage bundles its runtime dependencies into a single executable file that runs directly in user space without root access or modifying system packages.
+    - q: Is this AppImage an official release from the University of Bremen?
+      a: No. The simulator and energy model were created by the University of Bremen team (FSillT/QCADesigner-E). This AppImage is an unmodified community packaging effort by Pratyay Mustafi.
 ---
-> Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run. In other words, each AppImage has no dependencies other than what is included in the targeted base operating system(s).
+> Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run, with no dependencies beyond what is included in the target base operating system.
 >
-> Trusted. AppImage format is ideal for upstream packaging, which means that you get the software directly from the original author(s) without any intermediaries, exactly in the way the author(s) intended. And quickly.
+> Trusted. AppImages run in user space without installation, package manager conflicts, or root privileges.
 
-AppImages can be downloaded and run directly, without any installation or higher privileges required apps just works on your user space.
+AppImages can be downloaded and launched directly—just download, make executable, and run.
+
+![QCADesigner-E circuit simulation GUI running on Linux](/assets/qcadesigner-e-gui.png)
 
 ![QCADesigner-E circuit simulation interface](https://i.ibb.co/27pyyC7X/image-png.png)
 
-
-
-[![QCADesigner-E AppImage](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)
+[![QCADesigner-E AppImage release preview](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)
 
 ![QCADesigner-E AppImage download listing](https://i.ibb.co/Gvrw30yb/Screenshot-2026-09-28-at-02-05-51-QCADesigner-E-App-Images-png.png)
 
-I repackaged [QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E) To make life easier for users. I just repackaged the entire app into an isolated containerized app image file which can be downloaded and run, without installing on the system.
+I repackaged [QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E) into a single isolated AppImage so researchers and students can run Quantum-dot Cellular Automata (QCA) power estimation on modern Linux distributions without compiling legacy dependencies from source.
 
-![QCADesigner-E running on Linux](https://i.ibb.co/ZzXzj142/image-png.png)
+![QCADesigner-E power estimation simulation on Linux](https://i.ibb.co/ZzXzj142/image-png.png)
 
-QCADesigner‑E is available as an AppImage, which means “one app = one file”. It can be downloaded and run on the latest systems without needing a package manager, and nothing gets changed in your system. appimages are single file applications that run on most Modern Systems. Download a file make it executable, and run. No extra step needed. Most appimages runs on any Linux distributions natively also it works with BSD, mac os and windows like systems.  
-
-Any restrictions? Not as such it’s just repackaging of the original QCADesigner‑E project. The original project is open source and the repackaging introduces no amount of modification to the original software.
+## Quick Start
 
 ```bash
 wget https://github.com/Pratyay360/QCADesigner-E/releases/download/main/QCADesignerE-x86_64.AppImage
@@ -41,54 +56,51 @@ chmod +x QCADesignerE-x86_64.AppImage
 ./QCADesignerE-x86_64.AppImage
 ```
 
-### Where to get it
+There are no restrictions added: this is an unmodified repackaging of the open-source QCADesigner-E software.
 
+## Where to Get QCADesigner-E
 
-|                     |                                                                                                                                    |
+| Source              | Link                                                                                                                               |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| appimagehub         | [https://appimage.github.io/QCADesigner-E/](https://appimage.github.io/QCADesigner-E/)                                             |
-| portable Linux apps | [https://portable-linux-apps.github.io/en/app/qcadesigner-e.html](https://portable-linux-apps.github.io/en/app/qcadesigner-e.html) |
-| original website    | [https://fsillt.github.io/QCADesigner-E/](https://fsillt.github.io/QCADesigner-E/)                                                 |
-| sourceforge         | [https://sourceforge.net/projects/qcadesigner-e/](https://sourceforge.net/projects/qcadesigner-e/)                                 |
-| repackage repo      | [https://github.com/Pratyay360/QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E)                                         |
-| original repo       | [https://github.com/FSillT/QCADesigner-E](https://github.com/FSillT/QCADesigner-E)                                                 |
+| AppImageHub         | [https://appimage.github.io/QCADesigner-E/](https://appimage.github.io/QCADesigner-E/)                                             |
+| Portable Linux Apps | [https://portable-linux-apps.github.io/en/app/qcadesigner-e.html](https://portable-linux-apps.github.io/en/app/qcadesigner-e.html) |
+| Original website    | [https://fsillt.github.io/QCADesigner-E/](https://fsillt.github.io/QCADesigner-E/)                                                 |
+| SourceForge         | [https://sourceforge.net/projects/qcadesigner-e/](https://sourceforge.net/projects/qcadesigner-e/)                                 |
+| Repackage repo      | [https://github.com/Pratyay360/QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E)                                         |
+| Original repo       | [https://github.com/FSillT/QCADesigner-E](https://github.com/FSillT/QCADesigner-E)                                                 |
 
+## Can I Use It for Free?
 
-### Can I Use It for Free?
+Yes. The original code belongs to its authors—see the [upstream QCADesigner-E project page](https://fsillt.github.io/QCADesigner-E/). Details of the AppImage build recipe are available in the [repackaging GitHub repository](https://github.com/Pratyay360/QCADesigner-E).
 
-Yes. The original code belongs to its authors see the project page [here](https://fsillt.github.io/QCADesigner-E/). I have simply repackaged the application; details of the repackaging are available on my [GitHub repository](https://github.com/Pratyay360/QCADesigner-E).  
-
-The simulator and the underlying energy model were developed by the University of Bremen team. This AppImage is my packaging effort and is not affiliated with them. If you encounter any issues with the package, please [open an issue](https://github.com/Pratyay360/QCADesigner-E/issues).
-
-The goal of this project is to make the tool readily available on any modern Linux system without relying on host‑specific dependencies.
+The simulator and underlying energy model were developed by the University of Bremen team. This AppImage is an independent packaging effort and is not affiliated with them. If you encounter packaging issues, please [open an issue on GitHub](https://github.com/Pratyay360/QCADesigner-E/issues).
 
 ---
 
-> ## AppImage: One File, Any Linux Distro
->
-> Linux packaging has long suffered from fragmentation: developers must build separate packages for Ubuntu, Debian, Fedora, openSUSE, and many other distributions, each with its own library versions, packaging rules, and release cycles. For users, this often means being stuck with outdated versions on stable distros; for developers, it means extra work just to reach the same audience.
->
-> **AppImage takes a different approach: one app = one file.**
->
-> ### What Is an AppImage?
->
-> An AppImage bundles an application, its runtime dependencies, and all required resources into a single executable file. To use it, you simply:
->
-> 1. Download the file.
-> 2. Make it executable.
-> 3. Run it.
->
-> No installation, no root permissions, and no modifications to the host system are required.
->
-> ### Why Users Prefer AppImages
->
-> - **Run the latest version** On a stable distribution that otherwise ships an older one.    
->
-> - **Portability:** Carry the app and its data on a USB drive and run it on any Linux machine.  
-> - **No admin rights needed** in app images app stays on the user space.
->
-> Since AppImages run entirely outside the core system in an isolated manner, one can safely experiment with multiple versions. If a newer build proves buggy, simply delete it and revert to the previous version making AppImages an ideal solution for testing nightly or continuous builds.
+## AppImage: One File, Any Linux Distro
 
-[![appimage](https://i.ibb.co/q3q9W2qV/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://appimage.github.io/QCADesigner-E/)
+Linux packaging has long suffered from fragmentation: developers must build separate packages for Ubuntu, Debian, Fedora, openSUSE, and other distributions, each with different library versions and release cycles. For users, this often means being stuck with older builds or broken dependencies.
 
-[![portable-linux-apps](https://i.ibb.co/q3q9W2qV/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://portable-linux-apps.github.io/en/app/qcadesigner-e.html)
+AppImage takes a different approach: one app = one file.
+
+### What Is an AppImage?
+
+An AppImage bundles an application, its runtime dependencies, and required resources into a single executable file. To use it, you simply:
+
+1. Download the file.
+2. Make it executable (`chmod +x`).
+3. Run it.
+
+No installation, no root permissions, and no modifications to your host system are required.
+
+### Why Users Prefer AppImages
+
+- Run the latest version on a stable distribution that otherwise ships older packages.
+- Portability: Carry the app and your data on a USB drive and run it on any x86_64 Linux machine.
+- No admin rights needed: Everything stays cleanly in user space.
+
+Because AppImages run outside the core system in isolation, you can test multiple versions side by side or remove an app simply by deleting a single file.
+
+[![Download QCADesigner-E on AppImageHub](https://i.ibb.co/q3q9W2qV/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://appimage.github.io/QCADesigner-E/)
+
+[![Download QCADesigner-E on Portable Linux Apps](https://i.ibb.co/q3q9W2qV/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://portable-linux-apps.github.io/en/app/qcadesigner-e.html)

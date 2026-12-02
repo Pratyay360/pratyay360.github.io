@@ -1,19 +1,22 @@
 <footer>
   <div class="footer-actions">
-    <a class="contact-cta" href="{{ config.extra.contact_url }}" target="_blank"    ><i class="fa-solid fa-envelope icon-before" aria-hidden="true"></i>Contact us</a>
+    <a class="contact-cta" href="{{ config.extra.contact_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope icon-before" aria-hidden="true"></i>Contact us</a>
   </div>
   <div class="footer-badges">
     <div id="wcb" class="carbonbadge"></div>
   </div>
   <span class="copyright">
     {%- if config.extra.footer -%}
-    © 2026 {{ config.extra.author | default(value="pratyay") }}. {{ config.extra.footer.info | default(value='Powered by Zola.') | safe }}
+    © 2026 {{ config.author | default(value="Pratyay Mustafi") }}. {{ config.extra.footer.info | default(value='Powered by Zola.') | safe }}
     {%- else -%}
-    © 2026. Powered by <a href="https://www.getzola.org"><u>Zola</u></a>.
+    © 2026 <a href="https://pratyay.online/">Pratyay Mustafi</a>. Powered by <a href="https://www.getzola.org"><u>Zola</u></a>.
     {%- endif -%}
   </span>
   <nav class="navigation-footer" aria-label="Footer">
     <ul>
+      <li><a href="{{ get_url(path='guides', trailing_slash=true) | safe }}"><i class="fa-solid fa-book-open icon-before" aria-hidden="true"></i>Guides</a></li>
+      <li><a href="{{ get_url(path='privacy', trailing_slash=true) | safe }}"><i class="fa-solid fa-shield-halved icon-before" aria-hidden="true"></i>Privacy</a></li>
+      <li><a href="{{ get_url(path='rss.xml', trailing_slash=false) | safe }}"><i class="fa-solid fa-rss icon-before" aria-hidden="true"></i>RSS</a></li>
       <li><a href="https://github.com/Pratyay360/pratyay360.github.io"><i class="fa-brands fa-github icon-before" aria-hidden="true"></i>GitHub</a></li>
       <li><a href="https://pratyay.online/" rel="noopener noreferrer"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
     </ul>

@@ -1,6 +1,6 @@
 base_url = "https://pratyay360.github.io"
 title = "Pratyay Docs"
-description = "Developer documentation and setup guides for open-source projects by Pratyay Mustafi."
+description = "Developer documentation, setup guides, and self-hosting notes for open-source tools by Pratyay Mustafi."
 default_language = "en"
 author = "Pratyay Mustafi"
 compile_sass = true
@@ -9,7 +9,7 @@ feed_filenames = ["atom.xml", "rss.xml"]
 minify_html = true
 build_search_index = true
 output_dir = "dist"
-taxonomies = [{ name = "tags", feed = true }]
+taxonomies = [{ name = "tags", feed = false }]
 
 [markdown]
 smart_punctuation = true
@@ -18,7 +18,7 @@ smart_punctuation = true
 theme = "dark-plus"
 
 [extra]
-author = "PRATYAY MUSTAFI"
+author = "Pratyay Mustafi"
 locales = ["en"]
 github = "https://github.com/Pratyay360/pratyay360.github.io"
 site_url = "https://pratyay360.github.io"

@@ -2,19 +2,40 @@
 
 {% block content %}
 <article class="post">
+  {% if section.ancestors and section.ancestors | length > 0 %}
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      {% for ancestor in section.ancestors %}
+      {% set anc = get_section(path=ancestor, metadata_only=true) %}
+      <li><a href="{{ anc.permalink | safe }}">{% if anc.relative_path == "_index" %}Home{% else %}{{ anc.title | default(value=config.title) }}{% endif %}</a></li>
+      {% endfor %}
+      <li aria-current="page">{{ section.title }}</li>
+    </ol>
+  </nav>
+  {% endif %}
   <h1 class="post-title"><i class="fa-solid fa-folder-open icon-before" aria-hidden="true"></i>{{ section.title }}</h1>
+  {% if section.description %}<p class="post-description">{{ section.description }}</p>{% endif %}
   <section class="post-line"></section>
   {% if section.content %}
   <div class="content">
     {{ section.content | safe }}
   </div>
   {% endif %}
-  {% if section.pages | length > 0 %}
+  {% if section.subsections | length > 0 or section.pages | length > 0 %}
+  <h2><i class="fa-solid fa-list icon-before" aria-hidden="true"></i>In this section</h2>
   <ul>
+    {% for sub_path in section.subsections %}
+    {% set sub = get_section(path=sub_path, metadata_only=true) %}
+    <li>
+      <a href="{{ sub.permalink | safe }}"><i class="fa-solid fa-folder-open icon-before" aria-hidden="true"></i>{{ sub.title }}</a>{% if sub.description %} — {{ sub.description }}{% endif %}
+    </li>
+    {% endfor %}
     {% for p in section.pages %}
+    {% if not (p.extra and p.extra.noindex) %}
     <li>
       <a href="{{ p.permalink | safe }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %} — {{ p.description }}{% endif %}
     </li>
+    {% endif %}
     {% endfor %}
   </ul>
   {% endif %}

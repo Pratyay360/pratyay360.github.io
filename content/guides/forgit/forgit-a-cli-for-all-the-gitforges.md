@@ -1,30 +1,37 @@
 ---
-title: Forgit, one cli for all the git forges
-description: One CLI supports GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut.
+title: "Forgit: One CLI for All Git Forges"
+description: Install and use Forgit to manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut.
 date: 2026-11-19T15:35:35.000Z
+updated: '2026-12-02T00:00:00Z'
 draft: false
 taxonomies:
   tags:
     - cli
     - forgit
-    - golang
-    - opensource
+    - go
+    - open-source
     - git
     - github
     - gitlab
     - gitea
     - forgejo
-    - open
     - sourcehut
+extra:
+  software:
+    name: Forgit
+    category: DeveloperApplication
+    os: Linux, macOS, Windows
+    url: https://github.com/Pratyay360/forgit
+    download_url: https://github.com/Pratyay360/forgit/releases
+    repo: https://github.com/Pratyay360/forgit
 isCJKLanguage: false
 slug: forgit-a-cli-for-all-the-gitforges
 headless: false
 ---
 
-Managing code across multiple Git forges can be done with a single CLI, [Git](https://git-scm.com/), why not use one tool to interact with all Git forges from a single place? Why have 10 different tools for the interaction part? 
-like `gh`, `glab`, `fj`, `hut`
+Managing code across multiple Git forges can already be done with a single CLI—[Git](https://git-scm.com/)—so why use 10 different tools like `gh`, `glab`, `fj`, and `hut` just to interact with issues, PRs, and repositories?
 
-**forgit** tries to solve this: one CLI, one command set for all the forges.
+Forgit solves this: one CLI and one command set for all your Git forges.
 
 ```bash
 forgit repos
@@ -58,7 +65,7 @@ scoop bucket add pratyay360 https://github.com/Pratyay360/scoop-bucket
 scoop install pratyay360/forgit
 ```
 
-### [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/) (Windows)
+### [WinGet (Windows)](https://learn.microsoft.com/en-us/windows/package-manager/)
 
 ```powershell
 winget install pratyay360.forgit
@@ -72,13 +79,13 @@ stew install pratyay360/forgit
 
 ### Direct download
 
-[Latest release on github](https://github.com/Pratyay360/forgit)
+[Latest release on GitHub](https://github.com/Pratyay360/forgit/releases)
 
-[![asciicast](https://asciinema.org/a/1273284.svg)](https://asciinema.org/a/1273284)
+[![Forgit multi-forge CLI terminal demo on asciinema](https://asciinema.org/a/1273284.svg)](https://asciinema.org/a/1273284)
 
 ## Configuration
 
-One `$HOME/.config/forgit/config.toml` defines all your forges:
+One `$HOME/.config/forgit/config.toml` file defines all your forges (see the full [Configure Forgit guide](@/guides/forgit/config.md)):
 
 ```toml
 ## $HOME/.config/forgit/config.toml
@@ -103,24 +110,28 @@ token = "echo $SOURCE_HUT_PAT"
 
 [[instance]]
 name = "gitgud"
-type = "gitlab" 
-url = "https://gitgud.io" 
+type = "gitlab"
+url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
 
-## Comparison: forgit vs. forge specific CLIs
+## Comparison: Forgit vs. forge-specific CLIs
 
 | Task               | `gh`                             | `glab`                             | `fj`                                   | `forgit`                                                                  |
 | ------------------ | -------------------------------- | ---------------------------------- | -------------------------------------- | ------------------------------------------------------------------------- |
 | List repos         | `gh repo list`                   | `glab repo list`                   | `fj repo list --hostname codeberg.org` | `forgit repos`                                                            |
-| **Auth per forge** | `gh auth login`                  | `glab auth login`                  | `fj auth login`                        | one config file                                                           |
-| create repo        | `gh repo create test --public`   | `glab repo create demo --public`   | `fj repo create test --public`         | `forgit repo create --instance bitbucket --owner pratyaymustafi testrepo` |
-| delete repo        | `gh repo delete Pratyay360/test` | `glab repo delete Pratyay360/demo` | `fj repo delete <owner>/<repo>`        | `forgit repo delete --instance sourcehut pratyaymustafi/testrepo`         |
+| Auth per forge | `gh auth login`                  | `glab auth login`                  | `fj auth login`                        | One config file                                                           |
+| Create repo        | `gh repo create test --public`   | `glab repo create demo --public`   | `fj repo create test --public`         | `forgit repo create --instance bitbucket --owner pratyaymustafi testrepo` |
+| Delete repo        | `gh repo delete Pratyay360/test` | `glab repo delete Pratyay360/demo` | `fj repo delete <owner>/<repo>`        | `forgit repo delete --instance sourcehut pratyaymustafi/testrepo`         |
 
+## Next Steps
+
+- [Configure Forgit](@/guides/forgit/config.md) — pull tokens dynamically from `rbw`, `doppler`, or `pass`.
+- [Default behaviour of Forgit](@/guides/forgit/default-behaviour.md) — parallel fan-out across forges and `--instance` targeting.
 
 ## Contributing
 
-I am using [mise](https://mise.jdx.dev/) in the process of development to make development environment as identical as possible
+Forgit uses [mise](https://mise.jdx.dev/) during development to keep tooling identical across machines:
 
 ```bash
 git clone https://github.com/Pratyay360/forgit
@@ -129,5 +140,4 @@ mise deps
 mise run test
 ```
 
-
-[Please feel free to suggest any changes you feel important](https://github.com/Pratyay360/forgit) Any kind of contribution is heavily admired.
+[Open an issue or pull request on GitHub](https://github.com/Pratyay360/forgit)—contributions are always welcome.

@@ -1,66 +1,67 @@
 ---
-title: DrawX Offline Whiteboard for Linux
+title: "DrawX Offline Whiteboard (Linux, macOS, Windows)"
 description: >-
-  DrawX is an offline-first whiteboard for Linux, macOS, and Windows. Draw,
-  plan, and brainstorm locally with no cloud, account, or telemetry.
+  DrawX is a fast, 100% offline desktop whiteboard powered by Excalidraw and
+  Tauri for Linux, macOS, and Windows—no cloud, accounts, or telemetry.
 date: '2026-11-17T10:24:05.403Z'
+updated: '2026-12-02T00:00:00Z'
 taxonomies:
   tags:
     - offline
     - whiteboard
     - planning
-    - Tauri
-    - Excalidraw
+    - tauri
+    - excalidraw
+extra:
+  software:
+    name: DrawX
+    category: ProductivityApplication
+    os: Linux, macOS, Windows
+    url: https://github.com/Pratyay360/drawx
+    download_url: https://github.com/Pratyay360/drawx/releases
+    repo: https://github.com/Pratyay360/drawx
 draft: false
 slug: drawx
 ---
-## What [Drawx](https://github.com/Pratyay360/drawx) Is?
+## What is DrawX?
 
-[Drawx](https://github.com/Pratyay360/drawx) Is an offline first, native like desktop application built with Tauri, bringing the full power of [Excalidraw](https://excalidraw.com/) Directly to Linux, macOS, and Windows offline.
+[DrawX](https://github.com/Pratyay360/drawx) is an offline-first, native-like desktop application built with Tauri that brings the full power of [Excalidraw](https://excalidraw.com/) directly to Linux, macOS, and Windows.
 
-Unlike cloud-based diagramming tools that upload your canvases to remote servers,
-[Drawx](https://github.com/Pratyay360/drawx) Executes 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
+Unlike cloud-based diagramming tools that upload your canvases to remote servers, DrawX executes 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
 
-## Why Choose [Drawx](https://github.com/Pratyay360/drawx)?
+## Why Choose DrawX?
 
-- 🔒 Zero Cloud. 100% offline: No external network requests, analytics, or telemetry. Works completely air gapped without an internet connection.
-- ⚡ Instant Launch &amp; Native Performance: Lightweight desktop runtime with near-instant boot times and smooth 60fps canvas panning and zooming.
-- 🔄 **Seamless Auto Updates**: Built with CrabNebula Cloud integration to ensure smooth, secure, and automatic background updates across all operating systems.
-- 📦 **Standard File Formats**: Save, open, and export files in native `.excalidraw` Format, vector SVG, or high resolution PNG.
+- Zero Cloud. 100% offline: No external network requests, analytics, or telemetry. Works completely air-gapped without an internet connection.
+- Instant Launch & Native Performance: Lightweight Tauri desktop runtime with near-instant boot times and smooth 60fps canvas panning and zooming.
+- Seamless Auto-Updates: Built with CrabNebula Cloud integration for smooth, secure background updates across operating systems.
+- Standard File Formats: Save, open, and export files in native `.excalidraw` format, vector SVG, or high-resolution PNG.
 
+![DrawX offline Excalidraw whiteboard canvas screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png)
 
+![DrawX listing on Portable Linux Apps](https://i.ibb.co/fYTptBgN/image-png.png)
 
-![DrawX offline whiteboard screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png)
+## Download DrawX for Your Operating System
 
-![DrawX on Portable Linux Apps](https://i.ibb.co/fYTptBgN/image-png.png)
-
-## Download [DrawX](https://github.com/Pratyay360/drawx/releases) for Your Operating System
-
-Ready to install binaries are available for all major platforms:
-
+Ready-to-install binaries are available from [GitHub Releases](https://github.com/Pratyay360/drawx/releases) and [CrabNebula Cloud releases](https://web.crabnebula.cloud/pratyay/drawx/releases) for all major platforms:
 
 | Operating System             | Package Type      |
-| :---------------------------- | :----------------- |
-| **Ubuntu / Debian / Mint**   | `.deb` (x86\_64)  |
-| **Fedora / RHEL / openSUSE** | `.rpm` (x86\_64)  |
-| **Universal Linux**          | AppImage          |
-| **Linux Flatpak**            | Flatpak           |
-| **macOS (Apple Silicon)**    | `.dmg` (aarch64)  |
-| **macOS (Intel)**            | `.dmg` (x86\_64)  |
-| **Windows Installer**        | NSIS Setup (.exe) |
-| **Windows Portable**         | Standalone (.exe) |
+| :--------------------------- | :---------------- |
+| Ubuntu / Debian / Mint   | `.deb` (x86_64)   |
+| Fedora / RHEL / openSUSE | `.rpm` (x86_64)   |
+| Universal Linux          | AppImage          |
+| Linux Flatpak            | Flatpak           |
+| macOS (Apple Silicon)    | `.dmg` (aarch64)  |
+| macOS (Intel)            | `.dmg` (x86_64)   |
+| Windows Installer        | NSIS Setup (.exe) |
+| Windows Portable         | Standalone (.exe) |
 
+[![Download DrawX on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
 
-[![Download on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
+[![Get DrawX on Flatpark](https://i.ibb.co/gZVLMMZp/68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg)](https://flatpark.org/apps/io.github.pratyay360.drawx/)
 
-[![Get it on Flathub](https://i.ibb.co/gZVLMMZp/68747470733a2f2f666c61747061726b2e6f72672f6261646765732f6765742d69742d6f6e2d666c61747061726b2e737667.jpg)](https://flatpark.org/apps/io.github.pratyay360.drawx/)
+## Need Real-Time Collaboration?
 
+If you need live cursors, shared canvases, and version history with teammates, check out the self-hostable web edition:
 
-
-[Crab nebula cloud: https://web.crabnebula.cloud/pratyay/drawx/releases](https://web.crabnebula.cloud/pratyay/drawx/releases)
-
-
-
-Need real time collaboration with teammates? Check out the web edition:
-
-- [Drawy](@/guides/drawy/_index.md) — Collaborative web drawing workspace with live cursors, shared canvases, and version history.
+- [Drawy overview & self-hosting](@/drawy.md) — Architecture, quick start, and Cloudflare Workers deployment.
+- [Drawy user guides](@/guides/drawy/_index.md) — Step-by-step walkthroughs for sharing, libraries, and privacy.

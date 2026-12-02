@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- set search_url = get_url(path="search", trailing_slash=true) %}
 {%- for entry in entries %}
-{%- if entry.permalink != get_url(path="search", trailing_slash=true) %}
+{%- if entry.permalink != search_url and (entry.permalink | split(pat="/tags/") | length) == 1 %}
     <url>
         <loc>{{ entry.permalink | escape_xml | safe }}</loc>
         {%- if entry.updated %}

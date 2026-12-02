@@ -1,32 +1,48 @@
 ---
-title: Drawy Self hostable Collaborative Whiteboard
-description: Drawy, a multi tenant capable with real time collaboration and version history. Covers setup, self hosting on Cloudflare Workers, and architecture.
+title: "Drawy: Self Hostable Excalidraw Whiteboard"
+description: >-
+  Drawy is a self hostable, collaborative Excalidraw whiteboard with live
+  cursors Cloudflare Workers.
 date: 2026-11-19T14:41:56.828Z
+updated: 2026-12-02T00:00:00Z
 weight: 1
 draft: false
 slug: drawy
 taxonomies:
   tags:
-    - Excalidraw
+    - excalidraw
     - self-hosting
-    - Drawy
-    - postgres
-    - collaborative
-    - whiteboard
+    - drawy
     - collaboration
-    - opensource
-    - wrangler
+    - whiteboard
+    - open-source
+    - cloudflare
+extra:
+  software:
+    name: Drawy
+    category: ProductivityApplication
+    os: Web, Cloudflare Workers
+    url: https://drawy.pratyay.online
+    repo: https://github.com/Pratyay360/drawy
+    license: https://github.com/Pratyay360/drawy
+  faq:
+    - q: Does Drawy require an email address to sign up?
+      a: No. Accounts use only a username and password with no email confirmation or password reset emails.
+    - q: How many canvas snapshots does Drawy version history keep?
+      a: Drawy automatically keeps up to the 50 most recent snapshots per canvas with one click rollback.
 headless: false
 isCJKLanguage: false
 ---
 
-Drawy is a shared drawing workspace powered by Excalidraw. It includes the complete editor—with an infinite canvas, shapes, arrows, freehand tools, frames, and images alongside essential team collaboration: live cursors, shared canvases, version history, and reusable libraries. It all runs on your own infrastructure.
+Drawy is a shared, self hostable drawing workspace powered by Excalidraw. It includes the full Excalidraw editor an infinite canvas, shapes, arrows, freehand tools, frames, and images—alongside team collaboration features: live cursors, shared canvases, version history, and reusable shape libraries.
+
+For step by step user walkthroughs, see the [Drawy Guides](@/guides/drawy/_index.md). If you want an offline desktop app instead of a web workspace, check out [DrawX](@/guides/drawx.md).
 
 ## Quick Start (5 Minutes)
 
 ### 1. Create an Account
 
-No email required. Just a username and password.
+No email required—just pick a username and password.
 
 ```bash
 # Open the hosted version
@@ -35,25 +51,23 @@ open https://drawy.pratyay.online/login
 # Or self-host (see Self-Hosting section below)
 ```
 
-- Usernames: letters, numbers, underscores, hyphens 
-- No email, no confirmation link, no password reset keep credentials safe
+- Usernames : letters, numbers, underscores, and hyphens (lowercased automatically)
 
 ### 2. Start a canvas
 
-Click **New canvas** in the sidebar. Canvases group by last edit date so recent work stays visible.
+Click New canvas in the sidebar. Canvases group by last edit date so recent work stays visible.
 
-Drawy autosaves as you draw. After a short pause the header shows **Saved**. The **Save** Button in the editor header forces an immediate save.
+Drawy autosaves as you draw. After a short pause the header shows Saved The Save button in the editor header forces an immediate save. See [Getting Started with Drawy](@/guides/drawy/getting-started.md) for exporting `.excalidraw`, PNG, and SVG files.
 
-### 3. Share &amp; collaborate
+### 3. Share & collaborate
 
-Open Share canvas to choose access:
-
+Open Share canvas to choose access (see the [Sharing & Collaboration guide](@/guides/drawy/sharing.md) for full details):
 
 | Option                 | Who can open         | Best for                                          |
 | ---------------------- | -------------------- | ------------------------------------------------- |
-| **Private** (default)  | Only you             | Work in progress                                  |
-| **Invite by username** | Specific Drawy user  | Editing together in real time                     |
-| **Read-only link**     | Anyone with the link | Publishing finished drawings, collecting feedback |
+| Private (default)  | Only you             | Work in progress                                  |
+| Invite by username | Specific Drawy user  | Editing together in real time                     |
+| Read-only link     | Anyone with the link | Publishing finished drawings, collecting feedback |
 
 Revoke access anytime without deleting the canvas.
 
@@ -61,34 +75,33 @@ Revoke access anytime without deleting the canvas.
 
 ### Real time collaboration
 
-Multiple people edit the same canvas simultaneously. Live cursors, selections, and strokes appear as they happen — point at a shape instead of describing it.
+Multiple people can edit the same canvas simultaneously. Live cursors, selections, and strokes appear as they happen so you can point at a shape instead of describing it.
 
-Powered by Cloudflare’s Durable Objects. The worker relays updates between users.
+Powered by Cloudflare Durable Objects, the Worker relays Yjs updates between connected users.
 
 ### Version history
 
-Drawy keeps the 50 most recent snapshots per canvas. Open version history → click a snapshot → one-click rollback.
+Drawy keeps the 50 most recent snapshots per canvas. Open History, click a snapshot, and roll back with one click.
 
 ### Libraries
 
-Reusable shape collections (icons, diagram pieces, UI mockups) that work across canvases.
+Reusable shape collections (icons, diagram pieces, UI mockups) work across all your canvases. Read the full [Libraries guide](@/guides/drawy/libraries.md) or browse directly:
 
-- **Public catalog**: Browse [libraries.excalidraw.com](https://libraries.excalidraw.com) From the Libraries sidebar. Search, preview, **Save** to your personal library.
-- **Personal library**: Saved libraries live in browser local Storage — available across canvases in the same browser, not tied to your account.
-- **From canvas**: Select shapes in the editor → add to library via Excalidraw's library panel.
-- **Import from Excalidraw.com**: "Add to library" links on excalidraw.com open directly in Drawy.
+- Public catalog: Browse [libraries.excalidraw.com](https://libraries.excalidraw.com) from the Libraries sidebar, preview items, and click Save to keep them.
+- Personal library: Saved libraries live in browser local storage—available across canvases in the same browser, not tied to your account.
+- From canvas: Select shapes in the editor and add them via Excalidraw's library panel.
+- Import from Excalidraw.com: "Add to library" links on `excalidraw.com` open directly in Drawy.
 
 ## Self Hosting Drawy
 
-Drawy has three components: front end (TanStack Start), real time worker (Cloudflare Durable Objects), and data store (Postgres). All deploy together via `wrangler deploy`.
+Drawy is primarily built around the cloudflare ecosystem. All deploy together via `wrangler deploy`. For an expanded deployment walkthrough, see [Self-Hosting Drawy](@/guides/drawy/selfhost.md).
 
 ### Prerequisites
 
-- **mise** (version/task manager) — `curl https://mise.run \| sh`
-- **PostgreSQL** — Neon, Supabase, or any remote Postgres (pooled URL preferred)
-- **Cloudflare account** — Durable Objects live in the same Worker as the app
+- mise (version/task manager) — [mise.run](https://mise.jdx.dev)
+- Cloudflare account — Durable Objects live in the same Worker as the app
 
-### 1. Clone &amp; install
+### 1. Clone & install
 
 ```bash
 git clone https://github.com/Pratyay360/drawy.git
@@ -98,16 +111,13 @@ mise trust && mise deps
 
 ### 2. Configure environment
 
-
 | Variable            | Required | Purpose                                                             |
 | ------------------- | -------- | ------------------------------------------------------------------- |
-| `DATABASE_URL`      | yes      | Postgres connection string (pooled URL preferred)                   |
-| `SESSION_SECRET`    | yes      | Signs session cookie — `openssl rand -hex 32`                       |
+| `SESSION_SECRET`    | yes      | Signs session cookie — generate with `openssl rand -hex 32`         |
 | `VITE_SITE_URL`     | no       | Canonical app URL (defaults to `https://drawyparty.pratyay.online`) |
 | `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                         |
 
-
-Copy `.env.example` to `.env` and fill in values.
+Copy `.env.example` to `.env` and fill in the values.
 
 ### 3. Create database tables
 
@@ -117,7 +127,7 @@ bun run db:migrate
 bun run db:push
 ```
 
-Applies `src/lib/db/schema.ts` → creates `app_users`, `canvases`, `canvas_versions`.
+Applies `src/lib/db/schema.ts` and creates `app_users`, `canvases`, and `canvas_versions`.
 
 ### 4. Run locally
 
@@ -134,81 +144,75 @@ bun run deploy:dry-run     # Packages worker without uploading
 bun run deploy             # Builds and uploads to Cloudflare
 ```
 
-**wrangler.jsonc** is the single source of truth for worker config: name, compatibility date/flags, `ASSETS` binding, `Main`/`Rooms` Durable Object bindings.
+`wrangler.jsonc` is the single source of truth for worker config: name, compatibility date/flags, `ASSETS` binding, and `Main`/`Rooms` Durable Object bindings.
 
-**Secrets** (set in Cloudflare dashboard or via CLI):
+Secrets (set in Cloudflare dashboard or via CLI):
 
 ```bash
 bunx wrangler secret put DATABASE_URL
 bunx wrangler secret put SESSION_SECRET
 ```
 
-**Operational notes:**
+Operational notes:
 
-- Reverse proxy must forward WebSocket upgrades on `/parties`
-- Image uploads go to via `src/lib/s3.ts` — replace if you want own storage
-- Session cookie marked `Secure` only when `NODE_ENV=production` — serve over HTTPS
-- Lint/format: `mise run lint`, `mise run format` 
+- Your reverse proxy must forward WebSocket upgrades on `/parties`.
+- Image uploads go through `src/lib/s3.ts` — replace this function if you want your own storage.
+- Session cookies are marked `Secure` only when `NODE_ENV=production` — serve over HTTPS.
+- Lint/format: `mise run lint`, `mise run format`.
 
 ---
 
 ## Architecture (for developers)
 
-
 | Layer                   | Technology                                | Role                                           |
 | ----------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Canvas &amp; editor     | Excalidraw                                | Drawing surface, tools, element model          |
-| App shell &amp; routing | TanStack Start + Router                   | Application framework &amp; routes             |
-| API                     | oRPC                                      | Typed API between client &amp; server          |
-| Realtime                | PartyServer on Cloudflare Durable Objects | Presence &amp; Yjs sync for live collaboration |
-| Storage                 | Postgres via Drizzle ORM                  | Persistent canvas storage                      |
-| UI                      | Astryx                                    | Component library &amp; theming                |
+| Canvas & editor         | Excalidraw                                | Drawing surface, tools, element model          |
+| App shell & routing     | TanStack Start + Router                   | Application framework & routes                 |
+| API                     | oRPC                                      | Typed API between client & server              |
+| Realtime                | PartyServer on Cloudflare Durable Objects | Presence & Yjs sync for live collaboration     |
+| UI                      | Astryx                                    | Component library & theming                    |
 
+Data flow:
 
-**Data flow:**
-
-1. Client renders Excalidraw inside TanStack Start app
-2. Live cursors/selections/strokes sync via Cloudflare Durable Objects
-3. Canvases persist to Postgres → enables autosave + version history
+1. Client renders Excalidraw inside the TanStack Start app.
+2. Live cursors, selections, and strokes sync via Cloudflare Durable Objects.
+3. Canvases persist to Postgres, enabling autosave and version history.
 
 ---
 
-## Privacy &amp; Security
+## Privacy & Security
 
 ### What Drawy Stores
 
-- **Account**: Username + password hash (≥2 chars, any hash)
-- **Canvas data**: Content, title, version history (50 snapshots max/canvas)
-- **Sharing settings**: Usernames with access, read-only link status
+- Account: Username + salted password hash.
+- Canvas data: Content, title, version history (50 snapshots max per canvas).
+- Sharing settings: Usernames with access and read-only link status.
 
 ### What Drawy does NOT store
 
 - No email addresses
 - No advertising cookies
-- No third party ad profiles
-- No analytics/tracking
+- No third-party ad profiles
+- No analytics or user tracking
 
 ### Images
 
-Pasted/uploaded images may go to an external host (imgbb.com by default). The saved URL stays with the canvas. Once uploaded, the image lives on that host.
+Pasted or uploaded images may go to an external host (imgbb.com by default). The saved URL stays with the canvas. Once uploaded, the image lives on that host.
 
 ### Sessions & error tracking
 
-May use Sentry (when enabled) for error tracking — collects technical details per its own policy.
+May use Sentry (when enabled) for error tracking, which collects technical details per its own policy.
 
 ### Data removal
-- **Delete canvas**: Remove from sidebar → deletes canvas + version history
-- **Uploaded images**: May persist on external host until removed there
-- **Account removal**: [Contact page](https://drawy.pratyay.online/contact)
 
+- Delete canvas: Remove from the sidebar to delete the canvas and its version history.
+- Uploaded images: May persist on the external host until removed there.
+- Account removal: [Contact page](https://drawy.pratyay.online/contact) — or read the dedicated [Drawy Privacy & Security guide](@/guides/drawy/privacy-and-security.md).
 
+## Resources & Links
 
-## Resources &amp; Links
-
-- 🌐 **Hosted instance**: [https://drawy.pratyay.online](https://drawy.pratyay.online)
-- 📦 **GitHub**: [https://github.com/Pratyay360/drawy](https://github.com/Pratyay360/drawy)
-- 📦 **DrawX repo**: [https://github.com/Pratyay360/drawx](https://github.com/Pratyay360/drawx)
-- 📖 **DrawX downloads**: [https://github.com/Pratyay360/drawx/releases](https://github.com/Pratyay360/drawx/releases)
-- 🏗️ **Self hosting guide**: This page (Self-Hosting section)
-- 🔒 **Privacy details**: Privacy &amp; Security section above
-- 🐛 **Issues**: [https://github.com/Pratyay360/drawy/issues](https://github.com/Pratyay360/drawy/issues)
+- Hosted instance: [https://drawy.pratyay.online](https://drawy.pratyay.online)
+- GitHub: [https://github.com/Pratyay360/drawy](https://github.com/Pratyay360/drawy)
+- DrawX desktop app: [DrawX offline whiteboard](@/guides/drawx.md) ([GitHub](https://github.com/Pratyay360/drawx))
+- Self-hosting walkthrough: [Self-Hosting Drawy](@/guides/drawy/selfhost.md)
+- Issues: [https://github.com/Pratyay360/drawy/issues](https://github.com/Pratyay360/drawy/issues)

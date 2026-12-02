@@ -1,52 +1,67 @@
 ---
 title: Getting Started with Projects & Tools
 description: >-
-  Start here for a short tour of the docs. Find setup guides for Drawy, DrawX,
-  ensor, forgit, LightCMS, and the QCADesigner-E AppImage.
+  Start here for a tour of open-source tools by Pratyay Mustafi: Drawy, DrawX,
+  ensor, forgit, LightCMS, QCADesigner-E, and VN Video Editor.
 weight: 1
 draft: false
 slug: started-projects-tools
 taxonomies:
   tags:
-    - project
-    - pratyay
-    - collaboration
+    - open-source
+    - cli
+    - drawy
     - forgit
-    - ai
     - lightcms
 date: '2023-11-28T19:04:56.670Z'
+updated: '2026-12-02T00:00:00Z'
 ---
-Welcome to the docs. Use the links below to find setup guides, instructions, diagrams, and examples for each project.
+Welcome to the docs. Use the links below to jump directly to installation commands, architecture notes, and configuration examples for each project.
 
 ## Project guides
 
-### 1. Dynamic UPI QR code generator
+### 1. Forgit: one CLI for all Git forges
 
-Create UPI QR codes for payments and links that open payment apps in your browser. The app runs in the browser and uses WebAssembly built with Rust.
+A Go command-line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
 
-- [Dynamic UPI getting started guide](https://dynamic-upi-qr.netlify.app/)
+- [Forgit overview & installation](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md)
+- [Configure Forgit & password managers](@/guides/forgit/config.md)
+- [Default multi-forge behaviour & `--instance`](@/guides/forgit/default-behaviour.md)
 
-### 2. Ensor: find and hide secrets
+### 2. Ensor: find and redact hardcoded secrets
 
-An interactive command-line tool built with Go, Huh, and Bubbletea. It finds secrets written in code, helps hide or remove them, and changes environment files between `.env`, JSON, YAML, and TOML.
+An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hardcoded secrets, extracts and redacts them into `.env` placeholders, and converts environment files between `.env`, JSON, YAML, and TOML.
 
 - [Ensor documentation and installation guide](@/ensor.md)
 
-### 3. Drawy whiteboard tools
+### 3. Drawy & DrawX whiteboards
 
-Whiteboard tools for teamwork and offline use, built on Excalidraw:
+Whiteboard tools for real-time team collaboration and offline desktop use, built on Excalidraw:
 
-- [Drawy web app guide](@/guides/drawy/_index.md) — Guide to the shared workspace, features, self hosting, and privacy.
-- [DrawX desktop app](@/guides/drawx.md) — Private whiteboard that works offline on Linux, macOS, and Windows.
+- [Drawy overview, architecture & self-hosting](@/drawy.md) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
+- [Drawy user guides](@/guides/drawy/_index.md) — Step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
+- [DrawX desktop app](@/guides/drawx.md) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
 
-### 4. QCADesigner-E AppImage
+### 4. LightCMS
 
-A simulator for quantum dot cellular automata. It adds power dissipation estimates to QCADesigner 2.0.3. The AppImage runs on Linux without a build step.
+A Git-native, static-site-generator-neutral CMS with a live WYSIWYG preview for Zola, Hugo, Astro, Jekyll, and Eleventy.
 
-- [QCADesigner-E guide](@/qcadesigner-qca-simulator-power-estimation-linux.md) — Install, run a simulation, and estimate energy dissipation.
+- [LightCMS overview & setup](@/lightcms.md)
 
-### LightCMS
+### 5. QCADesigner-E Linux AppImage
 
-A Git based tool for writing and handling content on static sites that use front matter.
+A portable Linux AppImage for Quantum-dot Cellular Automata (QCA) circuit simulation and energy dissipation estimation, with no build step or host dependencies.
 
-- [LightCMS overview](@/lightcms.md)
+- [QCADesigner-E Linux AppImage guide](@/qcadesigner-qca-simulator-power-estimation-linux.md)
+
+### 6. VN Video Editor (VlogNow) Linux AppImage
+
+An unofficial, Wine-powered AppImage packaging VN Video Editor for Linux with 4K export and keyframe animation.
+
+- [VN Video Editor Linux AppImage guide](@/vn-video-editor-appimage.md)
+
+### 7. Dynamic UPI QR code generator
+
+Create UPI QR codes for payments and browser payment links using Rust compiled to WebAssembly.
+
+- [Dynamic UPI getting started guide](https://dynamic-upi-qr.netlify.app/)

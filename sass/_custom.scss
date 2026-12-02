@@ -1,4 +1,5 @@
 // Site customisations layered on top of the Mabuya theme.
+@use "variables";
 
 .icon-before {
 	margin-inline-end: 0.4em;
@@ -12,6 +13,40 @@
 	margin-top: 0.25rem;
 	color: var(--default-tint);
 	font-style: italic;
+}
+
+.post-meta-sep {
+	margin-inline: 0.45rem;
+	opacity: 0.6;
+}
+
+.breadcrumbs {
+	margin-bottom: 0.75rem;
+	font-family: variables.$sans-serif;
+	font-size: 0.85rem;
+	color: var(--default-tint);
+
+	ol {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 0.25rem 0.45rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	li + li::before {
+		content: "/";
+		margin-inline-end: 0.45rem;
+		opacity: 0.55;
+	}
+
+	li[aria-current="page"] {
+		color: var(--default-shade);
+		font-weight: 700;
+	}
 }
 
 // Footer "Contact us" call to action and carbon badge

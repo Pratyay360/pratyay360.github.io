@@ -13,5 +13,18 @@
     <pagefind-results max-results="20"></pagefind-results>
   </div>
   <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+  <script type="module">
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (q) {
+      customElements.whenDefined("pagefind-input").then(() => {
+        const inputEl = document.querySelector("pagefind-input input");
+        if (inputEl) {
+          inputEl.value = q;
+          inputEl.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+      });
+    }
+  </script>
 </article>
 {% endblock content %}

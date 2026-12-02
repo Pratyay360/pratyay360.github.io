@@ -19,8 +19,18 @@ header {
 	@include variables.transition(all 0.2s ease-out);
 	color: variables.$default-color;
 
+	&-text {
+		display: inline-block;
+		color: variables.$default-shade;
+		font-family: variables.$sans-serif;
+		font-size: 1.5rem;
+		font-weight: 700;
+		line-height: normal;
+		margin: 0.83rem 0;
+	}
+
 	@media (max-width: 600px) {
-		h2 {
+		&-text {
 			margin-bottom: 0.5rem;
 		}
 	}
