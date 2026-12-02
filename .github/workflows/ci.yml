@@ -25,13 +25,16 @@ jobs:
         with:
           submodules: recursive
 
-      - name: cache mise
+      - name: cache mise dependencies
         uses: actions/cache@main
         with:
-          path: ${{ github.workspace }}/.local/share/mise
-          key: ${{ runner.os }}-mise
+          path: |
+            /root/.local/share/mise/installs
+            /root/.local/share/mise/cache
+            /root/.cache/mise
+          key: mise-${{ runner.os }}-${{ hashFiles('mise.toml') }}
           restore-keys: |
-            ${{ runner.os }}-mise
+            mise-${{ runner.os }}-
 
       - name: Install dependencies & building
         shell: bash
