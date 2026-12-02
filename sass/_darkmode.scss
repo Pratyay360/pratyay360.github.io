@@ -33,8 +33,12 @@
 
 .darkmode label i {
 	font-size: 1.25rem;
-	color: var(--grey);
+	color: var(--default-tint);
 	cursor: pointer;
+
+	&:hover {
+		color: var(--default-shade);
+	}
 }
 
 .darkmode .toggle:checked ~ #toggle-label-light {

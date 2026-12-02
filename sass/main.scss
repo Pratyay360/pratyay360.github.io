@@ -14,15 +14,17 @@
 
 // Light theme Colors
 :root {
-	--default-color: #000;
+	color-scheme: light;
+	--default-color: #1a1a1a;
 	--default-shade: #252525;
-	--default-tint: rgba(0, 0, 0, 0.45);
-	--grey: #aaaaaa;
-	--shadow-color: rgba(0, 0, 0, 0.2);
+	--default-tint: rgba(0, 0, 0, 0.62);
+	--grey: #d0d0d5;
+	--shadow-color: rgba(0, 0, 0, 0.16);
 	--code-color: #152f77;
+	--code-background: rgba(0, 0, 0, 0.06);
 	--link-color: #152f77;
-	--background-color: rgba(0, 0, 0, 0.05);
-	--blockquote-color: #555;
+	--background-color: #f4f4f6;
+	--blockquote-color: #4a4a4a;
 	--menu-background: #ffffff;
 	--menu-border: rgba(0, 0, 0, 0.12);
 	--menu-hover: rgba(0, 0, 0, 0.06);
@@ -31,17 +33,19 @@
 
 // Dark theme colors
 [saved-theme="dark"] {
-	--default-color: rgb(255, 255, 255, 0.8);
-	--default-shade: #dddddd;
-	--default-tint: rgb(255, 255, 255, 0.6);
-	--grey: #dadada;
-	--shadow-color: #f8f8f8;
-	--code-color: #bf616a;
+	color-scheme: dark;
+	--default-color: rgba(255, 255, 255, 0.92);
+	--default-shade: #f0f0f0;
+	--default-tint: rgba(255, 255, 255, 0.78);
+	--grey: #45475a;
+	--shadow-color: rgba(0, 0, 0, 0.45);
+	--code-color: #f38ba8;
+	--code-background: #313244;
 	--background-color: #1e1e2e;
 	--link-color: #a6e3a1;
 	--blockquote-color: #cdd6f4;
 	--menu-background: #181825;
-	--menu-border: rgba(255, 255, 255, 0.14);
-	--menu-hover: rgba(255, 255, 255, 0.08);
+	--menu-border: rgba(255, 255, 255, 0.2);
+	--menu-hover: rgba(255, 255, 255, 0.12);
 	--menu-shadow: rgba(0, 0, 0, 0.55);
 }

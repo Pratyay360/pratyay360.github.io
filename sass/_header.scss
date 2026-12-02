@@ -8,9 +8,16 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
+	gap: 1rem;
 
-	@media (max-width: 600px) {
+	@media (max-width: 920px) {
+		padding-inline-end: 3.25rem;
+	}
+
+	@media (max-width: 720px) {
 		flex-direction: column;
+		gap: 0.25rem;
+		padding-inline-end: 1rem;
 		padding-block-end: 0.5rem;
 	}
 }
@@ -18,6 +25,7 @@ header {
 .nav-title {
 	@include variables.transition(all 0.2s ease-out);
 	color: variables.$default-color;
+	flex-shrink: 0;
 
 	&-text {
 		display: inline-block;
@@ -26,12 +34,13 @@ header {
 		font-size: 1.5rem;
 		font-weight: 700;
 		line-height: normal;
+		white-space: nowrap;
 		margin: 0.83rem 0;
 	}
 
-	@media (max-width: 600px) {
+	@media (max-width: 720px) {
 		&-text {
-			margin-bottom: 0.5rem;
+			margin-bottom: 0.25rem;
 		}
 	}
 
@@ -48,7 +57,7 @@ header ul {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
-	gap: 1rem;
+	gap: 0.25rem 0.65rem;
 
 	@media (max-width: 600px) {
 		gap: 0 0.5rem;
@@ -59,8 +68,8 @@ header li {
 	@include variables.transition(all 0.2s ease-out);
 	color: variables.$default-color;
 	display: inline-block;
-	opacity: 0.6;
-	padding: 0.25rem;
+	opacity: 0.78;
+	padding: 0.25rem 0.15rem;
 
 	&:hover,
 	&:focus {
@@ -76,4 +85,6 @@ header .nav-link {
 	display: inline-flex;
 	align-items: center;
 	min-height: 44px;
+	font-size: 0.92rem;
+	white-space: nowrap;
 }

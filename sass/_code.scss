@@ -6,7 +6,7 @@ code {
 }
 
 code {
-	background-color: variables.$grey;
+	background-color: variables.$code-background;
 	border-radius: 3px;
 	color: variables.$code-color;
 	// font-size: 85%;
@@ -16,9 +16,7 @@ code {
 pre {
 	margin: 0 0 1rem;
 	overflow: auto;
-
-	padding: 0.25rem 0.5rem;
-	overflow: auto;
+	padding: 0.5rem 0.75rem;
 	border-radius: 5px;
 }
 
@@ -32,12 +30,11 @@ pre code {
 }
 
 pre[data-linenos] {
-	padding: 1rem 0;
 	padding: 0;
 }
 pre table td {
 	padding: 0 0.25rem;
-	color: var(--pf-background);
+	color: inherit;
 	border: 0;
 	border-right: 1px solid variables.$default-tint;
 }
@@ -57,7 +54,7 @@ pre table {
 }
 
 .highlight {
-	background-color: variables.$grey;
+	background-color: variables.$code-background;
 	border-radius: 3px;
 	margin: 0 0 1rem;
 	// line-height: 1.2;

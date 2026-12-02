@@ -68,7 +68,7 @@ a {
 
 ::selection {
 	background: rgba(102, 51, 153, 0.393);
-	color: --pf-background;
+	color: #ffffff;
 }
 
 blockquote {
@@ -104,7 +104,7 @@ table {
 table thead th,
 table tfoot th {
 	color: variables.$default-shade;
-	background: --shadow-color;
+	background: var(--menu-hover);
 }
 
 table caption {
@@ -127,7 +127,6 @@ footer,
 }
 
 @media (max-width: 600px) {
-
 	main,
 	footer,
 	.nav-container {
@@ -167,7 +166,7 @@ a div p {
 // Footnotes
 .footnote-definition {
 	sup {
-		top: -0.2 0.5em;
+		top: -0.25em;
 		font-size: 0.75em;
 		display: inline;
 	}
