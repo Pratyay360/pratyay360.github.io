@@ -5,6 +5,7 @@ biome = "latest"
 imagemagick = "latest"
 "npm:pagefind" = "latest"
 zola = "latest"
+node = "latest"
 
 [settings]
 experimental = true
