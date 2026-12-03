@@ -87,7 +87,7 @@ Drawy is primarily built around the cloudflare ecosystem. All deploy together vi
 ### Prerequisites
 
 - mise (version/task manager) — [mise.jdx.dev](https://mise.jdx.dev)
-- Cloudflare account — Durable Objects live in the same Worker as the app
+- Cloudflare account (necessary to deploy app)
 
 ### 1. Clone &amp; install
 
