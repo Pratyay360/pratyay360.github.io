@@ -100,11 +100,11 @@ mise trust && mise deps
 ### 2. Configure environment
 
 
-| Variable            | Required | Purpose                                                             |
-| ------------------- | -------- | ------------------------------------------------------------------- |
-| `SESSION_SECRET`    | yes      | Signs session cookie — generate with `openssl rand -hex 32`         |
-| `VITE_SITE_URL`     | no       | Canonical app URL (defaults to `https://drawyparty.pratyay.online`) |
-| `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                         |
+| Variable            | Required | Purpose                                                        |
+| ------------------- | -------- | -------------------------------------------------------------- |
+| `SESSION_SECRET`    | yes      | Signs session cookie — generate with `openssl rand -hex 32`    |
+| `VITE_SITE_URL`     | no       | Canonical app URL (defaults to `https://drawy.pratyay.online`) |
+| `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                    |
 
 
 Copy `.env.example` to `.env` and fill in the values.
