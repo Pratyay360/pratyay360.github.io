@@ -107,7 +107,7 @@ mise trust && mise deps
 | `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                    |
 
 
-Copy `.env.example` to `.env` and fill in the values.
+Copy `.env.example` to `.env` And fill in the values.
 
 ### 3. Create database tables
 
