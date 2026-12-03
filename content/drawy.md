@@ -1,10 +1,10 @@
 ---
-title: "Drawy: Self Hostable Excalidraw Whiteboard"
+title: Drawy Self Hostable Excalidraw built for cloudflare's edge
 description: >-
   Drawy is a self hostable, collaborative Excalidraw whiteboard with live
   cursors Cloudflare Workers.
-date: 2026-11-19T14:41:56.828Z
-updated: 2026-12-02T00:00:00Z
+date: '2026-11-19T14:41:56Z'
+updated: '2026-12-02T00:00:00Z'
 draft: false
 slug: drawy
 tags:
@@ -15,19 +15,20 @@ tags:
   - whiteboard
   - open-source
   - cloudflare
+  - workers
+  - durable
 headless: false
 isCJKLanguage: false
 ---
-
-Drawy is a shared, self hostable drawing workspace powered by Excalidraw. It includes the full Excalidraw editor an infinite canvas, shapes, arrows, freehand tools, frames, and images—alongside team collaboration features: live cursors, shared canvases, version history, and reusable shape libraries.
+Drawy is a shared, self hostable drawing workspace powered by Excalidraw. It includes the full Excalidraw editor an infinite canvas, shapes, arrows, freehand tools, frames, and images alongside team collaboration features: live cursors, shared canvases, version history, and reusable shape libraries.
 
 For step by step user walkthroughs, see the [Drawy Guides](@/guides/drawy/_index.md). If you want an offline desktop app instead of a web workspace, check out [DrawX](@/guides/drawx.md).
 
-## Quick Start (5 Minutes)
+## Quick Start
 
 ### 1. Create an Account
 
-No email required—just pick a username and password.
+No email required just pick a username and password.
 
 ```bash
 # Open the hosted version
@@ -44,15 +45,17 @@ Click New canvas in the sidebar. Canvases group by last edit date so recent work
 
 Drawy autosaves as you draw. After a short pause the header shows Saved The Save button in the editor header forces an immediate save. See [Getting Started with Drawy](@/guides/drawy/getting-started.md) for exporting `.excalidraw`, PNG, and SVG files.
 
-### 3. Share & collaborate
+### 3. Share &amp; collaborate
 
-Open Share canvas to choose access (see the [Sharing & Collaboration guide](@/guides/drawy/sharing.md) for full details):
+Open Share canvas to choose access (see the [Sharing &amp; Collaboration guide](@/guides/drawy/sharing.md) for full details):
 
-| Option                 | Who can open         | Best for                                          |
-| ---------------------- | -------------------- | ------------------------------------------------- |
+
+| Option             | Who can open         | Best for                                          |
+| ------------------ | -------------------- | ------------------------------------------------- |
 | Private (default)  | Only you             | Work in progress                                  |
 | Invite by username | Specific Drawy user  | Editing together in real time                     |
 | Read-only link     | Anyone with the link | Publishing finished drawings, collecting feedback |
+
 
 Revoke access anytime without deleting the canvas.
 
@@ -83,10 +86,10 @@ Drawy is primarily built around the cloudflare ecosystem. All deploy together vi
 
 ### Prerequisites
 
-- mise (version/task manager) — [mise.run](https://mise.jdx.dev)
+- mise (version/task manager) — [mise.jdx.dev](https://mise.jdx.dev)
 - Cloudflare account — Durable Objects live in the same Worker as the app
 
-### 1. Clone & install
+### 1. Clone &amp; install
 
 ```bash
 git clone https://github.com/Pratyay360/drawy.git
@@ -96,11 +99,13 @@ mise trust && mise deps
 
 ### 2. Configure environment
 
+
 | Variable            | Required | Purpose                                                             |
 | ------------------- | -------- | ------------------------------------------------------------------- |
 | `SESSION_SECRET`    | yes      | Signs session cookie — generate with `openssl rand -hex 32`         |
 | `VITE_SITE_URL`     | no       | Canonical app URL (defaults to `https://drawyparty.pratyay.online`) |
 | `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                         |
+
 
 Copy `.env.example` to `.env` and fill in the values.
 
@@ -149,13 +154,15 @@ Operational notes:
 
 ## Architecture (for developers)
 
+
 | Layer                   | Technology                                | Role                                           |
 | ----------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Canvas & editor         | Excalidraw                                | Drawing surface, tools, element model          |
-| App shell & routing     | TanStack Start + Router                   | Application framework & routes                 |
-| API                     | oRPC                                      | Typed API between client & server              |
-| Realtime                | PartyServer on Cloudflare Durable Objects | Presence & Yjs sync for live collaboration     |
-| UI                      | Astryx                                    | Component library & theming                    |
+| Canvas &amp; editor     | Excalidraw                                | Drawing surface, tools, element model          |
+| App shell &amp; routing | TanStack Start + Router                   | Application framework &amp; routes             |
+| API                     | oRPC                                      | Typed API between client &amp; server          |
+| Realtime                | PartyServer on Cloudflare Durable Objects | Presence &amp; Yjs sync for live collaboration |
+| UI                      | Astryx                                    | Component library &amp; theming                |
+
 
 Data flow:
 
@@ -165,7 +172,7 @@ Data flow:
 
 ---
 
-## Privacy & Security
+## Privacy &amp; Security
 
 ### What Drawy Stores
 
@@ -184,7 +191,7 @@ Data flow:
 
 Pasted or uploaded images may go to an external host (imgbb.com by default). The saved URL stays with the canvas. Once uploaded, the image lives on that host.
 
-### Sessions & error tracking
+### Sessions &amp; error tracking
 
 May use Sentry (when enabled) for error tracking, which collects technical details per its own policy.
 
@@ -192,9 +199,9 @@ May use Sentry (when enabled) for error tracking, which collects technical detai
 
 - Delete canvas: Remove from the sidebar to delete the canvas and its version history.
 - Uploaded images: May persist on the external host until removed there.
-- Account removal: [Contact page](https://drawy.pratyay.online/contact) — or read the dedicated [Drawy Privacy & Security guide](@/guides/drawy/privacy-and-security.md).
+- Account removal: [Contact page](https://drawy.pratyay.online/contact) — or read the dedicated [Drawy Privacy &amp; Security guide](@/guides/drawy/privacy-and-security.md).
 
-## Resources & Links
+## Resources &amp; Links
 
 - Hosted instance: [https://drawy.pratyay.online](https://drawy.pratyay.online)
 - GitHub: [https://github.com/Pratyay360/drawy](https://github.com/Pratyay360/drawy)
