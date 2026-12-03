@@ -1,18 +1,16 @@
 [tools]
-aube = "latest"
+bun = "latest"
 biome = "latest"
 "github:sass/dart-sass" = "latest"
 imagemagick = "latest"
-node = "latest"
 "npm:pagefind" = "latest"
-"npm:parcel" = "latest"
 zola = "latest"
 
 [settings]
 experimental = true
 
 [tasks.build]
-run = "zola build && mise run search && aube install && aube run build"
+run = "zola build && mise run search && bun install && bun run build"
 description = "Build the site with Zola, index it for search, and optimize all HTML"
 
 [tasks.search]
