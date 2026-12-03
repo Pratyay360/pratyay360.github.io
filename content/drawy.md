@@ -97,71 +97,16 @@ cd drawy
 mise trust && mise deps
 ```
 
-### 2. Configure environment
-
-
-| Variable            | Required | Purpose                                                        |
-| ------------------- | -------- | -------------------------------------------------------------- |
-| `SESSION_SECRET`    | yes      | Signs session cookie — generate with `openssl rand -hex 32`    |
-| `VITE_SITE_URL`     | no       | Canonical app URL (defaults to `https://drawy.pratyay.online`) |
-| `SENTRY_AUTH_TOKEN` | no       | Uploads source maps during build (optional)                    |
-
-
-Copy `.env.example` to `.env` And fill in the values.
-
-### 3. Create database tables
-
-```bash
-bun run db:generate
-bun run db:migrate
-bun run db:push
-```
-
-Applies `src/lib/db/schema.ts` and creates `app_users`, `canvases`, and `canvas_versions`.
-
-### 4. Run locally
-
-```bash
-bun run dev          # Frontend on http://localhost:3000
-bun run cf:dev       # Built worker on http://localhost:8787 (app + rooms)
-```
-
-### 5. Deploy to Cloudflare Workers
-
-```bash
-bun run build              # Writes .output/server and .output/public
-bun run deploy:dry-run     # Packages worker without uploading
-bun run deploy             # Builds and uploads to Cloudflare
-```
-
-`wrangler.jsonc` is the single source of truth for worker config: name, compatibility date/flags, `ASSETS` binding, and `Main`/`Rooms` Durable Object bindings.
-
-Secrets (set in Cloudflare dashboard or via CLI):
-
-```bash
-bunx wrangler secret put DATABASE_URL
-bunx wrangler secret put SESSION_SECRET
-```
-
-Operational notes:
-
-- Your reverse proxy must forward WebSocket upgrades on `/parties`.
-- Image uploads go through `src/lib/s3.ts` — replace this function if you want your own storage.
-- Session cookies are marked `Secure` only when `NODE_ENV=production` — serve over HTTPS.
-- Lint/format: `mise run lint`, `mise run format`.
-
----
-
 ## Architecture (for developers)
 
 
-| Layer                   | Technology                                | Role                                           |
-| ----------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Canvas &amp; editor     | Excalidraw                                | Drawing surface, tools, element model          |
-| App shell &amp; routing | TanStack Start + Router                   | Application framework &amp; routes             |
-| API                     | oRPC                                      | Typed API between client &amp; server          |
-| Realtime                | PartyServer on Cloudflare Durable Objects | Presence &amp; Yjs sync for live collaboration |
-| UI                      | Astryx                                    | Component library &amp; theming                |
+| Layer                   | Technology                 | Role                                           |
+| ----------------------- | -------------------------- | ---------------------------------------------- |
+| Canvas &amp; editor     | Excalidraw                 | Drawing surface, tools, element model          |
+| App shell &amp; routing | TanStack Start + Router    | Application framework &amp; routes             |
+| API                     | oRPC                       | Typed API between client &amp; server          |
+| Realtime                | Cloudflare Durable Objects | Presence &amp; Yjs sync for live collaboration |
+| UI                      | Astryx                     | Component library &amp; theming                |
 
 
 Data flow:
@@ -180,16 +125,9 @@ Data flow:
 - Canvas data: Content, title, version history (50 snapshots max per canvas).
 - Sharing settings: Usernames with access and read-only link status.
 
-### What Drawy does NOT store
-
-- No email addresses
-- No advertising cookies
-- No third-party ad profiles
-- No analytics or user tracking
-
 ### Images
 
-Pasted or uploaded images may go to an external host (imgbb.com by default). The saved URL stays with the canvas. Once uploaded, the image lives on that host.
+Pasted or uploaded images are stored in Cloudflare's r2.
 
 ### Sessions &amp; error tracking
 
@@ -206,5 +144,5 @@ May use Sentry (when enabled) for error tracking, which collects technical detai
 - Hosted instance: [https://drawy.pratyay.online](https://drawy.pratyay.online)
 - GitHub: [https://github.com/Pratyay360/drawy](https://github.com/Pratyay360/drawy)
 - DrawX desktop app: [DrawX offline whiteboard](@/guides/drawx.md) ([GitHub](https://github.com/Pratyay360/drawx))
-- Self-hosting walkthrough: [Self-Hosting Drawy](@/guides/drawy/selfhost.md)
+- Self-hosting walkthrough: [Self Hosting Drawy](@/guides/drawy/selfhost.md)
 - Issues: [https://github.com/Pratyay360/drawy/issues](https://github.com/Pratyay360/drawy/issues)
