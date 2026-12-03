@@ -30,7 +30,7 @@ A Go command-line tool that lets you manage repositories, issues, and pull reque
 
 An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hardcoded secrets, extracts and redacts them into `.env` placeholders, and converts environment files between `.env`, JSON, YAML, and TOML.
 
-- [Ensor documentation and installation guide](@/guides/ensor.md)
+- [Ensor documentation and installation guide](/guides/ensor)
 
 ### 3. Drawy &amp; DrawX whiteboards
 
