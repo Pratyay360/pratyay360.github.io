@@ -3,16 +3,14 @@ title: Getting Started with Projects & Tools
 description: >-
   Start here for a tour of open-source tools by Pratyay Mustafi: Drawy, DrawX,
   ensor, forgit, LightCMS, QCADesigner-E, and VN Video Editor.
-weight: 1
 draft: false
 slug: started-projects-tools
-taxonomies:
-  tags:
-    - open-source
-    - cli
-    - drawy
-    - forgit
-    - lightcms
+tags:
+  - open-source
+  - cli
+  - drawy
+  - forgit
+  - lightcms
 date: '2023-11-28T19:04:56.670Z'
 updated: '2026-12-02T00:00:00Z'
 ---
@@ -52,7 +50,7 @@ A Git-native, static-site-generator-neutral CMS with a live WYSIWYG preview for 
 
 A portable Linux AppImage for Quantum-dot Cellular Automata (QCA) circuit simulation and energy dissipation estimation, with no build step or host dependencies.
 
-- [QCADesigner-E Linux AppImage guide](@/qcadesigner-qca-simulator-power-estimation-linux.md)
+- [QCADesigner-E Linux AppImage guide](@/qcadesigner-appimage-linux.md)
 
 ### 6. VN Video Editor (VlogNow) Linux AppImage
 

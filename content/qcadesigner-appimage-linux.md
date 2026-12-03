@@ -6,29 +6,13 @@ description: >-
 date: '2026-11-20T07:21:35.873Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
-slug: qcadesigner-qca-simulator-power-estimation-linux
-taxonomies:
-  tags:
-    - qcadesigner-e
-    - qca
-    - appimage
-    - linux
-extra:
-  image: assets/qcadesigner-e-gui.png
-  image_width: 1275
-  image_height: 775
-  software:
-    name: QCADesigner-E AppImage
-    category: EducationalApplication
-    os: Linux
-    url: https://github.com/Pratyay360/QCADesigner-E
-    download_url: https://github.com/Pratyay360/QCADesigner-E/releases/download/main/QCADesignerE-x86_64.AppImage
-    repo: https://github.com/Pratyay360/QCADesigner-E
-  faq:
-    - q: Do I need root privileges or extra libraries to run the QCADesigner-E AppImage?
-      a: No. The AppImage bundles its runtime dependencies into a single executable file that runs directly in user space without root access or modifying system packages.
-    - q: Is this AppImage an official release from the University of Bremen?
-      a: No. The simulator and energy model were created by the University of Bremen team (FSillT/QCADesigner-E). This AppImage is an unmodified community packaging effort by Pratyay Mustafi.
+slug: qcadesigner-appimage-linux
+tags:
+  - qcadesigner-e
+  - qca
+  - appimage
+  - linux
+
 ---
 > Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run, with no dependencies beyond what is included in the target base operating system.
 >

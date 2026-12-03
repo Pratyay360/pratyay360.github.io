@@ -1,6 +1,6 @@
 ---
 title: "Setup, Configuration & Self-Hosting Guides"
-description: "Step-by-step setup, configuration, and self-hosting guides for Forgit, Drawy, and DrawX open-source tools by Pratyay Mustafi."
+description: "Step by step setup, configuration, and self hosting guides for Forgit, Drawy, and DrawX open-source tools by Pratyay Mustafi."
 ---
 
 Browse step-by-step documentation for installing, configuring, and self-hosting open-source tools by Pratyay Mustafi:

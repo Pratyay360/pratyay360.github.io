@@ -4,26 +4,17 @@ description: Install and use Forgit to manage repositories, issues, and pull req
 date: 2026-11-19T15:35:35.000Z
 updated: '2026-12-02T00:00:00Z'
 draft: false
-taxonomies:
-  tags:
-    - cli
-    - forgit
-    - go
-    - open-source
-    - git
-    - github
-    - gitlab
-    - gitea
-    - forgejo
-    - sourcehut
-extra:
-  software:
-    name: Forgit
-    category: DeveloperApplication
-    os: Linux, macOS, Windows
-    url: https://github.com/Pratyay360/forgit
-    download_url: https://github.com/Pratyay360/forgit/releases
-    repo: https://github.com/Pratyay360/forgit
+tags:
+  - cli
+  - forgit
+  - go
+  - open-source
+  - git
+  - github
+  - gitlab
+  - gitea
+  - forgejo
+  - sourcehut
 isCJKLanguage: false
 slug: forgit-a-cli-for-all-the-gitforges
 headless: false
@@ -45,39 +36,39 @@ forgit repo delete --instance gitlab --owner pratyay360 testrepo
 
 Pick your package manager:
 
-### [mise](https://mise.jdx.dev/)
+#### [mise](https://mise.jdx.dev/)
 
 ```bash
 mise use github:github.com/pratyay360/forgit@latest
 ```
 
-### [Homebrew](https://brew.sh/)
+#### [Homebrew](https://brew.sh/)
 
 ```bash
 brew trust --cask pratyay360/tap/forgit
 brew install pratyay360/tap/forgit
 ```
 
-### [Scoop (Windows)](https://scoop.sh/)
+#### [Scoop (Windows)](https://scoop.sh/)
 
 ```powershell
 scoop bucket add pratyay360 https://github.com/Pratyay360/scoop-bucket
 scoop install pratyay360/forgit
 ```
 
-### [WinGet (Windows)](https://learn.microsoft.com/en-us/windows/package-manager/)
+#### [WinGet (Windows)](https://learn.microsoft.com/en-us/windows/package-manager/)
 
 ```powershell
 winget install pratyay360.forgit
 ```
 
-### [Stew](https://stew.sh/)
+#### [Stew](https://stew.sh/)
 
 ```bash
 stew install pratyay360/forgit
 ```
 
-### Direct download
+#### Direct download
 
 [Latest release on GitHub](https://github.com/Pratyay360/forgit/releases)
 

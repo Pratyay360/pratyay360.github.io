@@ -5,21 +5,12 @@ description: >-
   Tauri for Linux, macOS, and Windows—no cloud, accounts, or telemetry.
 date: '2026-11-17T10:24:05.403Z'
 updated: '2026-12-02T00:00:00Z'
-taxonomies:
-  tags:
-    - offline
-    - whiteboard
-    - planning
-    - tauri
-    - excalidraw
-extra:
-  software:
-    name: DrawX
-    category: ProductivityApplication
-    os: Linux, macOS, Windows
-    url: https://github.com/Pratyay360/drawx
-    download_url: https://github.com/Pratyay360/drawx/releases
-    repo: https://github.com/Pratyay360/drawx
+tags:
+  - offline
+  - whiteboard
+  - planning
+  - tauri
+  - excalidraw
 draft: false
 slug: drawx
 ---

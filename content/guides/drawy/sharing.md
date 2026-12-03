@@ -1,15 +1,14 @@
 ---
 title: Sharing & Collaboration in Drawy
-description: Share Drawy canvases with public read-only links or username invites, collaborate with live cursors, and restore 50-snapshot version history.
+description: Drawy collaborative drawing app, and restore 50-snapshot version history.
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
-order: 2
-taxonomies:
-  tags:
-    - drawy
-    - collaboration
-    - self-hosting
-    - cloudflare
+draft: false
+tags:
+  - drawy
+  - collaboration
+  - self-hosting
+  - cloudflare
 ---
 
 A canvas can be shared two ways: with a public read-only link, or with an invite to another Drawy user.

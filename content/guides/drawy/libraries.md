@@ -4,13 +4,12 @@ description: "Browse, save, and reuse Excalidraw shape libraries in Drawy from l
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
 draft: false
-taxonomies:
-  tags:
-    - library
-    - excalidraw
-    - drawy
-    - cloudflare
-    - collaboration
+tags:
+  - library
+  - excalidraw
+  - drawy
+  - cloudflare
+  - collaboration
 ---
 
 A library is a reusable set of shapes—icons, diagram pieces, UI mockups—that you can drop onto any canvas.

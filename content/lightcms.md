@@ -7,24 +7,15 @@ date: '2026-11-17T10:27:07.328Z'
 updated: '2026-12-02T00:00:00Z'
 slug: lightcms
 draft: false
-taxonomies:
-  tags:
-    - lightcms
-    - open-source
-    - git-based-cms
-    - ai
-    - static-site-generator
-    - zola
-    - hugo
-    - astro
-extra:
-  software:
-    name: LightCMS
-    category: DeveloperApplication
-    os: Web, Self-Hosted
-    url: https://www.lightcms.me/
-    repo: https://github.com/light-cms/lightcms
-    license: https://www.apache.org/licenses/LICENSE-2.0
+tags:
+  - lightcms
+  - open-source
+  - git-based-cms
+  - ai
+  - static-site-generator
+  - zola
+  - hugo
+  - astro
 ---
 [LightCMS](https://www.lightcms.me/) is an easy-to-use, interactive, Git-based CMS built to help you write and publish without fighting your tooling.
 

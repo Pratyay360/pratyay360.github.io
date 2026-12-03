@@ -1,20 +1,19 @@
 ---
-title: Forgit Multi-Forge Fan-Out & --instance Flag
+title: Forgit Multi Forge configuration
 date: 2026-11-25T18:15:17.912Z
 updated: '2026-12-02T00:00:00Z'
 description: Learn how Forgit runs commands across all configured Git forges in parallel by default and how to target a single forge with --instance.
 draft: false
-taxonomies:
-  tags:
-    - cli
-    - forgit
-    - go
-    - open-source
-    - git
-    - github
-    - gitlab
-    - gitea
-    - forgejo
+tags:
+  - cli
+  - forgit
+  - go
+  - open-source
+  - git
+  - github
+  - gitlab
+  - gitea
+  - forgejo
 isCJKLanguage: false
 headless: false
 ---

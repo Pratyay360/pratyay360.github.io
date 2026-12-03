@@ -3,13 +3,12 @@ title: Getting Started with Drawy
 description: Learn how to create a Drawy account, start and save your first Excalidraw canvas, export PNG/SVG files, and invite collaborators.
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
-order: 1
-taxonomies:
-  tags:
-    - drawy
-    - cloudflare
-    - excalidraw
-    - whiteboard
+draft: false
+tags:
+  - drawy
+  - cloudflare
+  - excalidraw
+  - whiteboard
 ---
 
 Drawy is a collaborative drawing workspace built on Excalidraw. Make an account, start drawing, and invite someone when you want company.

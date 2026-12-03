@@ -1,16 +1,15 @@
 ---
 title: "Drawy Privacy & Security"
 description: Understand what Drawy stores (usernames, salted password hashes, 50 canvas snapshots), how image uploads work, and how to delete your data.
-order: 4
 slug: privacy-and-security
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
 draft: false
-taxonomies:
-  tags:
-    - drawy
-    - privacy
-    - security
+tags:
+  - drawy
+  - privacy
+  - security
+  - cloudflare
 ---
 
 Drawy keeps your drawings private by default. Here is what that means.

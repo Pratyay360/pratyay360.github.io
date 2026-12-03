@@ -5,26 +5,15 @@ description: >-
   into .env placeholders interactively, and converts .env, JSON, YAML, and TOML.
 date: '2026-11-17T10:25:51.812Z'
 updated: '2026-12-02T00:00:00Z'
-weight: 2
 draft: false
 slug: ensor
-taxonomies:
-  tags:
-    - cli
-    - security
-    - devops
-    - go
-    - secret
-    - open-source
-extra:
-  software:
-    name: ensor
-    category: DeveloperApplication
-    os: Linux, macOS, Windows, FreeBSD
-    url: https://github.com/Pratyay360/ensor
-    download_url: https://github.com/Pratyay360/ensor/releases
-    repo: https://github.com/Pratyay360/ensor
-    license: https://www.apache.org/licenses/LICENSE-2.0
+tags:
+  - cli
+  - security
+  - devops
+  - go
+  - secret
+  - open-source
 headless: false
 isCJKLanguage: false
 ---

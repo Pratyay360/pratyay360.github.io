@@ -4,8 +4,7 @@ description: Configure Forgit in ~/.config/forgit/config.toml for GitHub, GitLab
 date: 2026-11-26T06:36:30.601Z
 updated: '2026-12-02T00:00:00Z'
 draft: false
-taxonomies:
-  tags:
+tags:
     - cli
     - forgit
     - go

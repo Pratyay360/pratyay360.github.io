@@ -1,12 +1,8 @@
 ---
 title: Privacy Policy
 description: How Pratyay Docs handles analytics (GoatCounter, Microsoft Clarity), server logs, Giscus comments, and external contact links.
-weight: 99
 date: 2026-11-17T10:25:42.235Z
 draft: false
-extra:
-  comments: false
-  schema_type: WebPage
 ---
 
 > This is a static documentation site with no accounts or sign ups. We do not run advertising or cross site tracking for ad targeting. The site uses lightweight analytics/measurement and a few third-party embeds to understand usage and keep pages working.

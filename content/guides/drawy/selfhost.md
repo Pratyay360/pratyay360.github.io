@@ -4,16 +4,14 @@ description: Deploy your own Drawy instance using TanStack Start, Cloudflare Dur
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
 draft: false
-taxonomies:
-  tags:
-    - self-hosting
-    - drawy
-    - partyserver
-    - cloudflare
-    - wrangler
+tags:
+  - self-hosting
+  - drawy
+  - partyserver
+  - cloudflare
+  - wrangler
 isCJKLanguage: false
 headless: false
-order: 5
 ---
 
 Drawy has three components—frontend, real-time backend, and PostgreSQL data store. This page walks through deploying all three together.

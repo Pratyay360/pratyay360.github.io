@@ -5,31 +5,16 @@ description: >-
   cursors Cloudflare Workers.
 date: 2026-11-19T14:41:56.828Z
 updated: 2026-12-02T00:00:00Z
-weight: 1
 draft: false
 slug: drawy
-taxonomies:
-  tags:
-    - excalidraw
-    - self-hosting
-    - drawy
-    - collaboration
-    - whiteboard
-    - open-source
-    - cloudflare
-extra:
-  software:
-    name: Drawy
-    category: ProductivityApplication
-    os: Web, Cloudflare Workers
-    url: https://drawy.pratyay.online
-    repo: https://github.com/Pratyay360/drawy
-    license: https://github.com/Pratyay360/drawy
-  faq:
-    - q: Does Drawy require an email address to sign up?
-      a: No. Accounts use only a username and password with no email confirmation or password reset emails.
-    - q: How many canvas snapshots does Drawy version history keep?
-      a: Drawy automatically keeps up to the 50 most recent snapshots per canvas with one click rollback.
+tags:
+  - excalidraw
+  - self-hosting
+  - drawy
+  - collaboration
+  - whiteboard
+  - open-source
+  - cloudflare
 headless: false
 isCJKLanguage: false
 ---

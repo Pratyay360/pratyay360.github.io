@@ -7,22 +7,12 @@ date: 2026-11-19T15:52:35.000Z
 updated: '2026-12-02T00:00:00Z'
 draft: false
 slug: vn-video-editor-appimage
-taxonomies:
-  tags:
-    - appimage
-    - vlognow
-    - vn-video-editor
-    - linux
-    - video-editor
-extra:
-  software:
-    name: VN Video Editor Linux AppImage
-    category: MultimediaApplication
-    os: Linux
-    url: https://github.com/Pratyay360/vn-appimage
-    download_url: https://github.com/Pratyay360/vn-appimage/releases
-    repo: https://github.com/Pratyay360/vn-appimage
-    license: https://opensource.org/licenses/MIT
+tags:
+  - appimage
+  - vlognow
+  - vn-video-editor
+  - linux
+  - video-editor
 ---
 
 VN Video Editor (VlogNow) is a popular, free, easy-to-use video editor for creators.
