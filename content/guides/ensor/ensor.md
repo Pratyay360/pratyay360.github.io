@@ -1,5 +1,5 @@
 ---
-title: "ensor: Secret Detection, Redaction & Env CLI"
+title: 'ensor: Secret Detection, Redaction & Env CLI'
 description: >-
   ensor is an open-source Go CLI that detects hardcoded secrets, redacts them
   into .env placeholders interactively, and converts .env, JSON, YAML, and TOML.
@@ -17,9 +17,9 @@ tags:
 headless: false
 isCJKLanguage: false
 ---
-Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there—you still have to manually rotate secrets and update `.env` files.
+Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there—you still have to manually rotate secrets and update `.env` Files.
 
-*ensor* detects and redacts secrets in one interactive flow. It extracts discovered credentials into a `.env` file and replaces them with configurable placeholders across your project.
+*ensor* Detects and redacts secrets in one interactive flow. It extracts discovered credentials into a `.env` File and replaces them with configurable placeholders across your project.
 
 ```bash
 # Install
@@ -31,40 +31,44 @@ ensor
 
 ## Why ensor?
 
-| Problem                    | ensor Approach                              |
-| -------------------------- | ------------------------------------------- |
-| Scanners only detect   | Detects and remediates in one pass      |
+
+| Problem                | ensor Approach                              |
+| ---------------------- | ------------------------------------------- |
+| Scanners only detect   | Detects and remediates in one pass          |
 | Manual .env management | Auto-generates `.env` with descriptive keys |
 | Format fragmentation   | Converts `.env` ↔ JSON ↔ YAML ↔ TOML        |
 | CI/CD integration      | Non-interactive JSON mode for pipelines     |
 | False positive fatigue | Interactive review before redaction         |
 
+
 ## Key Features
 
 - 50+ secret patterns: AWS, GitHub, Slack, Stripe, JWT, private keys, database URLs, and generic high-entropy strings.
-- Interactive redaction: TUI prompts for each finding—accept the suggested key name, customize it, or skip.
-- Smart `.env` mapping: If a detected value matches an existing `.env` entry, ensor reuses that key automatically.
+- Interactive redaction: TUI prompts for each piece of finding—accept the suggested key name, customize it, or skip.
+- Smart `.env` Mapping: If a detected value matches existing `.env` Entry, ensor reuses that key automatically.
 - Zero configuration by default.
 - Format conversion: `ensor convert` converts `.env` ↔ JSON ↔ YAML ↔ TOML.
-- Safe defaults: Skips `.env*`, `.git/*`, `node_modules/`, and `vendor/` by default.
-- CI/CD ready: `ensor scan --json` for automated pipeline integration.
+- Safe defaults: Skips `.env*`, `.git/*`, `node_modules/`, and `vendor/` By default.
+- CI/CD ready: `ensor scan --json` For automated pipeline integration.
 
 ## Installation
 
-| Method              | Command                                                                                                                        |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+
+| Method          | Command                                                                                                                        |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | mise            | `mise use github:github.com/pratyay360/ensor@latest`                                                                           |
 | Homebrew        | `brew tap pratyay360/tap && brew install pratyay360/tap/ensor`                                                                 |
 | Go install      | `go install github.com/pratyay360/ensor@latest`                                                                                |
-| Shell script    | `curl -sSL https://raw.githubusercontent.com/Pratyay360/ensor/main/install.sh | sh`                                            |
-| goblin          | `curl -sf http://goblin.run/github.com/pratyay360/ensor | PREFIX=~/.local/bin sh`                                             |
+| Shell script    | `curl -sSL https://raw.githubusercontent.com/Pratyay360/ensor/main/install.sh \| sh`                                           |
+| goblin          | `curl -sf http://goblin.run/github.com/pratyay360/ensor \| PREFIX=~/.local/bin sh`                                             |
 | Scoop (Windows) | `scoop bucket add pratyay360 https://github.com/pratyay360/scoop-bucket && scoop install pratyay360/ensor`                     |
 | Stew            | `stew install pratyay360/ensor`                                                                                                |
 | Prebuilt        | [GitHub Releases](https://github.com/Pratyay360/ensor/releases) — `.deb`, `.rpm`, `.apk`, Linux/macOS/Windows/FreeBSD binaries |
 
+
 ## Usage
 
-### Scan & redact (interactive)
+### Scan &amp; redact (interactive)
 
 ```bash
 ensor
@@ -95,11 +99,13 @@ ensor convert env.yaml env.toml
 
 ## Demo
 
+
 | Demo                     | Link                                                   |
 | ------------------------ | ------------------------------------------------------ |
 | Video walkthrough        | [YouTube](https://www.youtube.com/watch?v=3d1xLYkeVsA) |
-| Secret scan & redact     | [asciinema](https://asciinema.org/a/1264776)           |
+| Secret scan &amp; redact | [asciinema](https://asciinema.org/a/1264776)           |
 | Env file conversion      | [asciinema](https://asciinema.org/a/1264777)           |
+
 
 ## Best Practices
 
@@ -110,8 +116,9 @@ ensor convert env.yaml env.toml
 
 ## Comparison: ensor vs. gitleaks vs. trufflehog
 
-| Feature                   | ensor                | gitleaks | trufflehog |
-| ------------------------- | -------------------- | -------- | ---------- |
+
+| Feature               | ensor               | gitleaks | trufflehog |
+| --------------------- | ------------------- | -------- | ---------- |
 | Detection             | ✅ (gitleaks engine) | ✅        | ✅          |
 | Interactive redaction | ✅                   | ❌        | ❌          |
 | Auto .env generation  | ✅                   | ❌        | ❌          |
@@ -119,6 +126,7 @@ ensor convert env.yaml env.toml
 | TUI/Interactive       | ✅ (Bubble Tea)      | ❌        | ❌          |
 | CI/CD JSON output     | ✅                   | ✅        | ✅          |
 | Custom patterns       | ✅                   | ✅        | ✅          |
+
 
 ## Built With
 
