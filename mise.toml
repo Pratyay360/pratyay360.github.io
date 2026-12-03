@@ -15,7 +15,7 @@ run = "zola build && mise run search && bun install && bun run build"
 description = "Build the site with Zola, index it for search, and optimize all HTML"
 
 [tasks.search]
-run = "zola build && pagefind --site ./dist"
+run = "zola build && bunx pagefind --site ./dist"
 description = "Build, index and preview the site with search at http://localhost:1414"
 
 [tasks.serve]
