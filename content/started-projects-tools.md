@@ -22,21 +22,21 @@ Welcome to the docs. Use the links below to jump directly to installation comman
 
 A Go command-line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
 
-- [Forgit overview & installation](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md)
-- [Configure Forgit & password managers](@/guides/forgit/config.md)
-- [Default multi-forge behaviour & `--instance`](@/guides/forgit/default-behaviour.md)
+- [Forgit overview &amp; installation](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md)
+- [Configure Forgit &amp; password managers](@/guides/forgit/config.md)
+- [Default multi-forge behaviour &amp; `--instance`](@/guides/forgit/default-behaviour.md)
 
 ### 2. Ensor: find and redact hardcoded secrets
 
 An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hardcoded secrets, extracts and redacts them into `.env` placeholders, and converts environment files between `.env`, JSON, YAML, and TOML.
 
-- [Ensor documentation and installation guide](@/ensor.md)
+- [Ensor documentation and installation guide](@/guides/ensor.md)
 
-### 3. Drawy & DrawX whiteboards
+### 3. Drawy &amp; DrawX whiteboards
 
 Whiteboard tools for real-time team collaboration and offline desktop use, built on Excalidraw:
 
-- [Drawy overview, architecture & self-hosting](@/drawy.md) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
+- [Drawy overview, architecture &amp; self-hosting](@/drawy.md) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
 - [Drawy user guides](@/guides/drawy/_index.md) — Step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
 - [DrawX desktop app](@/guides/drawx.md) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
 
@@ -44,7 +44,7 @@ Whiteboard tools for real-time team collaboration and offline desktop use, built
 
 A Git-native, static-site-generator-neutral CMS with a live WYSIWYG preview for Zola, Hugo, Astro, Jekyll, and Eleventy.
 
-- [LightCMS overview & setup](@/lightcms.md)
+- [LightCMS overview &amp; setup](@/lightcms.md)
 
 ### 5. QCADesigner-E Linux AppImage
 
