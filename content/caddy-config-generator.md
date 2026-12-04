@@ -18,10 +18,10 @@ slug: caddy-config-generator
 
 ![caddy config generator](https://i.ibb.co/Cpdzr4mz/image-png.png)
 
-![null](https://i.ibb.co/69v8TZy/image-png.png)
+![features](https://i.ibb.co/69v8TZy/image-png.png)
 
-![null](https://i.ibb.co/1fZTh1p0/image-png.png)
+![flow diagram](https://i.ibb.co/1fZTh1p0/image-png.png)
 
-![null](https://i.ibb.co/bjtgjVhx/image-png.png)
+![flow diagram2](https://i.ibb.co/bjtgjVhx/image-png.png)
 
-![null](https://i.ibb.co/svC5kgwT/image-png.png)
+![resultant caddy.json](https://i.ibb.co/svC5kgwT/image-png.png)
