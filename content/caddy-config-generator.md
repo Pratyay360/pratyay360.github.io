@@ -1,5 +1,5 @@
 ---
-title: Caddy config generator
+title: Caddy configuration generator
 description: 'Visualize, generate and modify caddy configurations'
 date: '2026-12-03T21:24:47Z'
 draft: false
@@ -11,7 +11,6 @@ tags:
   - gui
 isCJKLanguage: false
 headless: false
-slug: caddy-config-generator
 ---
 [visit](https://caddyconfig.pratyay.online/) 
 
