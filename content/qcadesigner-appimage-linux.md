@@ -12,7 +12,6 @@ tags:
   - qca
   - appimage
   - linux
-
 ---
 > Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run, with no dependencies beyond what is included in the target base operating system.
 >
