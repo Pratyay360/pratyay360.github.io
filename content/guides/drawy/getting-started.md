@@ -1,17 +1,19 @@
 ---
 title: Getting Started with Drawy
-description: Learn how to create a Drawy account, start and save your first Excalidraw canvas, export PNG/SVG files, and invite collaborators.
-date: 2026-11-04T18:43:35.221Z
-updated: 2026-12-02T00:00:00Z
+description: >-
+  Learn how to create a Drawy account, start, save your first Excalidraw canvas,
+  export PNG/SVG files, and invite collaborators.
+date: '2026-11-04T18:43:35Z'
+updated: '2026-12-02T00:00:00Z'
 draft: false
 tags:
   - drawy
   - cloudflare
   - excalidraw
   - whiteboard
+slug: getting-started
 ---
-
-Drawy is a collaborative drawing workspace built on Excalidraw. Make an account, start drawing, and invite someone when you want company.
+Drawy is a collaborative drawing workspace built for Cloudflare's edge on Excalidraw . Make an account, start drawing, and invite someone when you want company.
 
 ## Create an account
 
@@ -45,13 +47,15 @@ Open Share canvas to publish a read-only link or give another Drawy user edit ac
 
 The menu in the canvas header exports the current canvas in three formats:
 
+
 | Format        | Use it for                              |
 | ------------- | --------------------------------------- |
 | `.excalidraw` | Reopening the canvas in Excalidraw      |
 | PNG           | Slides, issues, and anything rasterised |
 | SVG           | Vector artwork that scales without blur |
 
-The same menu imports a `.excalidraw` file back into the canvas, so a drawing can move between Drawy and Excalidraw in either direction.
+
+The same menu imports a `.excalidraw` File back into the canvas, so a drawing can move between Drawy and Excalidraw in either direction.
 
 ## Where to go next
 
