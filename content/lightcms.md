@@ -10,9 +10,7 @@ draft: false
 tags:
   - lightcms
   - open-source
-  - git-based-cms
   - ai
-  - static-site-generator
   - zola
   - hugo
   - astro
