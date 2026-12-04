@@ -1,8 +1,8 @@
 ---
-title: "LightCMS: Git-Based CMS for Static Sites"
+title: LightCMS Git Based CMS for Static Sites
 description: >-
-  LightCMS is an open-source Git-based CMS with a live WYSIWYG preview for
-  Zola, Hugo, Astro, Jekyll, and Eleventy. Every edit is a Git commit.
+  LightCMS is an open-source Git-based CMS with a live WYSIWYG preview for Zola,
+  Hugo, Astro, Jekyll, and Eleventy. Every edit is a Git commit.
 date: '2026-11-17T10:27:07.328Z'
 updated: '2026-12-02T00:00:00Z'
 slug: lightcms
@@ -17,20 +17,22 @@ tags:
   - hugo
   - astro
 ---
-[LightCMS](https://www.lightcms.me/) is an easy-to-use, interactive, Git-based CMS built to help you write and publish without fighting your tooling.
+[LightCMS](https://www.lightcms.me/) Is an easy to use, interactive, Git-based CMS built to help you write and publish without fighting your tooling.
 
-Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more—[LightCMS](https://www.lightcms.me/) makes creating, managing, and publishing content effortless.
+Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more—[LightCMS](https://www.lightcms.me/) Makes creating, managing, and publishing content effortless.
 
 Whether you are sharing experiences, documenting your journey, or publishing technical docs, LightCMS turns Markdown ideas into published pages with zero friction.
 
 ## Why LightCMS?
 
-| Problem             | LightCMS Approach                                                                             |
-| ------------------- | --------------------------------------------------------------------------------------------- |
-| CMS for you         | Your content lives in your Git repo as Markdown files that can be edited by any text editor   |
-| No local preview    | The built-in WYSIWYG editor displays your content as it will appear on your live site         |
-| Independent hosting | Deploy anywhere: Netlify, Vercel, Cloudflare Pages, GitHub Pages, your own server, S3 bucket  |
-| Not stuck in a DB   | Every edit is a Git commit — full history, diffs, and rollback                                |
+
+| Problem             | LightCMS Approach                                                                            |
+| ------------------- | -------------------------------------------------------------------------------------------- |
+| CMS for you         | Your content lives in your Git repo as Markdown files that can be edited by any text editor  |
+| No local preview    | The built-in WYSIWYG editor displays your content as it will appear on your live site        |
+| Independent hosting | Deploy anywhere: Netlify, Vercel, Cloudflare Pages, GitHub Pages, your own server, S3 bucket |
+| Not stuck in a DB   | Every edit is a Git commit — full history, diffs, and rollback                               |
+
 
 ## Core Features
 
