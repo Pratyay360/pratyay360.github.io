@@ -10,7 +10,6 @@ draft: false
 tags:
   - lightcms
   - open-source
-  - ai
   - zola
   - hugo
   - astro
