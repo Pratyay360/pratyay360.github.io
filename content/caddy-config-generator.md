@@ -2,7 +2,7 @@
 title: Caddy config generator
 description: 'Visualize, generate and modify caddy configurations'
 date: '2026-12-03T21:24:47Z'
-draft: true
+draft: false
 tags:
   - caddy
   - config
