@@ -16,7 +16,7 @@ slug: caddy-config-generator
 
 
 
-![null](https://i.ibb.co/Cpdzr4mz/image-png.png)
+![caddy config generator](https://i.ibb.co/Cpdzr4mz/image-png.png)
 
 ![null](https://i.ibb.co/69v8TZy/image-png.png)
 
