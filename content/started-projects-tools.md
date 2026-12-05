@@ -22,9 +22,9 @@ Welcome to the docs. Use the links below to jump directly to installation comman
 
 A Go command-line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
 
-- [Forgit overview &amp; installation](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md)
-- [Configure Forgit &amp; password managers](@/guides/forgit/config.md)
-- [Default multi-forge behaviour &amp; `--instance`](@/guides/forgit/default-behaviour.md)
+- [Forgit overview &amp; installation](/guides/forgit/forgit-a-cli-for-all-the-gitforges)
+- [Configure Forgit &amp; password managers](/guides/forgit/config)
+- [Default multi-forge behaviour &amp; `--instance`](/guides/forgit/default-behaviour)
 
 ### 2. Ensor: find and redact hardcoded secrets
 
@@ -36,27 +36,27 @@ An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hard
 
 Whiteboard tools for real-time team collaboration and offline desktop use, built on Excalidraw:
 
-- [Drawy overview, architecture &amp; self-hosting](@/drawy.md) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
-- [Drawy user guides](@/guides/drawy/_index.md) — Step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
-- [DrawX desktop app](@/guides/drawx.md) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
+- [Drawy overview, architecture &amp; self-hosting](/drawy) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
+- [Drawy user guides](/guides/drawy) — Step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
+- [DrawX desktop app](/guides/drawx) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
 
 ### 4. LightCMS
 
 A Git-native, static-site-generator-neutral CMS with a live WYSIWYG preview for Zola, Hugo, Astro, Jekyll, and Eleventy.
 
-- [LightCMS overview &amp; setup](@/lightcms.md)
+- [LightCMS overview &amp; setup](/lightcms)
 
 ### 5. QCADesigner-E Linux AppImage
 
 A portable Linux AppImage for Quantum-dot Cellular Automata (QCA) circuit simulation and energy dissipation estimation, with no build step or host dependencies.
 
-- [QCADesigner-E Linux AppImage guide](@/qcadesigner-appimage-linux.md)
+- [QCADesigner-E Linux AppImage guide](/qcadesigner-appimage-linux)
 
 ### 6. VN Video Editor (VlogNow) Linux AppImage
 
 An unofficial, Wine-powered AppImage packaging VN Video Editor for Linux with 4K export and keyframe animation.
 
-- [VN Video Editor Linux AppImage guide](@/vn-video-editor-appimage.md)
+- [VN Video Editor Linux AppImage guide](/vn-video-editor-appimage)
 
 ### 7. Dynamic UPI QR code generator
 

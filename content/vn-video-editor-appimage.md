@@ -1,8 +1,7 @@
 ---
 title: "VN Video Editor (VlogNow) AppImage for Linux"
 description: >-
-  Run VN Video Editor (VlogNow) on Linux using this unofficial Wine-powered
-  AppImage with 4K export, keyframes, multi-track editing, and no watermarks.
+  Run VN Video Editor (VlogNow) on Linux using this unofficial Wine powered AppImage with 4K export, keyframes, multi track editing, and no watermarks.
 date: 2026-11-19T15:52:35.000Z
 updated: '2026-12-02T00:00:00Z'
 draft: false

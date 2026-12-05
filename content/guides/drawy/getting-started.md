@@ -41,7 +41,7 @@ Use the delete action on the canvas in the sidebar. Only the owner can delete a 
 
 ## Invite someone
 
-Open Share canvas to publish a read-only link or give another Drawy user edit access. Both are covered in [Sharing and collaboration](@/guides/drawy/sharing.md).
+Open Share canvas to publish a read-only link or give another Drawy user edit access. Both are covered in [Sharing and collaboration](/guides/drawy/sharing).
 
 ## Export your work
 
@@ -59,7 +59,7 @@ The same menu imports a `.excalidraw` File back into the canvas, so a drawing ca
 
 ## Where to go next
 
-- [Sharing and collaboration](@/guides/drawy/sharing.md) — public links, invites, version history
-- [Libraries](@/guides/drawy/libraries.md) — reuse shapes across canvases
-- [Privacy and security](@/guides/drawy/privacy-and-security.md) — what is stored and for how long
-- [Self-hosting Drawy](@/guides/drawy/selfhost.md) — run your own instance
+- [Sharing and collaboration](/guides/drawy/sharing) — public links, invites, version history
+- [Libraries](/guides/drawy/libraries) — reuse shapes across canvases
+- [Privacy and security](/guides/drawy/privacy-and-security) — what is stored and for how long
+- [Self-hosting Drawy](/guides/drawy/selfhost) — run your own instance

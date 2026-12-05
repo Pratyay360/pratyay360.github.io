@@ -27,9 +27,9 @@ Unlike cloud-based diagramming tools that upload your canvases to remote servers
 - Seamless Auto-Updates: Built with CrabNebula Cloud integration for smooth, secure background updates across operating systems.
 - Standard File Formats: Save, open, and export files in native `.excalidraw` format, vector SVG, or high-resolution PNG.
 
-![DrawX offline Excalidraw whiteboard canvas screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png)
+![DrawX offline Excalidraw whiteboard canvas screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png "DrawX offline Excalidraw whiteboard canvas screenshot")
 
-![DrawX listing on Portable Linux Apps](https://i.ibb.co/fYTptBgN/image-png.png)
+![DrawX listing on Portable Linux Apps](https://i.ibb.co/fYTptBgN/image-png.png "DrawX listing on Portable Linux Apps")
 
 ## Download DrawX for Your Operating System
 
@@ -54,5 +54,5 @@ Ready-to-install binaries are available from [GitHub Releases](https://github.co
 
 If you need live cursors, shared canvases, and version history with teammates, check out the self-hostable web edition:
 
-- [Drawy overview & self-hosting](@/drawy.md) — Architecture, quick start, and Cloudflare Workers deployment.
-- [Drawy user guides](@/guides/drawy/_index.md) — Step-by-step walkthroughs for sharing, libraries, and privacy.
+- [Drawy overview & self-hosting](/drawy) — Architecture, quick start, and Cloudflare Workers deployment.
+- [Drawy user guides](/guides/drawy) — Step-by-step walkthroughs for sharing, libraries, and privacy.

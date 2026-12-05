@@ -51,5 +51,5 @@ Open Share canvas and remove a collaborator, or switch the public link off. Both
 
 ## Related
 
-- [Getting started with Drawy](@/guides/drawy/getting-started.md) — create a canvas to share
-- [Drawy privacy and security](@/guides/drawy/privacy-and-security.md) — what a public link exposes
+- [Getting started with Drawy](/guides/drawy/getting-started) — create a canvas to share
+- [Drawy privacy and security](/guides/drawy/privacy-and-security) — what a public link exposes

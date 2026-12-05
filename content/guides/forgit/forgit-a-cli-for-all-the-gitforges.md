@@ -76,7 +76,7 @@ stew install pratyay360/forgit
 
 ## Configuration
 
-One `$HOME/.config/forgit/config.toml` file defines all your forges (see the full [Configure Forgit guide](@/guides/forgit/config.md)):
+One `$HOME/.config/forgit/config.toml` file defines all your forges (see the full [Configure Forgit guide](/guides/forgit/config)):
 
 ```toml
 ## $HOME/.config/forgit/config.toml
@@ -117,8 +117,8 @@ token = "echo $GITGUD_PAT"
 
 ## Next Steps
 
-- [Configure Forgit](@/guides/forgit/config.md) — pull tokens dynamically from `rbw`, `doppler`, or `pass`.
-- [Default behaviour of Forgit](@/guides/forgit/default-behaviour.md) — parallel fan-out across forges and `--instance` targeting.
+- [Configure Forgit](/guides/forgit/config) — pull tokens dynamically from `rbw`, `doppler`, or `pass`.
+- [Default behaviour of Forgit](/guides/forgit/default-behaviour) — parallel fan-out across forges and `--instance` targeting.
 
 ## Contributing
 

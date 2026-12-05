@@ -32,5 +32,5 @@ forgit repo create testrepo --instance github --public
 
 ## Related
 
-- [Configure Forgit](@/guides/forgit/config.md) — define forges, password manager commands, and custom instances
-- [Forgit: one CLI for all Git forges](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md) — installation and CLI comparison
+- [Configure Forgit](/guides/forgit/config) — define forges, password manager commands, and custom instances
+- [Forgit: one CLI for all Git forges](/guides/forgit/forgit-a-cli-for-all-the-gitforges) — installation and CLI comparison

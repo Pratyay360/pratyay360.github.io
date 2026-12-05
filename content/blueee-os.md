@@ -1,9 +1,9 @@
 ---
-title: 'Blueee-OS,  An Introduction to crafting your own operating system'
+title: "Blueee-OS,  An Introduction to crafting your own operating system"
 description: >-
   Get introduced to Blueee-OS and the process of crafting own operating system,
-  from generating custom bootc image and iso;s
-date: '2026-12-05T18:35:18Z'
+  from generating custom bootc images and ISOs
+date: "2026-12-05T18:35:18Z"
 draft: false
 keywords:
   - os
@@ -17,6 +17,7 @@ isCJKLanguage: false
 headless: false
 slug: blueee-os
 ---
+
 Whilst containerizing is increasingly common, why not containerize every application, including the operating system? This leads to a revolutionary approach for both software and systems. If you have explored cloud native technology, you may have encountered bootc and ostree.
 
 ### What is bootc?
@@ -37,47 +38,36 @@ Whilst it is relatively simple to create your own container image, how can you t
 One approach would be to deploy a base OS such as Fedora CoreOS and then rebase this to your bespoke image. However, why go to the effort of devising recipes to adapt a base OS, when you could easily source-code a brand new, pristine system?  
 Using BlueBuild, you can even self-produce ISO’s (via `bluebuild generate-iso`). Nonetheless, the local resources needed to produce these are quite intensive. Whilst it makes sense to utilise GitHub Actions to perform this task, there is an issue. Currently, GitHub Actions only permits the sharing of artefacts of up to 2GB in size. Often, however, OS ISO’s greatly exceed this.
 
-
-
 ![Maximum GitHub Actions artefact size](https://i.ibb.co/0p4PkZKF/image.png "Maximum GitHub Actions artefact size")
 
-  
-Indeed, on average, those produced in this project are 5-6GB in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.  
-
+Indeed, on average, those produced in this project are 5-6GB in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.
 
 ![Example ISO size](https://i.ibb.co/Z1vLMRrM/image.png "Example ISO size")
 
-  
 How to Share Large Files – GoFile.io  
-Alongside object stores such as AWS S3, other ways exist to store data. However, the costs incurred by data transfer in and out of these services can swiftly become substantial. Clearly, it is neither cost-effective nor advisable to pay extra for a personal project. Fortunately, services such as GoFile.io offer an outstanding 'set it and forget it' option for efficiently sharing large files.  
-
+Alongside object stores such as AWS S3, other ways exist to store data. However, the costs incurred by data transfer in and out of these services can swiftly become substantial. Clearly, it is neither cost-effective nor advisable to pay extra for a personal project. Fortunately, services such as GoFile.io offer an outstanding 'set it and forget it' option for efficiently sharing large files.
 
 ![GoFile file management](https://i.ibb.co/dsX58gsQ/image.png "GoFile file management")
 
 ![Latest GoFile upload](https://i.ibb.co/YTLxw7Tv/image.png "Latest GoFile upload")
 
-  
-Please be kind to GitHub Actions runners. The ISO production process is resource intensive.  
-
+Please be kind to GitHub Actions runners. The ISO production process is resource intensive.
 
 ![GitHub Actions Workflow Run](https://i.ibb.co/LD573nDr/Screenshot-2026-09-25-at-00-53-54-Workflow-runs-Pratyay360-blueee-os.png "GitHub Actions Workflow Run")
 
 ![Monthly cost](https://i.ibb.co/hxmz3BCV/image.png "Monthly cost")
 
-  
 The GitHub repository utilized to produce these ISO’s can be found here: [Pratyay360/blueee-os](https://github.com/Pratyay360/blueee-os)  
 Requirements  
 Assuming that you already have a CI pipeline to produce bootc container images (based on the BlueBuild workshop), this document continues at the point where your image production is functioning.  
 Popular upstream base image registries are shown below:
 
-
 | Distribution  | Base Image Registry    |
-| :------------- | :---------------------- |
+| :------------ | :--------------------- |
 | Fedora        | fedora-ostree-desktops |
 | AlmaLinux     | almalinuxorg           |
 | CentOS Stream | centos-bootc           |
 | RHEL          | rhel-bootc             |
-
 
 Configuring GoFile
 
@@ -85,8 +75,8 @@ Configuring GoFile
 2. Access your account settings and create an API Key.
 3. Add this API Key to your GitHub Repository Secrets. Label it GOFILE\_TOKEN.
 4. Optionally, also add your Account ID to your GitHub Repository Secrets. Label this GOFILE\_ACCOUNT\_ID.
- ![Overview of GoFile storage](https://i.ibb.co/dsX58gsQ/image.png "Overview of GoFile storage")
- ![Adding secrets to GitHub](https://i.ibb.co/YTLxw7Tv/image.png "Adding secrets to GitHub")
+   ![Overview of GoFile storage](https://i.ibb.co/dsX58gsQ/image.png "Overview of GoFile storage")
+   ![Adding secrets to GitHub](https://i.ibb.co/YTLxw7Tv/image.png "Adding secrets to GitHub")
 
 ### Automation Scripts
 
@@ -110,37 +100,37 @@ General functions applicable across ISO related scripts. Note that this should b
 ```bash
 #!/usr/bin/env bash
 set -euo pipefail
-log() { printf '%s\n' "$"; }
-warn() { printf '::warning::%s\n' "$"; }
-error() { printf '::error::%s\n' "$" >&2; }
+log() { printf '%s\n' "$1"; }
+warn() { printf '::warning::%s\n' "$1"; }
+error() { printf '::error::%s\n' "$1" >&2; }
 die() {
-error "$"
-exit 1
+    error "$1"
+    exit 1
 }
 require_env() {
-local name
-for name in "$@"; do
-[[ -n "${!name:-}" ]] || die "Missing required environment variable: $name"
-done
+    local name
+    for name in "$@"; do
+        [[ -n "${!name:-}" ]] || die "Missing required environment variable: $name"
+    done
 }
 github_output() {
-if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
-printf '%s\n' "$1" >> "$GITHUB_OUTPUT"
-else
-log "[output] $1"
-fi
+    if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
+        printf '%s\n' "$1" >> "$GITHUB_OUTPUT"
+    else
+        log "[output] $1"
+    fi
 }
 step_summary() {
-if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
-printf '%s\n' "$1" >> "$GITHUB_STEP_SUMMARY"
-else
-log "$1"
-fi
+    if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
+        printf '%s\n' "$1" >> "$GITHUB_STEP_SUMMARY"
+    else
+        log "$1"
+    fi
 }
 ```
 
 2. install-toolchain.sh
- Installs relevant software and the BlueBuild CLI onto a GitHub Actions runner.
+   Installs relevant software and the BlueBuild CLI onto a GitHub Actions runner.
 
 ```bash
 #!/usr/bin/env bash
@@ -155,7 +145,7 @@ log "Toolchain installation complete."
 ```
 
 3. extract-image-name.sh
- Extracts a short image name from a complete image identifier.
+   Extracts a short image name from a complete image identifier.
 
 ```bash
 #!/usr/bin/env bash
@@ -170,8 +160,9 @@ github_output "name=$NAME"
 ```
 
 4. generate-iso.sh
- Produces an ISO for a published container image. Output is standardised.
+   Produces an ISO for a published container image. Output is standardised.
 
+{% raw %}
 ```bash
 #!/usr/bin/env bash
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -183,30 +174,32 @@ OUTPUT_DIR="$(cd "$OUTPUT_DIR" && pwd)"
 ISO_PATH="$OUTPUT_DIR/${NAME}.iso"
 log "Generating ISO: image=$IMAGE name=$NAME output=$OUTPUT_DIR"
 for tag in latest v1.4.0; do
-if ! podman pull "ghcr.io/jasonn3/build-container-installer:${tag}"; then
-warn "Warm-up pull of ${tag} failed; continuing."
-fi
+    if ! podman pull "ghcr.io/jasonn3/build-container-installer:${tag}"; then
+        warn "Warm-up pull of ${tag} failed; continuing."
+    fi
 done
 if ! bluebuild generate-iso --iso-name "${NAME}.iso" --output-dir "$OUTPUT_DIR" image "$IMAGE"; then
-warn "bluebuild generate-iso failed; retrying once with VERSION=42 (lorax fallback)."
-VERSION=42 bluebuild generate-iso --iso-name "${NAME}.iso" --output-dir "$OUTPUT_DIR" image "$IMAGE"
+    warn "bluebuild generate-iso failed; retrying once with VERSION=42 (lorax fallback)."
+    VERSION=42 bluebuild generate-iso --iso-name "${NAME}.iso" --output-dir "$OUTPUT_DIR" image "$IMAGE"
 fi
 if [[ ! -f "$ISO_PATH" ]]; then
-mapfile -t candidates < <(find "$OUTPUT_DIR" -maxdepth 3 -type f -name '*.iso' | sort)
-if [[ ${#candidates[@]} -gt 0 ]]; then
-log "Expected $ISO_PATH; promoting ${candidates[0]} instead."
-cp -v "${candidates[0]}" "$ISO_PATH"
-fi
+    mapfile -t candidates < <(find "$OUTPUT_DIR" -maxdepth 3 -type f -name '*.iso' | sort)
+    if [[ ${#candidates[@]} -gt 0 ]]; then
+        log "Expected $ISO_PATH; promoting ${candidates[0]} instead."
+        cp -v "${candidates[0]}" "$ISO_PATH"
+    fi
 fi
 [[ -f "$ISO_PATH" ]] || die "ISO not found at $ISO_PATH"
 ls -lh "$ISO_PATH"
 github_output "iso-output-path=$ISO_PATH"
 ```
+{% endraw %}
 
 5. upload.sh
- Transmits the ISO to GoFile. It also generates both a download and a QR code link.
+   Transmits the ISO to GoFile. It also generates both a download and a QR code link.
 
 ```bash
+# shelll
 #!/usr/bin/env bash
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/common.sh"
@@ -247,7 +240,7 @@ log "GoFile QR:  $QRCODE"
 ```
 
 6. view-upload.sh and write-job-summary.sh
- These scripts facilitate the presentation of results. This allows for easy visualisation of outcomes in both the GitHub Actions log and on the Job Summary page.
+   These scripts facilitate the presentation of results. This allows for easy visualisation of outcomes in both the GitHub Actions log and on the Job Summary page.
 
 ```bash
 # view-upload.sh
@@ -283,6 +276,7 @@ step_summary "---"
 
 Ultimately, the workflow is defined in iso-action.yaml. It is activated post completion of a primary bluebuild workflow. Subsequently, it constructs ISO's for a range of images (within a matrix), and shares them.
 
+{% raw %}
 ```yaml
 name: Build ISO and Upload
 on:
@@ -351,6 +345,7 @@ steps:
       QRCODE: ${{ steps.gofile.outputs.qrcode }}
     run: ./.github/scripts/write-job-summary.sh
 ```
+{% endraw %}
 
 Outcome
 Post-execution of the workflow, your GitHub Actions Summary page will display elegantly. Alongside this, a QR code will be presented, enabling effortless mobile sharing.

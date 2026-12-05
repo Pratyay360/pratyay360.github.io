@@ -1,8 +1,7 @@
 ---
 title: "QCADesigner-E Linux AppImage (QCA Simulator)"
 description: >-
-  Run QCADesigner-E on Linux without compiling or installing dependencies.
-  Download the portable x86_64 AppImage for QCA circuit simulation and power estimation.
+  Run QCADesigner-E on Linux by just downloading the portable AppImage.
 date: '2026-11-20T07:21:35.873Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
@@ -19,15 +18,15 @@ tags:
 
 AppImages can be downloaded and launched directly—just download, make executable, and run.
 
-![QCADesigner-E circuit simulation GUI running on Linux](/assets/qcadesigner-e-gui.png)
+![QCADesigner-E circuit simulation GUI running on Linux](/assets/qcadesigner-e-gui.png "QCADesigner-E circuit simulation GUI running on Linux")
 
-![QCADesigner-E circuit simulation interface](https://i.ibb.co/27pyyC7X/image-png.png)
+![QCADesigner-E circuit simulation interface](https://i.ibb.co/27pyyC7X/image-png.png "QCADesigner-E circuit simulation interface")
 
-[![QCADesigner-E AppImage release preview](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)
+[![QCADesigner-E AppImage release preview](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png)](https://i.ibb.co/CdHy7k1/Screenshot-20260928-002154-png.png "QCADesigner-E AppImage release preview")
 
-![QCADesigner-E AppImage download listing](https://i.ibb.co/Gvrw30yb/Screenshot-2026-09-28-at-02-05-51-QCADesigner-E-App-Images-png.png)
+![QCADesigner-E AppImage download listing](https://i.ibb.co/Gvrw30yb/Screenshot-2026-09-28-at-02-05-51-QCADesigner-E-App-Images-png.png "QCADesigner-E AppImage download listing")
 
-I repackaged [QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E) into a single isolated AppImage so researchers and students can run Quantum-dot Cellular Automata (QCA) power estimation on modern Linux distributions without compiling legacy dependencies from source.
+I repackaged [QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E "QCADesigner-E GitHub repository") into a single isolated AppImage so researchers and students can run Quantum-dot Cellular Automata (QCA) power estimation on modern Linux distributions without compiling legacy dependencies from source.
 
 ![QCADesigner-E power estimation simulation on Linux](https://i.ibb.co/ZzXzj142/image-png.png)
 

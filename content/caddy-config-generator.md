@@ -13,7 +13,8 @@ isCJKLanguage: false
 headless: false
 slug: caddy-config-generator
 ---
-# [visit](https://caddyconfig.pratyay.online/) 
+
+## [visit](https://caddyconfig.pratyay.online/) 
 
 Caddy Configuration Generator is a visual tool designed to help users create and edit their `caddy.json` Configuration files with ease. Its intuitive graphical interface lets you visualize the structure of your Caddy configuration and make adjustments directly within the visual editor.
 
@@ -23,12 +24,12 @@ Creating configuration files can be challenging, particularly when rules become 
 
 
 
-![caddy config generator](https://i.ibb.co/Cpdzr4mz/image-png.png)
+![caddy config generator](https://i.ibb.co/Cpdzr4mz/image-png.png "caddy config generator")
 
-![features](https://i.ibb.co/69v8TZy/image-png.png)
+![features](https://i.ibb.co/69v8TZy/image-png.png "features")
 
-![flow diagram](https://i.ibb.co/1fZTh1p0/image-png.png)
+![flow diagram](https://i.ibb.co/1fZTh1p0/image-png.png "flow diagram")
 
-![flow diagram2](https://i.ibb.co/bjtgjVhx/image-png.png)
+![flow diagram2](https://i.ibb.co/bjtgjVhx/image-png.png "flow diagram2")
 
-![resultant caddy.json](https://i.ibb.co/svC5kgwT/image-png.png)
+![resultant caddy.json](https://i.ibb.co/svC5kgwT/image-png.png "resultant caddy.json")

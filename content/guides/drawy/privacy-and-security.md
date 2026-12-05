@@ -44,7 +44,7 @@ Report security issues through [GitHub issues](https://github.com/Pratyay360/dra
 
 ## Related
 
-- [Sharing and collaboration](@/guides/drawy/sharing.md) — who can see a canvas
-- [Self-hosting Drawy](@/guides/drawy/selfhost.md) — keep data on your own database
+- [Sharing and collaboration](/guides/drawy/sharing) — who can see a canvas
+- [Self-hosting Drawy](/guides/drawy/selfhost) — keep data on your own database
 
 ![Drawy privacy settings and canvas workspace screenshot](https://i.ibb.co/TBKGbjM1/Screenshot-2026-11-04-at-17-05-26-Drawy-png.png)

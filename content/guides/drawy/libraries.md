@@ -40,5 +40,5 @@ Select shapes in the editor, then add them from Excalidraw's library panel. Draw
 
 ## Related
 
-- [Getting started with Drawy](@/guides/drawy/getting-started.md) — where the library panel lives
-- [Drawy privacy and security](@/guides/drawy/privacy-and-security.md) — libraries never reach the server
+- [Getting started with Drawy](/guides/drawy/getting-started) — where the library panel lives
+- [Drawy privacy and security](/guides/drawy/privacy-and-security) — libraries never reach the server

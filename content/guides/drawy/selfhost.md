@@ -98,5 +98,5 @@ Variables prefixed with `VITE_` are inlined into the bundle during the build pro
 
 ## Related
 
-- [Drawy privacy and security](@/guides/drawy/privacy-and-security.md) — what your instance stores
-- [Getting started with Drawy](@/guides/drawy/getting-started.md) — using Drawy as an end user
+- [Drawy privacy and security](/guides/drawy/privacy-and-security) — what your instance stores
+- [Getting started with Drawy](/guides/drawy/getting-started) — using Drawy as an end user

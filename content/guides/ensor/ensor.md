@@ -17,6 +17,7 @@ tags:
 headless: false
 isCJKLanguage: false
 ---
+
 Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there—you still have to manually rotate secrets and update `.env` Files.
 
 *ensor* Detects and redacts secrets in one interactive flow. It extracts discovered credentials into a `.env` File and replaces them with configurable placeholders across your project.

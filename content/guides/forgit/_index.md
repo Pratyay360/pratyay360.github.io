@@ -16,15 +16,15 @@ forgit repo create testrepo --instance github --public
 
 | Guide | Description |
 |-------|-------------|
-| [Forgit: one CLI for all Git forges](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md) | What Forgit is, how to install it, and how it compares to forge-specific CLIs. |
-| [Configure Forgit](@/guides/forgit/config.md) | Point one config file at every forge and wire in tokens from password managers. |
-| [Default behaviour](@/guides/forgit/default-behaviour.md) | How commands fan out across all forges and how `--instance` narrows them. |
+| [Forgit: one CLI for all Git forges](/guides/forgit/forgit-a-cli-for-all-the-gitforges) | What Forgit is, how to install it, and how it compares to forge-specific CLIs. |
+| [Configure Forgit](/guides/forgit/config) | Point one config file at every forge and wire in tokens from password managers. |
+| [Default behaviour](/guides/forgit/default-behaviour) | How commands fan out across all forges and how `--instance` narrows them. |
 
 ## Quick links
 
-- [Install Forgit](@/guides/forgit/forgit-a-cli-for-all-the-gitforges.md)
-- [Write a config file](@/guides/forgit/config.md)
-- [Target a single forge](@/guides/forgit/default-behaviour.md)
+- [Install Forgit](/guides/forgit/forgit-a-cli-for-all-the-gitforges)
+- [Write a config file](/guides/forgit/config)
+- [Target a single forge](/guides/forgit/default-behaviour)
 
 ---
 

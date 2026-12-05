@@ -104,4 +104,4 @@ url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
 
-`name` is the value you pass to `--instance` on the command line. See [Default behaviour](@/guides/forgit/default-behaviour.md) for how commands fan out across instances.
+`name` is the value you pass to `--instance` on the command line. See [Default behaviour](/guides/forgit/default-behaviour) for how commands fan out across instances.
