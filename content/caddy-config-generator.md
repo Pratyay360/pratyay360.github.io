@@ -1,16 +1,17 @@
 ---
-title: Caddy configuration generator
-description: 'Visualize, generate and modify caddy configurations'
+title: 'Caddy Configuration Generator: Create a caddy.json'
+description: >-
+  Generate a Caddy configuration for your site and get started with a Caddyfile.
+  Explore common settings for serving websites with Caddy.
 date: '2026-12-03T21:24:47Z'
 draft: false
 tags:
   - caddy
   - config
-  - json
   - devops
-  - gui
 isCJKLanguage: false
 headless: false
+slug: caddy-config-generator
 ---
 [visit](https://caddyconfig.pratyay.online/) 
 
