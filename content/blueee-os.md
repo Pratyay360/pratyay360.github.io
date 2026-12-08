@@ -84,7 +84,7 @@ Configuring GoFile
 
 ### Automation Scripts
 
-Various bash scripts are used in the workflow and are saved in the .github/scripts/ directory. This ensures that the GitHub Actions YAML remains uncluttered and is easily managed.
+Various bash scripts are used in the workflow and are saved in the `.github/scripts/` directory. This ensures that the GitHub Actions remains uncluttered and is easily managed.
 
 ```bash
 .github/scripts/
@@ -133,8 +133,8 @@ step_summary() {
 }
 ```
 
-2. install-toolchain.sh
- Installs relevant software and the BlueBuild CLI onto a GitHub Actions runner.
+2. install-toolchain.sh  
+ Installs relevant software and the Blue Build CLI onto a GitHub Actions runner.
 
 ```bash
 #!/usr/bin/env bash
@@ -164,7 +164,7 @@ github_output "name=$NAME"
 ```
 
 4. generate-iso.sh
- Produces an ISO for a published container image. Output is standardised.
+ Produces an ISO for a published container image. Output is standardized.
 
 {% raw %}
 
@@ -246,7 +246,7 @@ log "GoFile QR:  $QRCODE"
 ```
 
 6. view-upload.sh and write-job-summary.sh
- These scripts facilitate the presentation of results. This allows for easy visualisation of outcomes in both the GitHub Actions log and on the Job Summary page.
+ These scripts facilitate the presentation of results. This allows for easy visualization of outcomes in both the GitHub Actions log and on the Job Summary page.
 
 ```bash
 # view-upload.sh
@@ -280,7 +280,7 @@ step_summary "---"
 
 ## GitHub Actions Workflow
 
-Ultimately, the workflow is defined in iso-action.yaml. It is activated post completion of a primary bluebuild workflow. Subsequently, it constructs ISO's for a range of images (within a matrix), and shares them.
+Ultimately, the workflow is defined in iso-action.yaml. It is activated post completion of a primary blue build workflow. Subsequently, it constructs ISO's for a range of images (within a matrix), and shares them.
 
 {% raw %}
 
