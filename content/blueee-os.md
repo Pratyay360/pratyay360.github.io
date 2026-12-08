@@ -1,9 +1,9 @@
 ---
-title: "Blueee-OS,  An Introduction to crafting your own operating system"
+title: 'BlueeeOS,  An Introduction to crafting your own operating system'
 description: >-
-  Get introduced to Blueee-OS and the process of crafting own operating system,
+  Get introduced to Blueee OS and the process of crafting own operating system,
   from generating custom bootc images and ISOs
-date: "2026-12-05T18:35:18Z"
+date: '2026-12-05T18:35:18Z'
 draft: false
 keywords:
   - os
@@ -17,14 +17,13 @@ isCJKLanguage: false
 headless: false
 slug: blueee-os
 ---
-
 Whilst containerizing is increasingly common, why not containerize every application, including the operating system? This leads to a revolutionary approach for both software and systems. If you have explored cloud native technology, you may have encountered bootc and ostree.
 
 ### What is bootc?
 
 Bootc enables a radically different method of interacting with computer systems. Rather than starting containers on top of a host, you boot directly into a container. As a result, the system is immutable and does not allow for modification of the root directory (/). Despite this seeming to be restrictive, it offers many good advantages relating to security, consistency, and reliability.
 
-### Why have an immutable, containerised OS?
+### Why have an immutable, containerized OS?
 
 Compared to more conventional OS’s, a bootc OS has very few avenues for erroneous behaviour. Although it is possible to break your system, there is no need to panic. In fact, your system behaves as though it is under version control.
 
@@ -62,12 +61,14 @@ Requirements
 Assuming that you already have a CI pipeline to produce bootc container images (based on the BlueBuild workshop), this document continues at the point where your image production is functioning.  
 Popular upstream base image registries are shown below:
 
+
 | Distribution  | Base Image Registry    |
-| :------------ | :--------------------- |
+| :------------- | :---------------------- |
 | Fedora        | fedora-ostree-desktops |
 | AlmaLinux     | almalinuxorg           |
 | CentOS Stream | centos-bootc           |
 | RHEL          | rhel-bootc             |
+
 
 Configuring GoFile
 
@@ -75,7 +76,10 @@ Configuring GoFile
 2. Access your account settings and create an API Key.
 3. Add this API Key to your GitHub Repository Secrets. Label it GOFILE\_TOKEN.
 4. Optionally, also add your Account ID to your GitHub Repository Secrets. Label this GOFILE\_ACCOUNT\_ID.
+ 
    ![Overview of GoFile storage](https://i.ibb.co/dsX58gsQ/image.png "Overview of GoFile storage")
+
+    
    ![Adding secrets to GitHub](https://i.ibb.co/YTLxw7Tv/image.png "Adding secrets to GitHub")
 
 ### Automation Scripts
@@ -130,7 +134,7 @@ step_summary() {
 ```
 
 2. install-toolchain.sh
-   Installs relevant software and the BlueBuild CLI onto a GitHub Actions runner.
+ Installs relevant software and the BlueBuild CLI onto a GitHub Actions runner.
 
 ```bash
 #!/usr/bin/env bash
@@ -145,7 +149,7 @@ log "Toolchain installation complete."
 ```
 
 3. extract-image-name.sh
-   Extracts a short image name from a complete image identifier.
+ Extracts a short image name from a complete image identifier.
 
 ```bash
 #!/usr/bin/env bash
@@ -160,9 +164,10 @@ github_output "name=$NAME"
 ```
 
 4. generate-iso.sh
-   Produces an ISO for a published container image. Output is standardised.
+ Produces an ISO for a published container image. Output is standardised.
 
 {% raw %}
+
 ```bash
 #!/usr/bin/env bash
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -193,10 +198,11 @@ fi
 ls -lh "$ISO_PATH"
 github_output "iso-output-path=$ISO_PATH"
 ```
+
 {% endraw %}
 
 5. upload.sh
-   Transmits the ISO to GoFile. It also generates both a download and a QR code link.
+ Transmits the ISO to GoFile. It also generates both a download and a QR code link.
 
 ```bash
 # shelll
@@ -240,7 +246,7 @@ log "GoFile QR:  $QRCODE"
 ```
 
 6. view-upload.sh and write-job-summary.sh
-   These scripts facilitate the presentation of results. This allows for easy visualisation of outcomes in both the GitHub Actions log and on the Job Summary page.
+ These scripts facilitate the presentation of results. This allows for easy visualisation of outcomes in both the GitHub Actions log and on the Job Summary page.
 
 ```bash
 # view-upload.sh
@@ -277,6 +283,7 @@ step_summary "---"
 Ultimately, the workflow is defined in iso-action.yaml. It is activated post completion of a primary bluebuild workflow. Subsequently, it constructs ISO's for a range of images (within a matrix), and shares them.
 
 {% raw %}
+
 ```yaml
 name: Build ISO and Upload
 on:
@@ -345,8 +352,10 @@ steps:
       QRCODE: ${{ steps.gofile.outputs.qrcode }}
     run: ./.github/scripts/write-job-summary.sh
 ```
+
 {% endraw %}
 
 Outcome
 Post-execution of the workflow, your GitHub Actions Summary page will display elegantly. Alongside this, a QR code will be presented, enabling effortless mobile sharing.
+
 ![QR codes for ISO](https://i.ibb.co/gbzYqYSC/image.png "QR codes for ISO")
