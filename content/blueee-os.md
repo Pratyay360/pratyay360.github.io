@@ -25,7 +25,7 @@ Bootc enables a radically different method of interacting with computer systems.
 
 ### Why have an immutable, containerized OS?
 
-Compared to more conventional OS’s, a bootc OS has very few avenues for erroneous behaviour. Although it is possible to break your system, there is no need to panic. In fact, your system behaves as though it is under version control.
+Compared to more conventional OS’s, a bootc OS has very few avenues for erroneous behavior. Although it is possible to break your system, there is no need to panic. In fact, your system behaves as though it is under version control.
 
 Easy updates: Whilst you continue to use your system, updates are automatically fetched and extracted from the update source. Again whilst you are still using your system, the update is applied. Updates are either successfully implemented or fully undone – there is no partial success.
 Simple rollback: Should an update or indeed a regression prove to be unsuitable, simply reboot your machine to return to the last good version. Full system operation resumes instantly.
@@ -33,13 +33,13 @@ Simple rollback: Should an update or indeed a regression prove to be unsuitable,
 Excellent supporting tools and examples exist for bootc. One such example is BlueBuild, which boasts an impressive community. Since your OS can be treated like a container, it can be tailored, and subsequently both constructed and shared through a typical container registry.
 
 Producing and Sharing Your Own ISO’s  
-Whilst it is relatively simple to create your own container image, how can you then utilise it on bare metal? Unfortunately, container images cannot be directly deployed to a fresh system.  
+Whilst it is relatively simple to create your own container image, how can you then utilize it on bare metal? Unfortunately, container images cannot be directly deployed to a fresh system.  
 One approach would be to deploy a base OS such as Fedora CoreOS and then rebase this to your bespoke image. However, why go to the effort of devising recipes to adapt a base OS, when you could easily source-code a brand new, pristine system?  
-Using BlueBuild, you can even self-produce ISO’s (via `bluebuild generate-iso`). Nonetheless, the local resources needed to produce these are quite intensive. Whilst it makes sense to utilise GitHub Actions to perform this task, there is an issue. Currently, GitHub Actions only permits the sharing of artefacts of up to 2GB in size. Often, however, OS ISO’s greatly exceed this.
+Using BlueBuild, you can even self-produce ISO’s (via `bluebuild generate-iso`). Nonetheless, the local resources needed to produce these are quite intensive. Whilst it makes sense to utilize GitHub Actions to perform this task, there is an issue. Currently, GitHub Actions only permits the sharing of artifacts of up to 2GB in size. Often, however, OS ISO’s greatly exceed this.
 
 ![Maximum GitHub Actions artefact size](https://i.ibb.co/0p4PkZKF/image.png "Maximum GitHub Actions artefact size")
 
-Indeed, on average, those produced in this project are 5-6GB in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.
+Indeed, on average, those produced in this project are 5-6 GB in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.
 
 ![Example ISO size](https://i.ibb.co/Z1vLMRrM/image.png "Example ISO size")
 
