@@ -99,7 +99,7 @@ Various bash scripts are used in the workflow and are saved in the `.github/scri
 
 1. common.sh
 
-General functions applicable across ISO related scripts. Note that this should be sourced, rather than executed.
+
 
 ```bash
 #!/usr/bin/env bash
