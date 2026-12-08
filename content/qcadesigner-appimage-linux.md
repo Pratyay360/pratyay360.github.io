@@ -1,7 +1,8 @@
 ---
-title: "QCADesigner-E Linux AppImage (QCA Simulator)"
+title: QCADesigner-E Linux AppImage (QCA Simulator)
 description: >-
-  Run QCADesigner-E on Linux by just downloading the portable AppImage.
+  Run QCADesigner-E on Linux by just downloading and executing a portable
+  AppImage.
 date: '2026-11-20T07:21:35.873Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
@@ -42,6 +43,7 @@ There are no restrictions added: this is an unmodified repackaging of the open-s
 
 ## Where to Get QCADesigner-E
 
+
 | Source              | Link                                                                                                                               |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | AppImageHub         | [https://appimage.github.io/QCADesigner-E/](https://appimage.github.io/QCADesigner-E/)                                             |
@@ -50,6 +52,7 @@ There are no restrictions added: this is an unmodified repackaging of the open-s
 | SourceForge         | [https://sourceforge.net/projects/qcadesigner-e/](https://sourceforge.net/projects/qcadesigner-e/)                                 |
 | Repackage repo      | [https://github.com/Pratyay360/QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E)                                         |
 | Original repo       | [https://github.com/FSillT/QCADesigner-E](https://github.com/FSillT/QCADesigner-E)                                                 |
+
 
 ## Can I Use It for Free?
 
@@ -78,7 +81,7 @@ No installation, no root permissions, and no modifications to your host system a
 ### Why Users Prefer AppImages
 
 - Run the latest version on a stable distribution that otherwise ships older packages.
-- Portability: Carry the app and your data on a USB drive and run it on any x86_64 Linux machine.
+- Portability: Carry the app and your data on a USB drive and run it on any x86\_64 Linux machine.
 - No admin rights needed: Everything stays cleanly in user space.
 
 Because AppImages run outside the core system in isolation, you can test multiple versions side by side or remove an app simply by deleting a single file.
