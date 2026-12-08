@@ -2,44 +2,17 @@
 
 {% block content %}
 <article class="post">
-  {% if section %}
-  <h1 class="post-title">{{ section.title | default(value=config.title) }}</h1>
+  <h1 class="post-title">This site moved</h1>
   <section class="post-line"></section>
   <div class="content">
-    {{ section.content | safe }}
+    <p>The docs and project guides have moved to <a href="https://www.pratyay.online/">pratyay.online</a>.</p>
+    <ul>
+      <li><a href="https://www.pratyay.online/projects/">Projects</a></li>
+      <li><a href="https://www.pratyay.online/guides/">Guides</a></li>
+      <li><a href="https://www.pratyay.online/blog/">Blog</a></li>
+    </ul>
+    <p><small>If you are not redirected automatically, use the links above.</small></p>
   </div>
-  {% if section.pages | length > 0 %}
-  <h2><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>Documentation &amp; Projects</h2>
-  <ul>
-    {% for p in section.pages %}
-    {% if not (p.extra and p.extra.noindex) and p.slug != "privacy" %}
-    <li><a href="{{ p.permalink | safe }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %} — {{ p.description }}{% endif %}</li>
-    {% endif %}
-    {% endfor %}
-  </ul>
-  {% endif %}
-  {% elif page %}
-  <h1 class="post-title">{{ page.title | default(value=config.title) }}</h1>
-  <section class="post-line"></section>
-  <div class="content">
-    {{ page.content | safe }}
-  </div>
-  {% endif %}
-  {% if guides %}
-  <h2><i class="fa-solid fa-book-open icon-before" aria-hidden="true"></i>Guides</h2>
-  <ul>
-    {%- for sub_path in guides.subsections %}
-    {%- set sub = get_section(path=sub_path, metadata_only=true) %}
-    <li><a href="{{ sub.permalink | safe }}" title="{{ sub.title }}"><i class="fa-solid fa-folder-open icon-before" aria-hidden="true"></i>{{ sub.title }}</a>{% if sub.description %}
-      — {{ sub.description }}{% endif %}
-    </li>
-    {%- endfor %}
-    {%- for p in guides.pages %}
-    <li><a href="{{ p.permalink | safe }}" title="{{ p.title }}"><i class="fa-solid fa-file-lines icon-before" aria-hidden="true"></i>{{ p.title }}</a>{% if p.description %}
-      — {{ p.description }}{% endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-  {% endif %}
 </article>
+<script>window.location.replace("https://www.pratyay.online/");</script>
 {% endblock content %}
