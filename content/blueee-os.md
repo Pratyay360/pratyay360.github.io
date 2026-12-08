@@ -39,7 +39,7 @@ Using BlueBuild, you can even self-produce ISO’s (via `bluebuild generate-iso`
 
 ![Maximum GitHub Actions artefact size](https://i.ibb.co/0p4PkZKF/image.png "Maximum GitHub Actions artefact size")
 
-Indeed, on average, those produced in this project are 5-6 GB in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.
+Indeed, on average, those produced in this project are 5-6  gigabytes in size. Consequently, they are far too big to be shared via standard GitHub Actions artifacts.
 
 ![Example ISO size](https://i.ibb.co/Z1vLMRrM/image.png "Example ISO size")
 
