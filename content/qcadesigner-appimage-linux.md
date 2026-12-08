@@ -60,8 +60,6 @@ Yes. The original code belongs to its authors—see the [upstream QCADesigner-E 
 
 The simulator and underlying energy model were developed by the University of Bremen team. This AppImage is an independent packaging effort and is not affiliated with them. If you encounter packaging issues, please [open an issue on GitHub](https://github.com/Pratyay360/QCADesigner-E/issues).
 
----
-
 ## AppImage: One File, Any Linux Distro
 
 Linux packaging has long suffered from fragmentation: developers must build separate packages for Ubuntu, Debian, Fedora, openSUSE, and other distributions, each with different library versions and release cycles. For users, this often means being stuck with older builds or broken dependencies.
