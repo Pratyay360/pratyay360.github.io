@@ -37,4 +37,4 @@
 ## Other
 
 - [Privacy Policy](https://pratyay360.github.io/privacy/): How this documentation site handles analytics, comments, and contact forms.
-- [Blog](https://pratyay.online/): Writing on Linux, Tauri, and infrastructure.
+- [Blog](https://www.pratyay.online/): Writing on Linux, Tauri, and infrastructure.

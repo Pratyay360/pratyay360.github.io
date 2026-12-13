@@ -1,6 +1,6 @@
 # pratyay360.github.io
 
-Documentation site for projects by [Pratyay Mustafi](https://pratyay.online), built with [Zola](https://www.getzola.org/) using the [Mabuya](https://github.com/semanticdata/mabuya) theme as a base.
+Documentation site for projects by [Pratyay Mustafi](https://www.pratyay.online), built with [Zola](https://www.getzola.org/) using the [Mabuya](https://github.com/semanticdata/mabuya) theme as a base.
 
 ## Project structure
 
@@ -30,4 +30,3 @@ mise run serve
 mise run build     # zola build + pagefind
 mise run check
 ```
-

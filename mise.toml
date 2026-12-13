@@ -25,3 +25,7 @@ description = "Serve the site locally"
 [tasks.check]
 run = "zola check"
 description = "Check the site"
+
+[tasks.fetch]
+run = "fetch.sh"
+description = "fetch content"

@@ -11,13 +11,13 @@
         {% for menu in config.extra.menu %}
         <li><a class="nav-link" href="{{ get_url(path=menu.url, trailing_slash=true) | safe }}"><i class="{{ menu.icon }} icon-before" aria-hidden="true"></i>{{ menu.name }}</a></li>
         {% endfor %}
-        <li><a class="nav-link" href="https://pratyay.online/"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
+        <li><a class="nav-link" href="https://www.pratyay.online/"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
       </ul>
       {% else %}
       <ul>
         <li><a class="nav-link" href="{{ get_url(path='/', trailing_slash=true) | safe }}"><i class="fa-solid fa-house icon-before" aria-hidden="true"></i>Home</a></li>
         <li><a class="nav-link" href="{{ get_url(path='tags', trailing_slash=true) | safe }}"><i class="fa-solid fa-tags icon-before" aria-hidden="true"></i>Tags</a></li>
-        <li><a class="nav-link" href="https://pratyay.online/"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
+        <li><a class="nav-link" href="https://www.pratyay.online/"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
       </ul>
       {% endif %}
     </nav>
