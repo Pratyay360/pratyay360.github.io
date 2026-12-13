@@ -6,16 +6,16 @@ description: >-
 date: '2026-11-17T10:25:51.812Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
+weight: 3
 slug: ensor
-tags:
-  - cli
-  - security
-  - devops
-  - go
-  - secret
-  - open-source
-headless: false
-isCJKLanguage: false
+taxonomies:
+  tags:
+    - cli
+    - security
+    - devops
+    - go
+    - secret
+    - open-source
 ---
 
 Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there—you still have to manually rotate secrets and update `.env` Files.

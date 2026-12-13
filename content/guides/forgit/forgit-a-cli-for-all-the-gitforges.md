@@ -1,25 +1,25 @@
 ---
-title: "Forgit: One CLI for All Git Forges"
-description: Install and use Forgit to manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut.
-date: 2026-11-19T15:35:35.000Z
+title: 'Forgit: One CLI for All Git Forges'
+description: >-
+  Install and use Forgit to manage repositories, issues, and pull requests
+  across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut.
+date: '2026-11-19T15:35:35Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
-tags:
-  - cli
-  - forgit
-  - go
-  - open-source
-  - git
-  - github
-  - gitlab
-  - gitea
-  - forgejo
-  - sourcehut
-isCJKLanguage: false
 slug: forgit-a-cli-for-all-the-gitforges
-headless: false
+taxonomies:
+  tags:
+    - cli
+    - forgit
+    - go
+    - open-source
+    - git
+    - github
+    - gitlab
+    - gitea
+    - forgejo
+    - sourcehut
 ---
-
 Managing code across multiple Git forges can already be done with a single CLI—[Git](https://git-scm.com/)—so why use 10 different tools like `gh`, `glab`, `fj`, and `hut` just to interact with issues, PRs, and repositories?
 
 Forgit solves this: one CLI and one command set for all your Git forges.
@@ -76,7 +76,7 @@ stew install pratyay360/forgit
 
 ## Configuration
 
-One `$HOME/.config/forgit/config.toml` file defines all your forges (see the full [Configure Forgit guide](/guides/forgit/config)):
+One  `$HOME/.config/forgit/config.toml` file defines all your forges (see the full [Configure Forgit guide](/guides/forgit/config)):
 
 ```toml
 ## $HOME/.config/forgit/config.toml
@@ -108,21 +108,42 @@ token = "echo $GITGUD_PAT"
 
 ## Comparison: Forgit vs. forge-specific CLIs
 
-| Task               | `gh`                             | `glab`                             | `fj`                                   | `forgit`                                                                  |
-| ------------------ | -------------------------------- | ---------------------------------- | -------------------------------------- | ------------------------------------------------------------------------- |
-| List repos         | `gh repo list`                   | `glab repo list`                   | `fj repo list --hostname codeberg.org` | `forgit repos`                                                            |
+
+| Task           | `gh`                             | `glab`                             | `fj`                                   | `forgit`                                                                  |
+| -------------- | -------------------------------- | ---------------------------------- | -------------------------------------- | ------------------------------------------------------------------------- |
+| List repos     | `gh repo list`                   | `glab repo list`                   | `fj repo list --hostname codeberg.org` | `forgit repos`                                                            |
 | Auth per forge | `gh auth login`                  | `glab auth login`                  | `fj auth login`                        | One config file                                                           |
-| Create repo        | `gh repo create test --public`   | `glab repo create demo --public`   | `fj repo create test --public`         | `forgit repo create --instance bitbucket --owner pratyaymustafi testrepo` |
-| Delete repo        | `gh repo delete Pratyay360/test` | `glab repo delete Pratyay360/demo` | `fj repo delete <owner>/<repo>`        | `forgit repo delete --instance sourcehut pratyaymustafi/testrepo`         |
+| Create repo    | `gh repo create test --public`   | `glab repo create demo --public`   | `fj repo create test --public`         | `forgit repo create --instance bitbucket --owner pratyaymustafi testrepo` |
+| Delete repo    | `gh repo delete Pratyay360/test` | `glab repo delete Pratyay360/demo` | `fj repo delete <owner>/<repo>`        | `forgit repo delete --instance sourcehut pratyaymustafi/testrepo`         |
+
 
 ## Next Steps
 
 - [Configure Forgit](/guides/forgit/config) — pull tokens dynamically from `rbw`, `doppler`, or `pass`.
-- [Default behaviour of Forgit](/guides/forgit/default-behaviour) — parallel fan-out across forges and `--instance` targeting.
+- [Default behavior of Forgit](/guides/forgit/default-behaviour) — parallel fan-out across forges and `--instance` targeting.
+
+By default, Forgit runs an action against all configured forges in parallel. Every forge that has a token in  `$HOME/.config/forgit/config.toml` takes part, so one command can list or create repositories across GitHub, GitLab, Codeberg, and self hosted instances at once.
+
+## Targeted operations on a single forge
+
+Pass `--instance <forge>` To run the action on one forge only:
+
+```bash
+forgit repo create testrepo --instance github --public
+```
+
+`--instance` Accepts a built-in forge name (`github`, `gitlab`, `forgejo`, `bitbucket`, `sourcehut`) or the `name` of any custom `[[instance]]` from your configuration.
+
+## Related
+
+- [Configure Forgit](/guides/forgit/config) — define forges, password manager commands, and custom instances
+- [Forgit: one CLI for all Git forges](/guides/forgit/forgit-a-cli-for-all-the-gitforges) — installation and CLI comparison
+
+
 
 ## Contributing
 
-Forgit uses [mise](https://mise.jdx.dev/) during development to keep tooling identical across machines:
+Forgit uses [mise](https://mise.jdx.dev/) During development to keep tooling identical across machines:
 
 ```bash
 git clone https://github.com/Pratyay360/forgit
