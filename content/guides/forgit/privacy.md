@@ -29,9 +29,7 @@ Communicates directly with the Git forges configured in the user's machine, thro
 - **Sourcehut**
 - **Bitbucket**
 
-### When you execute commands that communicates with a Git forge directly forgit is no way responsible for those requests.
-
-
+### When you execute commands that communicates with a Git forge directly forgit is no way responsible for monitoring those requests.
 
 forgit reads tokens from your configuration file or from `FORGIT_*` Environment variables, or a command you configure (for example, a password manager CLI). Tokens are held in memory only while a command runs and are sent only to the forge they belong to. forgit does not write them to output, logs, or cache files.
 
