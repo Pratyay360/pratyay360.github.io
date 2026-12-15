@@ -18,9 +18,9 @@ taxonomies:
     - open-source
 ---
 
-Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there—you still have to manually rotate secrets and update `.env` Files.
+Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there, leaving you to rotate secrets and update `.env` files by hand.
 
-*ensor* Detects and redacts secrets in one interactive flow. It extracts discovered credentials into a `.env` File and replaces them with configurable placeholders across your project.
+ensor detects and redacts secrets in one interactive flow. It saves found secrets in a `.env` file and replaces them across your project with placeholders you can set.
 
 ```bash
 # Install
@@ -32,28 +32,25 @@ ensor
 
 ## Why ensor?
 
-
-| Problem                | ensor Approach                              |
+| Problem                | ensor approach                              |
 | ---------------------- | ------------------------------------------- |
-| Scanners only detect   | Detects and remediates in one pass          |
-| Manual .env management | Auto-generates `.env` with descriptive keys |
-| Format fragmentation   | Converts `.env` ↔ JSON ↔ YAML ↔ TOML        |
+| Scanners only detect  | Finds and fixes in one pass                  |
+| Manual .env management | Auto-generates `.env` with clear keys        |
+| Format fragmentation   | Converts `.env` ↔ JSON ↔ YAML ↔ TOML         |
 | CI/CD integration      | Non-interactive JSON mode for pipelines     |
 | False positive fatigue | Interactive review before redaction         |
 
+## Key features
 
-## Key Features
-
-- 50+ secret patterns: AWS, GitHub, Slack, Stripe, JWT, private keys, database URLs, and generic high-entropy strings.
-- Interactive redaction: TUI prompts for each piece of finding—accept the suggested key name, customize it, or skip.
-- Smart `.env` Mapping: If a detected value matches existing `.env` Entry, ensor reuses that key automatically.
-- Zero configuration by default.
-- Format conversion: `ensor convert` converts `.env` ↔ JSON ↔ YAML ↔ TOML.
-- Safe defaults: Skips `.env*`, `.git/*`, `node_modules/`, and `vendor/` By default.
-- CI/CD ready: `ensor scan --json` For automated pipeline integration.
+- **50+ secret patterns:** AWS, GitHub, Slack, Stripe, JWT, private keys, database URLs, and generic high-entropy strings.
+- **Interactive redaction:** the TUI prompts for each finding, so you can accept the suggested key name, customize it, or skip it.
+- **Smart `.env` mapping:** if a detected value matches an existing `.env` entry, ensor reuses that key automatically.
+- **Zero configuration by default.**
+- **Format conversion:** `ensor convert` converts `.env` ↔ JSON ↔ YAML ↔ TOML.
+- **Safe defaults:** skips `.env*`, `.git/*`, `node_modules/`, and `vendor/` by default.
+- **CI/CD ready:** `ensor scan --json` for automated pipeline integration.
 
 ## Installation
-
 
 | Method          | Command                                                                                                                        |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -66,10 +63,9 @@ ensor
 | Stew            | `stew install pratyay360/ensor`                                                                                                |
 | Prebuilt        | [GitHub Releases](https://github.com/Pratyay360/ensor/releases) — `.deb`, `.rpm`, `.apk`, Linux/macOS/Windows/FreeBSD binaries |
 
-
 ## Usage
 
-### Scan &amp; redact (interactive)
+### Scan and redact (interactive)
 
 ```bash
 ensor
@@ -88,61 +84,55 @@ ensor convert env.json env.yaml
 ensor convert env.yaml env.toml
 ```
 
-### How It Works
+### How it works
 
-1. Scan — Walks project files (respects `.gitignore` and configurable skip paths).
-2. Detect — Runs the gitleaks/betterleaks engine plus custom patterns.
-3. Map or prompt:
+1. **Scan:** walks project files (respecting `.gitignore` and configurable skip paths).
+2. **Detect:** runs the gitleaks/betterleaks engine plus custom patterns.
+3. **Map or prompt:**
    - Match found in `.env`? Reuses the existing key.
-   - New secret? Suggests a name (e.g., `STRIPE_SECRET_KEY`) or prompts you.
-4. Redact — Replaces the hardcoded value with a `{KEY}` placeholder.
-5. Store — Writes secrets to `.env` (or your specified format).
+   - New secret? Suggests a name (for example, `STRIPE_SECRET_KEY`) or prompts you.
+4. **Redact:** replaces the hardcoded value with a `{KEY}` placeholder.
+5. **Store:** writes secrets to `.env` (or your specified format).
 
-## Demo
+## Demos
 
+- [Interactive secret scanning and redaction (asciinema)](https://asciinema.org/a/1264776)
+- [Environment file conversion (asciinema)](https://asciinema.org/a/1264777)
+- [Video walkthrough on YouTube](https://www.youtube.com/watch?v=3d1xLYkeVsA)
 
-| Demo                     | Link                                                   |
-| ------------------------ | ------------------------------------------------------ |
-| Video walkthrough        | [YouTube](https://www.youtube.com/watch?v=3d1xLYkeVsA) |
-| Secret scan &amp; redact | [asciinema](https://asciinema.org/a/1264776)           |
-| Env file conversion      | [asciinema](https://asciinema.org/a/1264777)           |
-
-
-## Best Practices
+## Best practices
 
 - Run `ensor` before committing changes that may include credentials.
 - Keep generated `.env` files out of version control (add them to `.gitignore`).
-- Review redactions to confirm placeholders match your app's configuration.
+- Review redactions and check that placeholders match your app's settings.
 - Use `ensor convert` when migrating configuration formats across tools and projects.
 
 ## Comparison: ensor vs. gitleaks vs. trufflehog
 
-
 | Feature               | ensor               | gitleaks | trufflehog |
 | --------------------- | ------------------- | -------- | ---------- |
-| Detection             | ✅ (gitleaks engine) | ✅        | ✅          |
-| Interactive redaction | ✅                   | ❌        | ❌          |
-| Auto .env generation  | ✅                   | ❌        | ❌          |
-| Format conversion     | ✅                   | ❌        | ❌          |
-| TUI/Interactive       | ✅ (Bubble Tea)      | ❌        | ❌          |
-| CI/CD JSON output     | ✅                   | ✅        | ✅          |
-| Custom patterns       | ✅                   | ✅        | ✅          |
+| Detection             | ✅ (gitleaks engine) | ✅       | ✅         |
+| Interactive redaction | ✅                   | ❌       | ❌         |
+| Auto .env generation  | ✅                   | ❌       | ❌         |
+| Format conversion     | ✅                   | ❌       | ❌         |
+| TUI/Interactive       | ✅ (Bubble Tea)      | ❌       | ❌         |
+| CI/CD JSON output     | ✅                   | ✅       | ✅         |
+| Custom patterns       | ✅                   | ✅       | ✅         |
 
+## Built with
 
-## Built With
-
-- Go — Single binary, cross-platform
-- Bubble Tea — Terminal UI framework
-- Huh — Forms and prompts for TUI
-- gitleaks / betterleaks — Detection engine
+- Go — single binary, cross-platform
+- Bubble Tea — terminal UI framework
+- Huh — forms and prompts for the TUI
+- gitleaks / betterleaks — detection engine
 - Cobra — CLI structure
 
 ## Links
 
-- GitHub: [https://github.com/Pratyay360/ensor](https://github.com/Pratyay360/ensor)
-- Releases: [https://github.com/Pratyay360/ensor/releases](https://github.com/Pratyay360/ensor/releases)
-- Issues: [https://github.com/Pratyay360/ensor/issues](https://github.com/Pratyay360/ensor/issues)
-- Discussions: [https://github.com/Pratyay360/ensor/discussions](https://github.com/Pratyay360/ensor/discussions)
+- GitHub: [github.com/Pratyay360/ensor](https://github.com/Pratyay360/ensor)
+- Releases: [github.com/Pratyay360/ensor/releases](https://github.com/Pratyay360/ensor/releases)
+- Issues: [github.com/Pratyay360/ensor/issues](https://github.com/Pratyay360/ensor/issues)
+- Discussions: [github.com/Pratyay360/ensor/discussions](https://github.com/Pratyay360/ensor/discussions)
 - License: Apache 2.0
 
 [![ensor interactive secret scanning and redaction asciicast](https://asciinema.org/a/1270301.svg)](https://asciinema.org/a/1270301)

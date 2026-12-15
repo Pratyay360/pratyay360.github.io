@@ -1,5 +1,5 @@
 ---
-title: Forgit Multi Forge configuration
+title: 'Forgit Default Behaviour & --instance Targeting'
 date: 2026-11-25T18:15:17.912Z
 updated: '2026-12-02T00:00:00Z'
 description: Learn how Forgit runs commands across all configured Git forges in parallel by default and how to target a single forge with --instance.
@@ -32,5 +32,5 @@ forgit repo create testrepo --instance github --public
 
 ## Related
 
-- [Configure Forgit](/guides/forgit/config) — define forges, password manager commands, and custom instances
+- [Configure Forgit](/guides/forgit/configure-forgit) — define forges, password manager commands, and custom instances
 - [Forgit: one CLI for all Git forges](/guides/forgit/forgit-a-cli-for-all-the-gitforges) — installation and CLI comparison

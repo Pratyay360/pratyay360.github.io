@@ -1,6 +1,6 @@
 ---
 title: Sharing & Collaboration in Drawy
-description: Drawy collaborative drawing app, and restore 50-snapshot version history.
+description: Share Drawy canvases with public read-only links or per-user invites, collaborate with live cursors, and restore from 50-snapshot version history.
 date: 2026-11-04T18:43:35.221Z
 updated: 2026-12-02T00:00:00Z
 draft: false
@@ -15,11 +15,11 @@ A canvas can be shared two ways: with a public read-only link, or with an invite
 
 ## Public view links
 
-In Share canvas, turn on Anyone with the link can view and copy the link. Anyone who has it can open the canvas in a read-only view without an account. Turning the toggle off revokes the link immediately.
+In **Share canvas**, turn on **Anyone with the link can view** and copy the link. Anyone who has it can open the canvas in a read-only view without an account. Turning the toggle off revokes the link immediately.
 
 ## Inviting by username
 
-Enter the person's Drawy username under Share and submit. They get edit access straight away—there is nothing to accept—and the canvas appears in their sidebar the next time it loads.
+Enter the person's Drawy username under **Share** and submit. They get edit access straight away (there is nothing to accept), and the canvas appears in their sidebar the next time it loads.
 
 - The username has to exist already.
 - Only the owner can add or remove people.
@@ -31,7 +31,7 @@ When several people have a canvas open, edits merge automatically and you see ea
 
 ## Version history
 
-Drawy snapshots a canvas automatically, at most once every five minutes while it is being edited, and keeps the newest 50 snapshots per canvas. Open History in the canvas header to browse them.
+Drawy snapshots a canvas automatically, at most once every five minutes while it is being edited, and keeps the newest 50 snapshots per canvas. Open **History** in the canvas header to browse them.
 
 Restoring a version replaces the canvas with that snapshot and records a new snapshot first, so the state you restored from stays in the list.
 
@@ -47,7 +47,7 @@ Anyone who can view a canvas can open its history. Only the owner and the people
 
 ## Revoking access
 
-Open Share canvas and remove a collaborator, or switch the public link off. Both take effect immediately: a revoked public link stops working at once, and a removed collaborator loses edit access on their next load.
+Open **Share canvas** and remove a collaborator, or switch the public link off. Both take effect immediately: a revoked public link stops working at once, and a removed collaborator loses edit access on their next load.
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: "DrawX Offline Whiteboard (Linux, macOS, Windows)"
 description: >-
   DrawX is a fast, 100% offline desktop whiteboard powered by Excalidraw and
-  Tauri for Linux, macOS, and Windows—no cloud, accounts, or telemetry.
+  Tauri for Linux, macOS, and Windows, with no cloud, accounts, or telemetry.
 date: '2026-11-17T10:24:05.403Z'
 updated: '2026-12-02T00:00:00Z'
 tags:
@@ -14,18 +14,19 @@ tags:
 draft: false
 slug: drawx
 ---
+
 ## What is DrawX?
 
-[DrawX](https://github.com/Pratyay360/drawx) is an offline-first, native-like desktop application built with Tauri that brings the full power of [Excalidraw](https://excalidraw.com/) directly to Linux, macOS, and Windows.
+[DrawX](https://github.com/Pratyay360/drawx) is an offline-first, native-like desktop application built with Tauri that brings the full power of [Excalidraw](https://excalidraw.com/) to Linux, macOS, and Windows.
 
-Unlike cloud-based diagramming tools that upload your canvases to remote servers, DrawX executes 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
+Unlike cloud-based diagramming tools that upload your canvases to remote servers, DrawX runs 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
 
-## Why Choose DrawX?
+## Why choose DrawX?
 
-- Zero Cloud. 100% offline: No external network requests, analytics, or telemetry. Works completely air-gapped without an internet connection.
-- Instant Launch & Native Performance: Lightweight Tauri desktop runtime with near-instant boot times and smooth 60fps canvas panning and zooming.
-- Seamless Auto-Updates: Built with CrabNebula Cloud integration for smooth, secure background updates across operating systems.
-- Standard File Formats: Save, open, and export files in native `.excalidraw` format, vector SVG, or high-resolution PNG.
+- **Zero cloud, 100% offline:** no external network requests, analytics, or telemetry. It works completely air-gapped, without an internet connection.
+- **Instant launch, native performance:** the lightweight Tauri desktop runtime gives near-instant boot times and smooth 60 fps canvas panning and zooming.
+- **Seamless auto-updates:** built with CrabNebula Cloud integration for smooth, secure background updates across operating systems.
+- **Standard file formats:** save, open, and export files in native `.excalidraw` format, vector SVG, or high-resolution PNG.
 
 ![DrawX offline Excalidraw whiteboard canvas screenshot](https://i.ibb.co/TqMqk6Zt/image-png.png "DrawX offline Excalidraw whiteboard canvas screenshot")
 
@@ -35,16 +36,16 @@ Unlike cloud-based diagramming tools that upload your canvases to remote servers
 
 Ready-to-install binaries are available from [GitHub Releases](https://github.com/Pratyay360/drawx/releases) and [CrabNebula Cloud releases](https://web.crabnebula.cloud/pratyay/drawx/releases) for all major platforms:
 
-| Operating System             | Package Type      |
-| :--------------------------- | :---------------- |
+| Operating system         | Package type      |
+| :----------------------- | :---------------- |
 | Ubuntu / Debian / Mint   | `.deb` (x86_64)   |
 | Fedora / RHEL / openSUSE | `.rpm` (x86_64)   |
 | Universal Linux          | AppImage          |
 | Linux Flatpak            | Flatpak           |
 | macOS (Apple Silicon)    | `.dmg` (aarch64)  |
 | macOS (Intel)            | `.dmg` (x86_64)   |
-| Windows Installer        | NSIS Setup (.exe) |
-| Windows Portable         | Standalone (.exe) |
+| Windows installer        | NSIS setup (.exe) |
+| Windows portable         | Standalone (.exe) |
 
 [![Download DrawX on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
 
@@ -54,5 +55,5 @@ Ready-to-install binaries are available from [GitHub Releases](https://github.co
 
 If you need live cursors, shared canvases, and version history with teammates, check out the self-hostable web edition:
 
-- [Drawy overview & self-hosting](/drawy) — Architecture, quick start, and Cloudflare Workers deployment.
-- [Drawy user guides](/guides/drawy) — Step-by-step walkthroughs for sharing, libraries, and privacy.
+- [Drawy overview & self-hosting](/guides/drawy) — architecture, quick start, and Cloudflare Workers deployment.
+- [Drawy user guides](/guides/drawy) — step-by-step walkthroughs for sharing, libraries, and privacy.

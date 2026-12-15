@@ -28,7 +28,9 @@ Drawy keeps your drawings private by default. Here is what that means.
 
 ## Images
 
-Pasted or uploaded images are sent to an external image host; only the resulting URL is saved with the canvas. Content already on that host is outside our control—contact us via [email](mailto:pratyaymustafi@outlook.com) for takedowns. Self-hosters can keep images on their own infrastructure by replacing the upload call in `src/lib/s3.ts`.
+[![Cloudflare R2](https://cloudflare.com/favicon.ico)](https://cloudflare.com/products/r2/)
+
+Pasted or uploaded images are sent to Cloudflare R2; only the resulting URL is saved with the canvas. Content already on that host is outside our control, so contact us by [email](mailto:pratyaymustafi@outlook.com) for takedowns. Self-hosters can keep images on their own infrastructure by replacing the upload call in `src/lib/s3.ts`.
 
 ## Libraries
 
@@ -47,4 +49,4 @@ Report security issues through [GitHub issues](https://github.com/Pratyay360/dra
 - [Sharing and collaboration](/guides/drawy/sharing) — who can see a canvas
 - [Self-hosting Drawy](/guides/drawy/selfhost) — keep data on your own database
 
-![Drawy privacy settings and canvas workspace screenshot](https://i.ibb.co/TBKGbjM1/Screenshot-2026-11-04-at-17-05-26-Drawy-png.png)
+![Drawy privacy settings and canvas workspace screenshot](https://i.ibb.co/TBKGbjM1/Screenshot-2026-11-04-at-17-05-26-Drawy-png.png "Drawy privacy settings and canvas workspace screenshot")

@@ -6,7 +6,7 @@ author = "Pratyay Mustafi"
 compile_sass = true
 generate_feeds = true
 feed_filenames = ["atom.xml", "rss.xml"]
-minify_html = true
+minify_html = false
 build_search_index = true
 output_dir = "dist"
 taxonomies = [{ name = "tags", feed = false }]
@@ -32,11 +32,6 @@ timeformat = "%B %e, %Y"
 name = "Home"
 url = "/"
 icon = "fa-solid fa-house"
-
-[[extra.menu]]
-name = "Getting Started"
-url = "started-projects-tools"
-icon = "fa-solid fa-compass"
 
 [[extra.menu]]
 name = "Guides"

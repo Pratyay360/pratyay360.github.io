@@ -1,90 +1,59 @@
 ---
-title: Forgit Multi Forge cli configuration
+title: 'Forgit Forge & Instance Configuration'
 date: '2026-11-25T18:15:17Z'
 updated: '2026-12-02T00:00:00Z'
-description: Learn how Forgit is to be configured.
+description: Understand Forgit's built-in forges and custom instances, and when to use each.
 draft: false
-taxonomies:
-  tags:
-    - cli
-    - forgit
-    - go
-    - open-source
-    - git
-    - github
-    - gitlab
-    - gitea
-    - forgejo
+tags:
+  - cli
+  - forgit
+  - go
+  - open-source
+  - git
+  - github
+  - gitlab
+  - gitea
+  - forgejo
 slug: configuratio
 ---
-Forgit is designed to be modular, powerful, comprehensive.
 
-Forgit by default no configuration but the configuration in  `$HOME/.config/forgit/config.toml`  Forgit’s configuration is designed to be hack able and extendable.
+Forgit is modular, powerful, and comprehensive. Out of the box it needs no configuration beyond `$HOME/.config/forgit/config.toml`. That file is designed to be hackable and extendable.
 
+There are two ways to configure a forge:
 
+- **Built-in tables** (`[github]`, `[gitlab]`, `[forgejo]`, `[bitbucket]`, `[sourcehut]`)
+- **Custom entries** (`[[instance]]`)
+
+## Built-in forges
+
+Some forges are unique: there is one canonical host per API, so a token is all you need.
 
 ```toml
 [github]
 token = "echo $GITHUB_PAT"
+```
 
+Others are composite: several hosts speak the same API (Forgejo, Gitea), so you also set `url`.
+
+```toml
 [gitlab]
 url = "https://gitlab.com"
 token = "echo $GITLAB_PAT"
+```
 
+```toml
 [forgejo]
 url = "https://codeberg.org"
 token = "echo $CODEBERG_PAT"
-
-[bitbucket]
-token = "echo $BITBUCKET_PAT"
-username = "pratyaymustafi@outlook.com"
-
-[sourcehut]
-token = "echo $SOURCE_HUT_PAT"
-
-[[instance]]
-name = "gitgud"
-type = "gitlab"
-url = "https://gitgud.io"
-token = "echo $GITGUD_PAT"
-
 ```
 
-There are two ways to configure an instance.
+Popular Forgejo instances include [Codeberg](https://codeberg.org/), [Disroot](https://disroot.org/), [OpenCommit](https://opencommit.eu/), and [Fedora](https://forge.fedoraproject.org/).
 
-`[base/unique instances]` like github, [bitbucket,](https://bitbucket.org/) [gitlab,](https://gitlab.com/) [sourcehut](https://sr.ht/), 
+## Custom instances
 
-`[[mixed/composite instances ]]` like forgejo, gitea etc.
+The built-in tables have a limit: each forge type appears only once. If you work across two GitLab hosts, or two Forgejo hosts, you need custom instances.
 
-Unique instances are pretty easy to configure as.
-
-```toml
-[github]
-token = "gh_pat_b0d028fc1cb557f29dafaede5167822fd2dd9577611897f6f0e8b5c6f9ca7289"
-```
-
-Composite instances are both easy and flexible.
-
-```toml
-[gitlab]
-url = "https://gitlab.com"
-token = "b0d028fc1cb557f29dafaede5167822fd2dd9577611897f6f0e8b5c6f9ca7289"
-```
-
-This is also applicable for Forgejo like instances 
-
-```toml
-[forgejo]
-url = "https://codeberg.org"
-token = "b0d028fc1cb557f29dafaede5167822fd2dd9577611897f6f0e8b5c6f9ca7289"
-```
-
-Some popular forgejo instances are [codeberg](https://codeberg.org/), [disroot](https://disroot.org/), [opencommit](https://opencommit.eu/)
-[fedora](https://forge.fedoraproject.org/)
-
-but composite instances have a dark side too you can only have one type of instance once.
-
-that's why mixed instances are so powerful.
+`[[instance]]` removes that limit. Give each entry a `name` (the value you pass to `--instance`) and a `type` that selects the API:
 
 ```toml
 [[instance]]
@@ -94,8 +63,6 @@ url = "https://disroot.org"
 token = "echo $DISROOT_PAT"
 ```
 
-or 
-
 ```toml
 [[instance]]
 name = "gitgud"
@@ -103,3 +70,11 @@ type = "gitlab"
 url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
+
+That is why mixed instances are so powerful. One config file can talk to any number of hosts, with one entry per host.
+
+## Related
+
+- [Configure Forgit](/guides/forgit/configure-forgit) — the full config file reference
+- [Configure secrets](/guides/forgit/configure-forgit-secrets) — tokens from environment variables and password managers
+- [Default behaviour](/guides/forgit/default-behaviour) — how commands fan out across instances

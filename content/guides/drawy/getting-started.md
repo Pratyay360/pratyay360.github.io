@@ -1,8 +1,8 @@
 ---
 title: Getting Started with Drawy
 description: >-
-  Learn how to create a Drawy account, start, save your first Excalidraw canvas,
-  export PNG/SVG files, and invite collaborators.
+  Learn how to create a Drawy account, start and save your first Excalidraw
+  canvas, export PNG/SVG files, and invite collaborators.
 date: '2026-11-04T18:43:35Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
@@ -13,9 +13,10 @@ tags:
   - whiteboard
 slug: getting-started
 ---
-Drawy is a collaborative drawing workspace built for Cloudflare's edge on Excalidraw . Make an account, start drawing, and invite someone when you want company.
 
-## Create an account
+Drawy is a collaborative drawing workspace built for Cloudflare's edge on top of Excalidraw. Make an account, start drawing, and invite someone when you want company.
+
+## Create an Account
 
 An account is a username and a password. There is no email address, no confirmation link, and no password reset email, so keep your credentials somewhere safe.
 
@@ -25,37 +26,35 @@ An account is a username and a password. There is no email address, no confirmat
 
 Usernames may contain letters, numbers, underscores, and hyphens. They are lowercased, so `Ada` and `ada` are the same account.
 
-## Make a canvas
+## Make a Canvas
 
-Select New canvas at the top of the sidebar. Your canvases are listed below it, grouped by when you last edited them.
+Select **New canvas** at the top of the sidebar. Your canvases are listed below it, grouped by when you last edited them.
 
-Drawy saves as you draw. After a short pause the header shows Saved; the Save button in the editor header forces a save straight away. Every canvas you own, and every canvas someone shared with you, appears in the sidebar.
+Drawy saves as you draw. After a short pause the header shows **Saved**; the **Save** button in the editor header forces a save straight away. Every canvas you own, and every canvas someone shared with you, appears in the sidebar.
 
-## Rename a canvas
+## Rename a Canvas
 
 Select the canvas title at the top of the editor, type a new name, and confirm. Collaborators can rename a canvas too, and everyone sees the new title.
 
-## Delete a canvas
+## Delete a Canvas
 
 Use the delete action on the canvas in the sidebar. Only the owner can delete a canvas, and deleting it also removes its saved history.
 
-## Invite someone
+## Invite Someone
 
-Open Share canvas to publish a read-only link or give another Drawy user edit access. Both are covered in [Sharing and collaboration](/guides/drawy/sharing).
+Open **Share canvas** to publish a read-only link or give another Drawy user edit access. Both are covered in [Sharing and collaboration](/guides/drawy/sharing).
 
 ## Export your work
 
 The menu in the canvas header exports the current canvas in three formats:
 
-
 | Format        | Use it for                              |
 | ------------- | --------------------------------------- |
-| `.excalidraw` | Reopening the canvas in Excalidraw      |
-| PNG           | Slides, issues, and anything rasterised |
+| `.excalidraw` | Reopening the canvas in Excalidraw       |
+| PNG           | Slides, issues, and anything rasterised  |
 | SVG           | Vector artwork that scales without blur |
 
-
-The same menu imports a `.excalidraw` File back into the canvas, so a drawing can move between Drawy and Excalidraw in either direction.
+The same menu imports a `.excalidraw` file back into the canvas, so a drawing can move between Drawy and Excalidraw in either direction.
 
 ## Where to go next
 

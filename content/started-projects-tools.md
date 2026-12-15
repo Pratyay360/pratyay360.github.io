@@ -2,7 +2,7 @@
 title: Getting Started with Projects & Tools
 description: >-
   Start here for a tour of open-source tools by Pratyay Mustafi: Drawy, DrawX,
-  ensor, forgit, LightCMS, QCADesigner-E, and VN Video Editor.
+  ensor, forgit and VN Video Editor.
 draft: false
 slug: started-projects-tools
 tags:
@@ -14,51 +14,40 @@ tags:
 date: '2023-11-28T19:04:56.670Z'
 updated: '2026-12-02T00:00:00Z'
 ---
-Welcome to the docs. Use the links below to jump directly to installation commands, architecture notes, and configuration examples for each project.
 
-## Project guides
+Welcome to the docs. Use the links below to jump straight to installation commands, architecture notes, and configuration examples for each project.
 
-### 1. Forgit: one CLI for all Git forges
+## Project Guides
+
+### 1. Forgit: One CLI for All Git Forges
 
 A Go command-line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
 
-- [Forgit overview &amp; installation](/guides/forgit/forgit-a-cli-for-all-the-gitforges)
-- [Configure Forgit &amp; password managers](/guides/forgit/config)
-- [Default multi-forge behaviour &amp; `--instance`](/guides/forgit/default-behaviour)
+- [Forgit overview & installation](/guides/forgit/forgit-a-cli-for-all-the-gitforges)
+- [Configure Forgit & password managers](/guides/forgit/configure-forgit)
+- [Default multi forge behavior & `--instance`](/guides/forgit/default-behaviour)
 
-### 2. Ensor: find and redact hardcoded secrets
+### 2. Ensor: Find and Redact Hardcoded Secrets
 
 An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hardcoded secrets, extracts and redacts them into `.env` placeholders, and converts environment files between `.env`, JSON, YAML, and TOML.
 
 - [Ensor documentation and installation guide](/guides/ensor)
 
-### 3. Drawy &amp; DrawX whiteboards
+### 3. Drawy & DrawX Whiteboards
 
 Whiteboard tools for real-time team collaboration and offline desktop use, built on Excalidraw:
 
-- [Drawy overview, architecture &amp; self-hosting](/drawy) — Quick start, Cloudflare Durable Objects architecture, and deployment notes.
-- [Drawy user guides](/guides/drawy) — Step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
+- [Drawy overview, architecture & self-hosting](/guides/drawy) — quick start, Cloudflare Durable Objects architecture, and deployment notes.
+- [Drawy user guides](/guides/drawy) — step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
 - [DrawX desktop app](/guides/drawx) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
-
-### 4. LightCMS
-
-A Git-native, static-site-generator-neutral CMS with a live WYSIWYG preview for Zola, Hugo, Astro, Jekyll, and Eleventy.
-
-- [LightCMS overview &amp; setup](/lightcms)
-
-### 5. QCADesigner-E Linux AppImage
-
-A portable Linux AppImage for Quantum-dot Cellular Automata (QCA) circuit simulation and energy dissipation estimation, with no build step or host dependencies.
-
-- [QCADesigner-E Linux AppImage guide](/qcadesigner-appimage-linux)
 
 ### 6. VN Video Editor (VlogNow) Linux AppImage
 
 An unofficial, Wine-powered AppImage packaging VN Video Editor for Linux with 4K export and keyframe animation.
 
-- [VN Video Editor Linux AppImage guide](/vn-video-editor-appimage)
+- [VN Video Editor Linux AppImage guide](/guides/vn-video-editor-appimage)
 
-### 7. Dynamic UPI QR code generator
+### 7. Dynamic UPI QR Code Generator
 
 Create UPI QR codes for payments and browser payment links using Rust compiled to WebAssembly.
 

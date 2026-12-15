@@ -5,36 +5,34 @@ date: 2026-11-17T10:25:42.235Z
 draft: false
 ---
 
-> This is a static documentation site with no accounts or sign ups. We do not run advertising or cross site tracking for ad targeting. The site uses lightweight analytics/measurement and a few third-party embeds to understand usage and keep pages working.
+> This is a static documentation site with no accounts and no sign-ups. We do not run advertising or cross-site tracking for ad targeting. The site uses lightweight analytics and a few third-party embeds to understand usage and keep pages working.
 
-## What This Site Is
+## What this site is
 
 These docs are built with [Zola](https://www.getzola.org/) and served as static files from [pratyay360.github.io](https://pratyay360.github.io/). There is no backend, no database, and no user accounts on this site.
 
-Source code lives at [Pratyay360/pratyay360.github.io](https://github.com/Pratyay360/pratyay360.github.io) on GitHub.
+The source code lives at [Pratyay360/pratyay360.github.io](https://github.com/Pratyay360/pratyay360.github.io) on GitHub.
 
-### Data We Collect Directly
+## Data We Collect Directly
 
-We do not ask for your name, email, or other personal information to read these docs, and we do not operate user accounts on this site.
+We do not ask for your name, email, or any other personal information to read these docs, and we do not operate user accounts on this site.
 
-To understand which pages are useful, the site loads lightweight measurement tools:
-
-These tools may collect technical and usage information (such as page URL, referrer, browser/device details, and interaction data) according to their own privacy policies.
+To understand which pages are useful, the site loads lightweight measurement tools. These tools may collect technical and usage information (such as page URL, referrer, browser and device details, and interaction data) according to their own privacy policies.
 
 Links to the source repository and issue tracker take you to GitHub, which handles your data under its own privacy policy.
 
 ## Hosting and Server Logs
 
-Like most websites, hosting providers and CDNs may record basic technical logs (such as IP address, requested URL, date/time, and user agent) for security, abuse prevention, and reliability. We do not combine these logs with our own user accounts because we do not have any.
+Like most websites, hosting providers and CDNs may record basic technical logs (such as IP address, requested URL, date and time, and user agent) for security, abuse prevention, and reliability. We do not combine these logs with our own user accounts, because we do not have any.
 
-## Third Party Embeds
+## Third-Party Embeds
 
 These pages include or link to a small number of third parties. They only see your data if your browser loads them or you click through:
 
-- Contact form (Youform): The `Contact us` button in the footer links to [https://app.youform.com/forms/8kgi7jvm](https://app.youform.com/forms/8kgi7jvm). Anything you type there is handled by Youform, not by us. Only contact us there if you are comfortable with that.
-- Comments (giscus): Article pages load a comment widget from [giscus.app](https://giscus.app/) backed by GitHub Discussions. Loading the widget sends standard request information to giscus; signing in, reacting, or commenting is handled through GitHub.
+- **Contact form (Youform):** the `Contact us` button in the footer links to [app.youform.com/forms/8kgi7jvm](https://app.youform.com/forms/8kgi7jvm). Anything you type there is handled by Youform, not by us. Only contact us there if you are comfortable with that.
+- **Comments (giscus):** article pages load a comment widget from [giscus.app](https://giscus.app/) backed by GitHub Discussions. Loading the widget sends standard request information to giscus; signing in, reacting, or commenting is handled through GitHub.
 
-We do not sell or share personal data with anyone — as there is nothing to sell or share.
+We do not sell or share personal data with anyone. There is nothing to sell or share.
 
 ## Children's Privacy
 

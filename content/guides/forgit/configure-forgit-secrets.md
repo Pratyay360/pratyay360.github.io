@@ -1,61 +1,40 @@
 ---
-title: Configure secrets for Forgit
-description: >-
-  Configure secrets for forgit to manage GitHub, GitLab, Forgejo, Gitea,
-  Bitbucket, SourceHut
-date: '2026-11-26T06:36:30Z'
-updated: '2026-12-02T00:00:00Z'
+title: Configure Secrets for Forgit
+description: Learn how to securely configure secrets for Forgit, ensuring your tokens are safe and easily managed without exposing sensitive information.
+date: 2026-11-26T06:36:30Z
+updated: 2026-12-02T00:00:00Z
 draft: false
 slug: configure-forgit-secrets
-taxonomies:
-  tags:
-    - cli
-    - forgit
-    - go
-    - open-source
-    - git
-    - github
-    - gitlab
-    - gitea
-    - forgejo
+tags:
+  - cli
+  - forgit
+  - go
+  - open-source
+  - git
+  - github
+  - gitlab
+  - gitea
+  - forgejo
 ---
-Forgit reads configuration about every forge from a single file at  `$HOME/.config/forgit/config.toml`. Configure each forge once and every command can target that.
 
-## A full example
+Forgit needs a token for every forge it talks to. The tokens live in `$HOME/.config/forgit/config.toml`, and how you put them there decides how much damage a leaked config file can do.
+
+The key detail: **token values are executed as shell commands**. That means you never have to paste a secret into the file yourself.
+
+## Read Tokens from the Environment
 
 ```toml
 [github]
 token = "echo $GITHUB_PAT"
-
-[gitlab]
-url = "https://gitlab.com"
-token = "echo $GITLAB_PAT"
-
-[forgejo]
-url = "https://codeberg.org"
-token = "echo $CODEBERG_PAT"
-
-[bitbucket]
-token = "echo $BITBUCKET_PAT"
-username = "pratyaymustafi@outlook.com"
-
-[sourcehut]
-token = "echo $SOURCE_HUT_PAT"
-
-[[instance]]
-name = "gitgud"
-type = "gitlab"
-url = "https://gitgud.io"
-token = "echo $GITGUD_PAT"
 ```
 
-Token values are run as shell commands, so `echo   $GITHUB_PAT` Reads the token from your environment instead of storing it in the file.
+The token is expanded when Forgit runs, so the config file stays safe to commit or share. Export the variable in your shell profile or let a secret manager inject it.
 
-## Tokens from password managers
+## Pull Tokens from a Password Manager
 
-Because values are executed, you can pull a token from any CLI password manager.
+Any CLI that prints a secret to stdout works.
 
-With [rbw](https://github.com/doy/rbw):
+With [rbw](https://github.com/doy/rbw) (Bitwarden-compatible):
 
 ```toml
 [github]
@@ -72,36 +51,34 @@ url = "https://git.disroot.org"
 token = "doppler secrets --json --project test | jq '.DISROOT_PAT.computed'"
 ```
 
+With [pass](https://www.passwordstore.org/):
+
+```toml
+[gitlab]
+url = "https://gitlab.com"
+token = "pass show work/gitlab-pat"
+```
+
 ## Raw tokens
 
-You can also write the token directly. Keep the file safe—for example, encrypt it with [sops](https://getsops.io/) or store it in [pass](https://www.passwordstore.org/):
+Writing the token directly is supported, but treat the config file as a secret from then on:
 
 ```toml
 [github]
 token = "ghp_1234567890123456789012345678901234567890"
 ```
 
-```toml
-[bitbucket]
-token = "asdfghjklqwertyuiopzxcvbnm1234567890asdfghjklqwertyuiopzxcvbnm1234567890"
-username = "pratyaymustafi@outlook.com"
-```
+If you go this route:
 
-```toml
-[sourcehut]
-token = "srht-token"
-```
+- Restrict permissions: `chmod 600 $HOME/.config/forgit/config.toml`.
+- Keep the file out of version control.
+- Consider encrypting it with [sops](https://getsops.io/) or keeping it in [pass](https://www.passwordstore.org/).
 
-## Custom instances
+## Revoking a token
 
-Add any self-hosted forge with an `[[instance]]` table—`type` selects which API it speaks:
+If a token leaks, revoke it at the forge first (GitHub, GitLab, Codeberg, Bitbucket, or SourceHut settings), then replace it in your config or secret store. See the [Forgit privacy page](/guides/forgit/privacy) for how tokens are handled at runtime.
 
-```toml
-[[instance]]
-name = "gitgud"
-type = "gitlab"      # gitlab, forgejo or gitea
-url = "https://gitgud.io"
-token = "echo $GITGUD_PAT"
-```
+## Related
 
-`name` is the value you pass to `--instance` on the command line. See [Default behavior](/guides/forgit/default-behaviour) For how commands fan out across instances.
+- [Configure Forgit](/guides/forgit/configure-forgit) — the full config file reference, including custom instances
+- [Forgit default behaviour](/guides/forgit/default-behaviour) — how `--instance` picks a forge
