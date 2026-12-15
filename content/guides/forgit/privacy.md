@@ -43,7 +43,7 @@ If you have questions or privacy concerns regarding `forgit`, please open an iss
 
 
 
-This privacy policy may be updated from time to time.
+*This privacy policy may be updated from time to time.*
 
 
 
