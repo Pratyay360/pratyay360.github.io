@@ -1,8 +1,10 @@
 ---
-title: 'Forgit Default Behaviour & --instance Targeting'
-date: 2026-11-25T18:15:17.912Z
+title: Forgit's default behaviour and targetting a particular instances
+date: '2026-11-25T18:15:17Z'
 updated: '2026-12-02T00:00:00Z'
-description: Learn how Forgit runs commands across all configured Git forges in parallel by default and how to target a single forge with --instance.
+description: >-
+  Learn how Forgit runs commands across all configured Git forges in parallel by
+  default and how to target a single forge with --instance.
 draft: false
 tags:
   - cli
@@ -16,9 +18,9 @@ tags:
   - forgejo
 isCJKLanguage: false
 headless: false
+slug: default-behaviour
 ---
-
-By default, Forgit runs an action against all configured forges in parallel. Every forge that has a token in `$HOME/.config/forgit/config.toml` takes part, so one command can list or create repositories across GitHub, GitLab, Codeberg, and self-hosted instances at once.
+By default, Forgit runs an action against all configured forges in parallel. Every forge that has a token in  `$HOME/.config/forgit/config.toml` takes part, so one command can list or create repositories across GitHub, GitLab, Codeberg, and self-hosted instances at once.
 
 ## Targeted operations on a single forge
 
