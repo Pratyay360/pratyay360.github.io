@@ -19,7 +19,7 @@ slug: configure-forgit
 isCJKLanguage: false
 headless: false
 ---
-Forgit reads every forge from a single file at  `$HOME/.config/forgit/config.toml`. Configure each forge once, and every command can target it.
+Forgit reads every forge from a single file at   `$HOME/.config/forgit/config.toml`. Configure each forge once, and every command can target it.
 
 ## A full example
 
@@ -49,7 +49,7 @@ url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
 
-Token values are run as shell commands, so `echo  $GITHUB_PAT` reads the token from your environment instead of storing it in the file.
+Token values are run as shell commands, so `echo   $GITHUB_PAT` reads the token from your environment instead of storing it in the file.
 
 ## Tokens from password managers
 
@@ -94,7 +94,7 @@ token = "srht-token"
 
 ## Custom instances
 
-Add any self-hosted forge with an `[[instance]]` table. `type` selects which API it speaks:
+Add any self-hosted forge with an `[[instance]]` Table. `type` selects which API it speaks:
 
 ```toml
 [[instance]]
@@ -104,4 +104,4 @@ url = "https://gitgud.io"
 token = "echo $GITGUD_PAT"
 ```
 
-`name` is the value you pass to `--instance` on the command line. See [Forge and instance configuration](/guides/forgit/configuratio) for when to use a custom instance, and [Default behaviour](/guides/forgit/default-behaviour) for how commands fan out across instances.
+`name` Is the value you pass to `--instance` On the command line. See [Forge and instance configuration](/guides/forgit/configuratio) for when to use a custom instance, and [Default behavior](/guides/forgit/default-behaviour) For how commands fan out across instances.
