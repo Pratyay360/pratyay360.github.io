@@ -3,8 +3,8 @@ title: Forgit's default behaviour and targetting a particular instances
 date: '2026-11-25T18:15:17Z'
 updated: '2026-12-02T00:00:00Z'
 description: >-
-  Learn how Forgit runs commands across all configured Git forges in parallel by
-  default and how to target a single forge with --instance.
+  Learn how forgit runs commands across all configured git forges in parallel by
+  default and how to target a single forge.
 draft: false
 tags:
   - cli
