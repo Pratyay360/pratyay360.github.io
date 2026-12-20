@@ -1,0 +1,17 @@
+{
+    "frontMatter.content.pageFolders": [
+        {
+            "title": "content",
+            "path": "[[workspace]]/content"
+        },
+        {
+            "title": "guides",
+            "path": "[[workspace]]/content/guides"
+        },
+        {
+            "title": "lightcms",
+            "path": "[[workspace]]/content/guides/lightcms"
+        }
+    ],
+    "frontMatter.git.enabled": true
+}

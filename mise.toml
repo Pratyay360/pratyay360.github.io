@@ -1,0 +1,31 @@
+[tools]
+bun = "latest"
+biome = "latest"
+"github:sass/dart-sass" = "latest"
+imagemagick = "latest"
+"npm:pagefind" = "latest"
+zola = "latest"
+node = "latest"
+
+[settings]
+experimental = true
+
+[tasks.build]
+run = "zola build && mise run search && bun install && bun run build"
+description = "Build the site with Zola, index it for search, and optimize all HTML"
+
+[tasks.search]
+run = "zola build && bunx pagefind --site ./dist"
+description = "Build, index and preview the site with search at http://localhost:1414"
+
+[tasks.serve]
+run = "zola serve"
+description = "Serve the site locally"
+
+[tasks.check]
+run = "zola check"
+description = "Check the site"
+
+[tasks.fetch]
+run = "fetch.sh"
+description = "fetch content"

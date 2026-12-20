@@ -1,0 +1,76 @@
+@use "variables";
+
+footer {
+	font-family: variables.$serif-secondary;
+	padding: 1rem 1rem 2rem;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.75rem 1rem;
+	margin-block-start: 1rem;
+
+	span {
+		color: variables.$default-color;
+		font-size: 0.8rem;
+	}
+}
+
+.copyright {
+	a {
+		color: variables.$default-color;
+		font-family: variables.$sans-serif;
+		text-decoration: underline;
+	}
+}
+
+.navigation-footer {
+	a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		font-size: 0.8rem;
+		color: variables.$default-color;
+		font-family: variables.$serif-secondary;
+		white-space: nowrap;
+	}
+
+	ul {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		text-align: center;
+	}
+
+	li {
+		@include variables.transition(all 0.2s ease-out);
+		color: variables.$default-color;
+		display: inline-block;
+		opacity: 0.78;
+		padding: 0 1rem 0 0;
+
+		&:last-child {
+			padding-right: 0;
+		}
+
+		&:hover,
+		&:focus {
+			opacity: 1;
+		}
+	}
+}
+
+@media (max-width: 800px) {
+	footer {
+		flex-direction: column;
+		justify-content: unset;
+	}
+	.copyright {
+		text-align: center;
+	}
+	.navigation-footer {
+		ul {
+			margin: 0.5rem 0 0;
+		}
+	}
+}

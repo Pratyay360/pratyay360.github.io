@@ -1,0 +1,90 @@
+@use "variables";
+
+header {
+	box-shadow: 0 2px 2px -2px variables.$shadow-color;
+}
+
+.nav-container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+
+	@media (max-width: 920px) {
+		padding-inline-end: 3.25rem;
+	}
+
+	@media (max-width: 720px) {
+		flex-direction: column;
+		gap: 0.25rem;
+		padding-inline-end: 1rem;
+		padding-block-end: 0.5rem;
+	}
+}
+
+.nav-title {
+	@include variables.transition(all 0.2s ease-out);
+	color: variables.$default-color;
+	flex-shrink: 0;
+
+	&-text {
+		display: inline-block;
+		color: variables.$default-shade;
+		font-family: variables.$sans-serif;
+		font-size: 1.5rem;
+		font-weight: 700;
+		line-height: normal;
+		white-space: nowrap;
+		margin: 0.83rem 0;
+	}
+
+	@media (max-width: 720px) {
+		&-text {
+			margin-bottom: 0.25rem;
+		}
+	}
+
+	&:hover,
+	&:focus {
+		opacity: 0.6;
+	}
+}
+
+header ul {
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.25rem 0.65rem;
+
+	@media (max-width: 600px) {
+		gap: 0 0.5rem;
+	}
+}
+
+header li {
+	@include variables.transition(all 0.2s ease-out);
+	color: variables.$default-color;
+	display: inline-block;
+	opacity: 0.78;
+	padding: 0.25rem 0.15rem;
+
+	&:hover,
+	&:focus {
+		opacity: 1;
+	}
+}
+
+header a {
+	color: variables.$default-color;
+}
+
+header .nav-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	font-size: 0.92rem;
+	white-space: nowrap;
+}
