@@ -16,6 +16,8 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: blueee-os
+image: >-
+  https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Gemini_Generated_Image_5f3d5f91f96cf832.webp
 ---
 Containerizing applications is increasingly common. So why not containerize the operating system too? That question leads to a very different way of building and running systems. If you have explored cloud-native technology, you may already have met bootc and ostree.
 
@@ -87,7 +89,7 @@ Popular upstream base image registries:
 
 ![Overview of GoFile storage](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-2b0c53.webp "Overview of GoFile storage")
 
- 
+
 
 ![Adding secrets to GitHub](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-ab0c93.webp "Adding secrets to GitHub")
 
