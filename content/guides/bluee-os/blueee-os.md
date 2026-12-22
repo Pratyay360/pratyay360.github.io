@@ -18,7 +18,7 @@ tags:
   - image
 isCJKLanguage: false
 headless: false
-slug: blueee-os
+slug: index
 image: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Gemini_Generated_Image_5f3d5f91f96cf832.webp
 ---
