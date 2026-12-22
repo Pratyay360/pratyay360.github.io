@@ -36,11 +36,15 @@
   {% set custom_img = "" %}
   {% if page and page.extra and page.extra.image %}{% set custom_img = page.extra.image %}{% elif section and section.extra and section.extra.image %}{% set custom_img = section.extra.image %}{% endif %}
   {% if custom_img != "" %}
-    {% set og_image_url = get_url(path=custom_img, trailing_slash=false) %}
-    {% set og_image_w = page.extra.image_width | default(value=1275) %}
-    {% set og_image_h = page.extra.image_height | default(value=775) %}
+    {% if custom_img is starting_with(pat="http://") or custom_img is starting_with(pat="https://") %}
+      {% set og_image_url = custom_img %}
+    {% else %}
+      {% set og_image_url = get_url(path=custom_img, trailing_slash=false) %}
+    {% endif %}
+    {% if page and page.extra and page.extra.image_width %}{% set og_image_w = page.extra.image_width %}{% else %}{% set og_image_w = 1200 %}{% endif %}
+    {% if page and page.extra and page.extra.image_height %}{% set og_image_h = page.extra.image_height %}{% else %}{% set og_image_h = 630 %}{% endif %}
   {% else %}
-    {% set og_image_url = get_url(path=config.extra.og_image | default(value='og-image.png'), trailing_slash=false) %}
+    {% set og_image_url = get_url(path=config.extra.og_image) %}
     {% set og_image_w = 1200 %}
     {% set og_image_h = 630 %}
   {% endif %}

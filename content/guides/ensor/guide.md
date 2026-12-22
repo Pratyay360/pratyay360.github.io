@@ -7,7 +7,7 @@ date: '2026-11-17T10:25:51.812Z'
 updated: '2026-12-02T00:00:00Z'
 draft: false
 weight: 3
-slug: ensor
+slug: guide
 tags:
   - secret
   - open-source
@@ -15,7 +15,7 @@ tags:
   - go
   - devops
 image: >-
-  https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Untitled-Project-53f611.webp
+    https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Untitled-Project-53f611.webp
 ---
 Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there, leaving you to rotate secrets and update `.env` files by hand.
 

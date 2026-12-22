@@ -13,7 +13,7 @@ tags:
   - vn-video-editor
   - linux
   - video-editor
-preview: >-
+image: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Duck-ai-image-2026-12-07-07-26.webp
 ---
 VN Video Editor (VlogNow) is a popular, free, and easy-to-use video editor for creators.

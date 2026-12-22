@@ -22,7 +22,6 @@ author = "Pratyay Mustafi"
 locales = ["en"]
 github = "https://github.com/Pratyay360/pratyay360.github.io"
 site_url = "https://pratyay360.github.io"
-og_image = "og-image.png"
 goatcounter = "https://pratyay-project.goatcounter.com/count"
 clarity_id = "z1374lu099"
 gtm_id = "GTM-ND7MK6X2"
