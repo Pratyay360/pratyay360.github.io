@@ -9,10 +9,13 @@ keywords:
   - os
   - bootc
   - ostree
+  - operating system
 tags:
   - linux
   - blue-build
   - ci/cd
+  - iso
+  - image
 isCJKLanguage: false
 headless: false
 slug: blueee-os
