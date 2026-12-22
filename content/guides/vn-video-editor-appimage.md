@@ -13,8 +13,9 @@ tags:
   - vn-video-editor
   - linux
   - video-editor
+image: >-
+  https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Duck-ai-image-2026-12-07-07-26.webp
 ---
-
 VN Video Editor (VlogNow) is a popular, free, and easy-to-use video editor for creators.
 
 There is no official Linux build, so this unofficial AppImage uses Wine to run the Windows version of VN Video Editor on Linux without manual setup.
@@ -37,7 +38,7 @@ chmod +x vn-editor-0.6.3-anylinux-x86_64.AppImage
 ./vn-editor-0.6.3-anylinux-x86_64.AppImage
 ```
 
-If FUSE is unavailable on your system, run the AppImage in extract-and-run mode instead:
+If FUSE is unavailable on your system, run the AppImage in `extract-and-run` mode instead:
 
 ```bash
 ./vn-editor-0.6.3-anylinux-x86_64.AppImage --appimage-extract-and-run
@@ -53,10 +54,12 @@ You can manage desktop integration and updates with an AppImage manager such as 
 
 [Wine](https://www.winehq.org/) (short for "Wine Is Not an Emulator") is a compatibility layer that translates Windows API calls into POSIX calls at runtime, without the overhead of a virtual machine.
 
+
 | Component           | Details                                        |
 | ------------------- | ---------------------------------------------- |
 | Base                | [VlogNow VN Video Editor](https://vlognow.me/) |
 | Compatibility layer | [Wine](https://www.winehq.org/)                |
+
 
 ## Features
 
@@ -73,9 +76,9 @@ Releases also ship with a `.zsync` file, so AppImage managers such as [Gear Leve
 
 ## Building from source
 
-Fork the [vn-appimage repository on GitHub](https://github.com/Pratyay360/vn-appimage) and run its GitHub Actions workflow to build a fresh AppImage.
+Fork the [vn-appimage repository on GitHub](https://github.com/Pratyay360/vn-appimage) And run its GitHub Actions workflow to build a fresh AppImage.
 
-## Legal & Disclaimer
+## Legal &amp; Disclaimer
 
 - VN Video Editor belongs to Ubiquiti Labs / Ubiquity (or its copyright owners).
 - This repository is an unofficial community project, for learning and personal convenience only.
