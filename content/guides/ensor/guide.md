@@ -8,14 +8,15 @@ updated: '2026-12-02T00:00:00Z'
 draft: false
 weight: 3
 slug: ensor
-taxonomies:
-  tags:
-    - cli
-    - security
-    - devops
-    - go
-    - secret
-    - open-source
+tags: |2-
+   "cli",
+      "security",
+      "devops",
+      "go",
+      "secret",
+      "open-source"
+    ]
+  }
 image: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Untitled-Project-53f611.webp
 ---
