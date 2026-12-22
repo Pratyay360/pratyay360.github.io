@@ -3,7 +3,6 @@ title: ensor
 description: >-
   Secret detection, redaction, and environment file conversion for your
   terminal.
-slug: _index
 image: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Untitled-Project.webp
 ---
