@@ -19,7 +19,7 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: blueee-os
-cover: >-
+preview: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Gemini_Generated_Image_5f3d5f91f96cf832.webp
 ---
 Containerizing applications is increasingly common. So why not containerize the operating system too? That question leads to a very different way of building and running systems. If you have explored cloud-native technology, you may already have met bootc and ostree.
