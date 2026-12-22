@@ -1,7 +1,7 @@
 ---
 title: 'ensor: Secret Detection, Redaction & Env CLI'
 description: >-
-  ensor is an open-source Go CLI that detects hardcoded secrets, redacts them
+  ensor is an open source cli tool, that detects hardcoded secrets, redacts them
   into .env placeholders interactively, and converts .env, JSON, YAML, and TOML.
 date: '2026-11-17T10:25:51.812Z'
 updated: '2026-12-02T00:00:00Z'
@@ -16,8 +16,9 @@ taxonomies:
     - go
     - secret
     - open-source
+image: >-
+  https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Untitled-Project-53f611.webp
 ---
-
 Hardcoded secrets in codebases (API keys, database URLs, tokens) are a top cause of breaches. Most tools scan and stop there, leaving you to rotate secrets and update `.env` files by hand.
 
 ensor detects and redacts secrets in one interactive flow. It saves found secrets in a `.env` file and replaces them across your project with placeholders you can set.
@@ -32,13 +33,15 @@ ensor
 
 ## Why ensor?
 
-| Problem                | ensor approach                              |
-| ---------------------- | ------------------------------------------- |
-| Scanners only detect  | Finds and fixes in one pass                  |
-| Manual .env management | Auto-generates `.env` with clear keys        |
-| Format fragmentation   | Converts `.env` ↔ JSON ↔ YAML ↔ TOML         |
-| CI/CD integration      | Non-interactive JSON mode for pipelines     |
-| False positive fatigue | Interactive review before redaction         |
+
+| Problem                | ensor approach                          |
+| ---------------------- | --------------------------------------- |
+| Scanners only detect   | Finds and fixes in one pass             |
+| Manual .env management | Auto-generates `.env` with clear keys   |
+| Format fragmentation   | Converts `.env` ↔ JSON ↔ YAML ↔ TOML    |
+| CI/CD integration      | Non-interactive JSON mode for pipelines |
+| False positive fatigue | Interactive review before redaction     |
+
 
 ## Key features
 
@@ -52,6 +55,7 @@ ensor
 
 ## Installation
 
+
 | Method          | Command                                                                                                                        |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | mise            | `mise use github:github.com/pratyay360/ensor@latest`                                                                           |
@@ -62,6 +66,7 @@ ensor
 | Scoop (Windows) | `scoop bucket add pratyay360 https://github.com/pratyay360/scoop-bucket && scoop install pratyay360/ensor`                     |
 | Stew            | `stew install pratyay360/ensor`                                                                                                |
 | Prebuilt        | [GitHub Releases](https://github.com/Pratyay360/ensor/releases) — `.deb`, `.rpm`, `.apk`, Linux/macOS/Windows/FreeBSD binaries |
+
 
 ## Usage
 
@@ -109,15 +114,17 @@ ensor convert env.yaml env.toml
 
 ## Comparison: ensor vs. gitleaks vs. trufflehog
 
+
 | Feature               | ensor               | gitleaks | trufflehog |
 | --------------------- | ------------------- | -------- | ---------- |
-| Detection             | ✅ (gitleaks engine) | ✅       | ✅         |
-| Interactive redaction | ✅                   | ❌       | ❌         |
-| Auto .env generation  | ✅                   | ❌       | ❌         |
-| Format conversion     | ✅                   | ❌       | ❌         |
-| TUI/Interactive       | ✅ (Bubble Tea)      | ❌       | ❌         |
-| CI/CD JSON output     | ✅                   | ✅       | ✅         |
-| Custom patterns       | ✅                   | ✅       | ✅         |
+| Detection             | ✅ (gitleaks engine) | ✅        | ✅          |
+| Interactive redaction | ✅                   | ❌        | ❌          |
+| Auto .env generation  | ✅                   | ❌        | ❌          |
+| Format conversion     | ✅                   | ❌        | ❌          |
+| TUI/Interactive       | ✅ (Bubble Tea)      | ❌        | ❌          |
+| CI/CD JSON output     | ✅                   | ✅        | ✅          |
+| Custom patterns       | ✅                   | ✅        | ✅          |
+
 
 ## Built with
 
