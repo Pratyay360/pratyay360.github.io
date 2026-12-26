@@ -16,13 +16,13 @@ tags:
 image: >-
   https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/Duck-ai-image-2026-12-07-07-26.webp
 ---
-VN Video Editor (VlogNow) is a popular, free, and easy-to-use video editor for creators.
+VN Video Editor (VlogNow) is a popular, free, and easy to use video editor for creators.
 
 There is no official Linux build, so this unofficial AppImage uses Wine to run the Windows version of VN Video Editor on Linux without manual setup.
 
 ![VN Video Editor project dashboard running on Linux](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-541edd.webp)
 
-![VN Video Editor multi-track timeline on Linux](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-e715d2.webp)
+![VN Video Editor multi track timeline on Linux](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-e715d2.webp)
 
 ![VN Video Editor effects and export workspace on Linux](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-e3d750.webp)
 

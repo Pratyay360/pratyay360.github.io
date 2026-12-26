@@ -15,7 +15,7 @@ isCJKLanguage: false
 headless: false
 ---
 
-ensor is an open-source secret detection and redaction tool that runs locally on your machine.
+ensor is an open source secret detection and redaction tool that runs locally on your machine.
 
 ## What ensor handles
 

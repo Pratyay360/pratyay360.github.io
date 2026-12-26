@@ -17,16 +17,16 @@ slug: drawx
 
 ## What is DrawX?
 
-[DrawX](https://github.com/Pratyay360/drawx) is an offline-first, native-like desktop application built with Tauri that brings the full power of [Excalidraw](https://excalidraw.com/) to Linux, macOS, and Windows.
+[DrawX](https://github.com/Pratyay360/drawx) is an offline first, native like desktop application built with Tauri that brings the full power of [Excalidraw](https://excalidraw.com/) to Linux, macOS, and Windows.
 
-Unlike cloud-based diagramming tools that upload your canvases to remote servers, DrawX runs 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
+Unlike cloud based diagramming tools that upload your canvases to remote servers, DrawX runs 100% locally on your machine. Drawings, plans, ideas, sensitive system architectures, product mockups, and personal brainstorming canvases never leave your computer unless you explicitly export them.
 
 ## Why choose DrawX?
 
-- **Zero cloud, 100% offline:** no external network requests, analytics, or telemetry. It works completely air-gapped, without an internet connection.
-- **Instant launch, native performance:** the lightweight Tauri desktop runtime gives near-instant boot times and smooth 60 fps canvas panning and zooming.
+- **Zero cloud, 100% offline:** no external network requests, analytics, or telemetry. It works completely air gapped, without an internet connection.
+- **Instant launch, native performance:** the lightweight Tauri desktop runtime gives near instant boot times and smooth 60 fps canvas panning and zooming.
 - **Seamless auto-updates:** built with CrabNebula Cloud integration for smooth, secure background updates across operating systems.
-- **Standard file formats:** save, open, and export files in native `.excalidraw` format, vector SVG, or high-resolution PNG.
+- **Standard file formats:** save, open, and export files in native `.excalidraw` format, vector SVG, or high resolution PNG.
 
 ![DrawX offline Excalidraw whiteboard canvas screenshot](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-47ffbe.webp "DrawX offline Excalidraw whiteboard canvas screenshot")
 
@@ -51,9 +51,9 @@ Ready-to-install binaries are available from [GitHub Releases](https://github.co
 
 [![Get DrawX on Flatpark](https://raw.githack.com/Pratyay360/pratyay360.github.io/main/static/images/image-1026ff.webp)](https://flatpark.org/apps/io.github.pratyay360.drawx/)
 
-## Need Real-Time Collaboration?
+## Need Real Time Collaboration?
 
-If you need live cursors, shared canvases, and version history with teammates, check out the self-hostable web edition:
+If you need live cursors, shared canvases, and version history with teammates, check out the self hostable web edition:
 
-- [Drawy overview & self-hosting](/guides/drawy) — architecture, quick start, and Cloudflare Workers deployment.
-- [Drawy user guides](/guides/drawy) — step-by-step walkthroughs for sharing, libraries, and privacy.
+- [Drawy overview & self hosting](/guides/drawy) — architecture, quick start, and Cloudflare Workers deployment.
+- [Drawy user guides](/guides/drawy) — step by step walkthroughs for sharing, libraries, and privacy.

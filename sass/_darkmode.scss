@@ -1,58 +1,58 @@
 .darkmode {
-	position: absolute;
-	right: 1rem;
-	top: 1.5rem;
+  position: absolute;
+  right: 1rem;
+  top: 1.5rem;
 }
 
 .darkmode > .toggle {
-	position: absolute;
-	width: 1px;
-	height: 1px;
-	padding: 0;
-	margin: -1px;
-	overflow: hidden;
-	clip: rect(0, 0, 0, 0);
-	white-space: nowrap;
-	border: 0;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .darkmode label {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	cursor: pointer;
-	border-radius: 4px;
-	padding: 0.15rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0.15rem;
 }
 
 .darkmode .toggle:focus-visible + #toggle-label-light,
 .darkmode .toggle:focus-visible ~ #toggle-label-dark {
-	outline: 2px solid var(--link-color);
-	outline-offset: 2px;
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
 }
 
 .darkmode label i {
-	font-size: 1.25rem;
-	color: var(--default-tint);
-	cursor: pointer;
+  font-size: 1.25rem;
+  color: var(--default-tint);
+  cursor: pointer;
 
-	&:hover {
-		color: var(--default-shade);
-	}
+  &:hover {
+    color: var(--default-shade);
+  }
 }
 
 .darkmode .toggle:checked ~ #toggle-label-light {
-	display: none;
+  display: none;
 }
 
 .darkmode .toggle:checked ~ #toggle-label-dark {
-	display: inline-flex;
+  display: inline-flex;
 }
 
 .darkmode .toggle:not(:checked) ~ #toggle-label-light {
-	display: inline-flex;
+  display: inline-flex;
 }
 
 .darkmode .toggle:not(:checked) ~ #toggle-label-dark {
-	display: none;
+  display: none;
 }

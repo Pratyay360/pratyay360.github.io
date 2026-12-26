@@ -5,7 +5,7 @@ date: 2026-11-17T10:25:42.235Z
 draft: false
 ---
 
-> This is a static documentation site with no accounts and no sign-ups. We do not run advertising or cross-site tracking for ad targeting. The site uses lightweight analytics and a few third-party embeds to understand usage and keep pages working.
+> This is a static documentation site with no accounts and no sign ups. We do not run advertising or cross site tracking for ad targeting. The site uses lightweight analytics and a few third party embeds to understand usage and keep pages working.
 
 ## What this site is
 

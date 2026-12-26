@@ -2,113 +2,113 @@
 @use "variables";
 
 .icon-before {
-	margin-inline-end: 0.4em;
+  margin-inline-end: 0.4em;
 }
 
 .icon-after {
-	margin-inline-start: 0.4em;
+  margin-inline-start: 0.4em;
 }
 
 .post-description {
-	margin-top: 0.25rem;
-	color: var(--default-tint);
-	font-style: italic;
+  margin-top: 0.25rem;
+  color: var(--default-tint);
+  font-style: italic;
 }
 
 .post-meta-sep {
-	margin-inline: 0.45rem;
-	opacity: 0.6;
+  margin-inline: 0.45rem;
+  opacity: 0.6;
 }
 
 .breadcrumbs {
-	margin-bottom: 0.75rem;
-	font-family: variables.$sans-serif;
-	font-size: 0.85rem;
-	color: var(--default-tint);
+  margin-bottom: 0.75rem;
+  font-family: variables.$sans-serif;
+  font-size: 0.85rem;
+  color: var(--default-tint);
 
-	ol {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		justify-content: center;
-		gap: 0.25rem 0.45rem;
-		list-style: none;
-		margin: 0;
-		padding: 0;
-	}
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem 0.45rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
 
-	li + li::before {
-		content: "/";
-		margin-inline-end: 0.45rem;
-		opacity: 0.55;
-	}
+  li + li::before {
+    content: "/";
+    margin-inline-end: 0.45rem;
+    opacity: 0.55;
+  }
 
-	li[aria-current="page"] {
-		color: var(--default-shade);
-		font-weight: 700;
-	}
+  li[aria-current="page"] {
+    color: var(--default-shade);
+    font-weight: 700;
+  }
 }
 
 // Footer "Contact us" call to action and carbon badge
 .footer-actions {
-	flex: 1 0 100%;
-	display: flex;
-	justify-content: center;
-	margin: 1.5rem 0 0.25rem;
+  flex: 1 0 100%;
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0 0.25rem;
 }
 
 .contact-cta {
-	display: inline-flex;
-	align-items: center;
-	min-height: 44px;
-	padding: 0.5rem 1.1rem;
-	border: 1px solid var(--default-tint);
-	border-radius: 999px;
-	font-size: 0.9rem;
-	text-decoration: none;
-	white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--default-tint);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
 
-	&:hover {
-		border-color: var(--link-color);
-		color: var(--link-color);
-	}
+  &:hover {
+    border-color: var(--link-color);
+    color: var(--link-color);
+  }
 }
 
 .footer-badges {
-	flex: 1 0 100%;
-	display: flex;
-	justify-content: center;
-	margin-bottom: 0.5rem;
+  flex: 1 0 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
 }
 
 // Per-section navigation (guide siblings)
 .section-nav {
-	margin-top: 3rem;
-	padding-top: 1.5rem;
-	border-top: 1px solid var(--default-tint);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--default-tint);
 
-	h2 {
-		font-size: 1rem;
-		text-transform: uppercase;
-		letter-spacing: 0.08em;
-		opacity: 0.7;
-	}
+  h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.7;
+  }
 
-	ul {
-		padding-left: 1.1rem;
-	}
+  ul {
+    padding-left: 1.1rem;
+  }
 
-	li.active {
-		font-weight: 700;
-	}
+  li.active {
+    font-weight: 700;
+  }
 }
 
 .comments {
-	margin-top: 3rem;
-	padding-top: 1.5rem;
-	border-top: 1px solid var(--default-tint);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--default-tint);
 
-	h2 {
-		margin-top: 0;
-	}
+  h2 {
+    margin-top: 0;
+  }
 }

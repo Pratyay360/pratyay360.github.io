@@ -21,7 +21,7 @@ Welcome to the docs. Use the links below to jump straight to installation comman
 
 ### 1. Forgit: One CLI for All Git Forges
 
-A Go command-line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
+A Go command line tool that lets you manage repositories, issues, and pull requests across GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut from one config file.
 
 - [Forgit overview & installation](/guides/forgit/forgit-a-cli-for-all-the-gitforges)
 - [Configure Forgit & password managers](/guides/forgit/configure-forgit)
@@ -35,15 +35,15 @@ An interactive Go CLI built with Bubble Tea and Huh. It scans codebases for hard
 
 ### 3. Drawy & DrawX Whiteboards
 
-Whiteboard tools for real-time team collaboration and offline desktop use, built on Excalidraw:
+Whiteboard tools for real time team collaboration and offline desktop use, built on Excalidraw:
 
-- [Drawy overview, architecture & self-hosting](/guides/drawy) — quick start, Cloudflare Durable Objects architecture, and deployment notes.
-- [Drawy user guides](/guides/drawy) — step-by-step guides for creating accounts, sharing canvases, using libraries, and privacy.
+- [Drawy overview, architecture & self hosting](/guides/drawy) — quick start, Cloudflare Durable Objects architecture, and deployment notes.
+- [Drawy user guides](/guides/drawy) — step by step guides for creating accounts, sharing canvases, using libraries, and privacy.
 - [DrawX desktop app](/guides/drawx) — 100% offline Tauri whiteboard for Linux, macOS, and Windows.
 
 ### 6. VN Video Editor (VlogNow) Linux AppImage
 
-An unofficial, Wine-powered AppImage packaging VN Video Editor for Linux with 4K export and keyframe animation.
+An unofficial, Wine based AppImage packaging VN Video Editor for Linux with 4K export and keyframe animation.
 
 - [VN Video Editor Linux AppImage guide](/guides/vn-video-editor-appimage)
 
