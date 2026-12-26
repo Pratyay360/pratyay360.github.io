@@ -3,8 +3,14 @@ title: caddy config generator
 description: caddy config generator
 date: '2026-12-20T08:22:19Z'
 draft: false
-keywords: []
-tags: []
+keywords: 
+  - caddy
+  - config
+  - generator
+tags: 
+  - caddy
+  - config
+  - generator
 isCJKLanguage: false
 headless: false
 ---

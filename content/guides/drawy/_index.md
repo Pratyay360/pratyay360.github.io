@@ -1,6 +1,8 @@
 ---
 title: "Drawy User & Self-Hosting Guides"
 description: "Step-by-step Drawy guides: create an account, collaborate in real time, use Excalidraw libraries, manage privacy, and self-host on Cloudflare."
+extra:
+  lastmod: 2026-12-20
 ---
 
 Drawy is a collaborative drawing workspace built on [Excalidraw](https://excalidraw.com). Make an account, start drawing, and invite teammates for live collaboration, or read the [Drawy architecture & overview](/guides/drawy/).

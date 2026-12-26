@@ -3,6 +3,8 @@ title: ensor
 description: >-
   Secret detection, redaction, and environment file conversion for your
   terminal.
+extra:
+  lastmod: 2026-12-22
 ---
 ensor is an interactive CLI that finds hardcoded secrets in a codebase, moves them into `.env` placeholders, and converts environment files between `.env`, JSON, YAML, and TOML.
 
