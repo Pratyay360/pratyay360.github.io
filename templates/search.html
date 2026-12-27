@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article class="post" data-pagefind-ignore>
+  <h1 class="post-title"><i class="fa-solid fa-magnifying-glass icon-before" aria-hidden="true"></i>{{ page.title }}</h1>
+  <section class="post-line"></section>
+  {{ page.content | safe }}
+  <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+  <pagefind-config bundle-path="/pagefind/"></pagefind-config>
+  <div id="search">
+    <pagefind-input placeholder="Search docs…"></pagefind-input>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results max-results="20"></pagefind-results>
+  </div>
+  <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+  <script type="module">
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (q) {
+      customElements.whenDefined("pagefind-input").then(() => {
+        const inputEl = document.querySelector("pagefind-input input");
+        if (inputEl) {
+          inputEl.value = q;
+          inputEl.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+      });
+    }
+  </script>
+</article>
+{% endblock content %}
