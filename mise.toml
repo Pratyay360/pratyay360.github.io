@@ -12,11 +12,11 @@ prettier = "latest"
 experimental = true
 
 [tasks.build]
-run = "zola build && mise run search && bun install && bun run build"
+run = "zola build && mise run search"
 description = "Build the site with Zola, index it for search, and optimize all HTML"
 
 [tasks.search]
-run = "zola build && bunx pagefind --site ./dist"
+run = "pagefind"
 description = "Build, index and preview the site with search at http://localhost:1414"
 
 [tasks.serve]

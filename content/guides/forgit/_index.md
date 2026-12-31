@@ -5,7 +5,6 @@ description: >-
   configure tokens, and automate multi forge workflows.
 extra:
   lastmod: '2026-12-20T00:00:00Z'
-slug: _index
 ---
 Forgit is a single CLI for every Git forge: GitHub, GitLab, Gitea, Forgejo, Bitbucket, and SourceHut. Instead of juggling `gh`, `glab`, `tea`, `hut`, and `fj`, you get one command set for repositories, issues, pull requests, and releases.
 
